@@ -1,0 +1,80 @@
+name: Sync feed to tracker
+
+on:
+  push:
+    branches:
+      - "main"
+    paths:
+      - "index/feed.json"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download feed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p index
+          gh api --method GET \
+            -H "Accept: application/vnd.github.raw" \
+            "/repos/${GITHUB_REPOSITORY}/contents/index/feed.json" \
+            -f "ref=${GITHUB_SHA}" \
+            > index/feed.json
+
+      - name: Generate app installation token for tracker
+        id: app-token
+        uses: actions/create-github-app-token@v3
+        with:
+          client-id: ${{ secrets.TRACKER_APP_ID }}
+          private-key: ${{ secrets.TRACKER_APP_PEM }}
+          owner: "ctf-vault"
+          repositories: "ctf-archive-tracker"
+          permission-contents: write
+
+      - name: Push feed to tracker repo
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+          TRACKER_REPO: "ctf-vault/ctf-archive-tracker"
+          TRACKER_BRANCH: "main"
+          COUNTRY_CODE: "AE"
+        run: |
+          set -euo pipefail
+          # sources/<id>.json uses the lowercase code. Feed country stays uppercase.
+          source_id=$(printf '%s' "$COUNTRY_CODE" | tr '[:upper:]' '[:lower:]')
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          rm -rf /tmp/ctf-tracker
+          git clone --depth 1 --branch "${TRACKER_BRANCH}" \
+            "https://x-access-token:${GH_TOKEN}@github.com/${TRACKER_REPO}.git" \
+            /tmp/ctf-tracker
+          cp index/feed.json "/tmp/ctf-tracker/sources/${source_id}.json"
+
+          cd /tmp/ctf-tracker
+          if git diff --quiet -- "sources/${source_id}.json"; then
+            echo "feed unchanged; skipping push"
+            exit 0
+          fi
+
+          git add "sources/${source_id}.json"
+          git commit -m "chore: sync ${source_id} feed from ${GITHUB_REPOSITORY}"
+
+          # Retry the push with fetch+rebase to survive concurrent tracker commits.
+          for attempt in 1 2 3; do
+            if git pull --rebase --autostash origin "${TRACKER_BRANCH}"; then
+              if git push origin "${TRACKER_BRANCH}"; then
+                echo "pushed successfully"
+                exit 0
+              fi
+            fi
+            echo "push attempt ${attempt} failed; retrying..."
+            sleep 5
+          done
+          echo "failed to push after 3 attempts"
+          exit 1
