@@ -1,4 +1,91 @@
 {
-  "competitions": [],
+  "competitions": [
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "ADDA 2022",
+          "path": "competitions/adda/2022",
+          "rounds": [
+            {
+              "challenges": [
+                {
+                  "category": "crypto",
+                  "id": "adda-2022-main-crypto-001",
+                  "name": "RainbowNoise",
+                  "path": "competitions/adda/2022/rounds/main/crypto/001-rainbownoise",
+                  "slug": "001-rainbownoise"
+                },
+                {
+                  "category": "hardware",
+                  "id": "adda-2022-main-hardware-001",
+                  "name": "Double_agent",
+                  "path": "competitions/adda/2022/rounds/main/hardware/001-double-agent",
+                  "slug": "001-double-agent"
+                },
+                {
+                  "category": "mobile",
+                  "id": "adda-2022-main-mobile-001",
+                  "name": "CoffeeCounter",
+                  "path": "competitions/adda/2022/rounds/main/mobile/001-coffeecounter",
+                  "slug": "001-coffeecounter"
+                },
+                {
+                  "category": "mobile",
+                  "id": "adda-2022-main-mobile-002",
+                  "name": "WonderMaze",
+                  "path": "competitions/adda/2022/rounds/main/mobile/002-wondermaze",
+                  "slug": "002-wondermaze"
+                },
+                {
+                  "category": "pwn",
+                  "id": "adda-2022-main-pwn-001",
+                  "name": "PwnBank",
+                  "path": "competitions/adda/2022/rounds/main/pwn/001-pwnbank",
+                  "slug": "001-pwnbank"
+                },
+                {
+                  "category": "rev",
+                  "id": "adda-2022-main-rev-001",
+                  "name": "DataExfil",
+                  "path": "competitions/adda/2022/rounds/main/rev/001-dataexfil",
+                  "slug": "001-dataexfil"
+                },
+                {
+                  "category": "rev",
+                  "id": "adda-2022-main-rev-002",
+                  "name": "ElvishLang",
+                  "path": "competitions/adda/2022/rounds/main/rev/002-elvishlang",
+                  "slug": "002-elvishlang"
+                },
+                {
+                  "category": "rev",
+                  "id": "adda-2022-main-rev-003",
+                  "name": "passWORDLE",
+                  "path": "competitions/adda/2022/rounds/main/rev/003-passwordle",
+                  "slug": "003-passwordle"
+                },
+                {
+                  "category": "web",
+                  "id": "adda-2022-main-web-001",
+                  "name": "BTC_address",
+                  "path": "competitions/adda/2022/rounds/main/web/001-btc-address",
+                  "slug": "001-btc-address"
+                }
+              ],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/adda/2022/rounds/main"
+            }
+          ],
+          "year": 2022
+        }
+      ],
+      "id": "adda",
+      "name": "ADDA",
+      "path": "competitions/adda"
+    }
+  ],
   "schema_version": "1.0"
 }

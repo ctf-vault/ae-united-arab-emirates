@@ -1,6 +1,54 @@
 {
   "country": "AE",
-  "events": [],
+  "events": [
+    {
+      "id": "adda",
+      "name": "ADDA",
+      "organizer": "ADDA CTF",
+      "url": "https://ctf.adda.gov.ae/",
+      "years": {
+        "2022": {
+          "archived": true,
+          "category_counts": {
+            "crypto": 1,
+            "hardware": 1,
+            "mobile": 2,
+            "pwn": 1,
+            "rev": 3,
+            "web": 1
+          },
+          "challenge_count": 9,
+          "date_end": "2022-09-11",
+          "date_start": "2022-09-10",
+          "name": "ADDA 2022",
+          "participant_count": 15,
+          "refs": [
+            {
+              "title": "CTFtime event 1736",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1736/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/ADDA/2022"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 9,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/adda/2022",
+          "status": "completed"
+        }
+      }
+    }
+  ],
   "id": "ae",
   "name": "United Arab Emirates"
 }
