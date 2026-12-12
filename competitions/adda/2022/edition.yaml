@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: adda-2022
+competition_id: adda
+year: 2022
+name: ADDA 2022
+status: completed
+verification: verified
+dates:
+  start: '2022-09-10'
+  end: '2022-09-11'
+statistics:
+  participant_count: 15
+  challenge_count: null
+references:
+- title: CTFtime event 1736
+  url: https://ctftime.org/event/1736/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/ADDA/2022
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
