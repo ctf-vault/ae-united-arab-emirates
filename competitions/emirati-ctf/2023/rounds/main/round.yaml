@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: main
+competition_id: emirati-ctf
+edition_year: 2023
+division_id: null
+name: Main
+original_name: Emirati CTF 2023
+sequence: 1
+type: other
+delivery: online
+description: 96-hour web application security challenge.
+dates:
+  start: '2023-10-07'
+  end: '2023-10-10'
+statistics:
+  challenge_count: 20
+  participant_count: 385
+references:
+- title: 'WAM via Emirates 24/7: Digital Dubai launches Emirati Capture The Flag Challenge'
+  url: https://emirates247.com/technology/digital-dubai-launches-emirati-capture-the-flag-challenge-to-uncover-web-application-cybersecurity-vulnerabilities-2023-09-28-1.724242
+  type: other
+  accessed: '2026-12-11'
+- title: 'CTF.ae: Emirati CTF 2023'
+  url: https://gitex.ctf.ae/services/ctf/emirati-ctf-2023/
+  type: other
+  accessed: '2026-12-11'
+verification: corroborated
+notes: null
