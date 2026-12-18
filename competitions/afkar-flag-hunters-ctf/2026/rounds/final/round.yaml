@@ -1,0 +1,32 @@
+schema_version: '1.0'
+id: final
+competition_id: afkar-flag-hunters-ctf
+edition_year: 2026
+division_id: null
+name: Final
+original_name: null
+sequence: 2
+type: final
+delivery: onsite
+description: On-campus final at IIT Delhi - Abu Dhabi during Afkar 2026.
+dates:
+  start: '2026-11-13'
+  end: '2026-11-13'
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: 'Afkar 2026: Flag Hunters'
+  url: https://iitdabudhabi.ac.ae/afkar/flag-hunters/
+  type: official_website
+  accessed: '2026-12-12'
+- title: 'Afkar 2026: Flag Hunters guidelines'
+  url: https://iitdabudhabi.ac.ae/afkar/guidelines/flag-hunters.pdf
+  type: official_website
+  accessed: '2026-12-12'
+- title: 'Exploit3rs: UAE student CTF calendar'
+  url: https://www.exploit3rs.ae/blog/ctf-competitions-for-students-in-the-uae-the-yearly-calendar-and-how-to-join
+  type: other
+  accessed: '2026-12-12'
+verification: verified
+notes: null

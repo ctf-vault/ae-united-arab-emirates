@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: afkar-flag-hunters-ctf-2026
+competition_id: afkar-flag-hunters-ctf
+year: 2026
+name: Afkar Flag Hunters 2026
+status: completed
+verification: verified
+dates:
+  start: '2026-11-06'
+  end: '2026-11-13'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: 'Afkar 2026: Flag Hunters'
+  url: https://iitdabudhabi.ac.ae/afkar/flag-hunters/
+  type: official_website
+  accessed: '2026-12-12'
+- title: 'Afkar 2026: Flag Hunters guidelines'
+  url: https://iitdabudhabi.ac.ae/afkar/guidelines/flag-hunters.pdf
+  type: official_website
+  accessed: '2026-12-12'
+- title: 'Exploit3rs: UAE student CTF calendar'
+  url: https://www.exploit3rs.ae/blog/ctf-competitions-for-students-in-the-uae-the-yearly-calendar-and-how-to-join
+  type: other
+  accessed: '2026-12-12'
+challenge_materials_imported: false
+notes: Online preliminaries ran until 11 November 2026; the on-campus final was held on 13 November 2026.
