@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: cyberverse-ctf-2025
+competition_id: cyberverse-ctf
+year: 2025
+name: CyberVerse CTF 2025
+status: completed
+verification: verified
+dates:
+  start: '2025-11-16'
+  end: '2025-11-22'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: 'Exploit3rs: CyberVerse CTF qualification round'
+  url: https://www.exploit3rs.ae/events/cyberverse-ctf-qualification-round
+  type: official_website
+  accessed: '2026-12-12'
+- title: 'Exploit3rs: CyberVerse CTF final round'
+  url: https://www.exploit3rs.ae/events/cyberverse-ctf-final-round
+  type: official_website
+  accessed: '2026-12-12'
+- title: 'GDG on Campus BITS Pilani Dubai: CyberVerse CTF'
+  url: https://gdg.community.dev/events/details/google-gdg-on-campus-bits-pilani-dubai-united-arab-emirates-presents-cyberverse-ctf/
+  type: other
+  accessed: '2026-12-12'
+challenge_materials_imported: false
+notes: Online qualifier on 16 November 2025, final on 22 November 2025 at BITS Pilani Dubai Campus. The GDG event page recorded 112 RSVPs, but no participant total was published.

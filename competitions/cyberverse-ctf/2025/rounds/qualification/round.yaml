@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: qualification
+competition_id: cyberverse-ctf
+edition_year: 2025
+division_id: null
+name: Qualification
+original_name: null
+sequence: 1
+type: qualification
+delivery: online
+description: Online qualification round; teams of up to four.
+dates:
+  start: '2025-11-16'
+  end: '2025-11-16'
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: 'Exploit3rs: CyberVerse CTF qualification round'
+  url: https://www.exploit3rs.ae/events/cyberverse-ctf-qualification-round
+  type: official_website
+  accessed: '2026-12-12'
+verification: verified
+notes: null

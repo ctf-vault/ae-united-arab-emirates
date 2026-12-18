@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: final
+competition_id: cyberverse-ctf
+edition_year: 2025
+division_id: null
+name: Final
+original_name: null
+sequence: 2
+type: final
+delivery: onsite
+description: In-person final at BITS Pilani Dubai Campus Auditorium.
+dates:
+  start: '2025-11-22'
+  end: '2025-11-22'
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: 'Exploit3rs: CyberVerse CTF final round'
+  url: https://www.exploit3rs.ae/events/cyberverse-ctf-final-round
+  type: official_website
+  accessed: '2026-12-12'
+- title: 'BITS Pilani Dubai: BITSology'
+  url: https://www.bits-pilani.ac.in/BITSology/
+  type: other
+  accessed: '2026-12-12'
+verification: verified
+notes: The final offered an AED 7,600 prize pool.
