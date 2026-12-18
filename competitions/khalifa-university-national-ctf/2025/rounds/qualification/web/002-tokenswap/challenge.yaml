@@ -1,0 +1,82 @@
+schema_version: '1.0'
+id: khalifa-university-national-ctf-2025-qualification-web-002
+name: TokenSwap
+slug: 002-tokenswap
+original_name: tokenswap
+competition_id: khalifa-university-national-ctf
+edition_year: 2025
+division_id: null
+round_id: qualification
+category: web
+original_category: Web Security
+description: "# TokenSwap — Challenge (Hard Mode)\n\n**Category:** Web Exploitation  \n**Difficulty:** Medium–Hard  \n**Points:** 300  \n**Author:** \\<your name here\\>\n\n---\n\n## Story\nA small internal operations portal was rushed live for a student group. It “mostly works,” but a legacy diagnostics toggle may still be lurking somewhere. Your goal is to navigate the application like a normal user would—and then figure out how certain users gain access to functionality you can’t see yet."
+difficulty:
+  value: null
+  source: unknown
+tags:
+- Web
+authors: []
+organization: null
+provenance:
+  archive_id: itshaithem-kucsc-national-ctf-2025
+  source_type: git
+  repository: https://github.com/itshaithem/KUCSC-National-CTF-2025
+  commit: 1de1d1819d38afbd0c52fb7ca3040f457d08c25e
+  original_path: web1/tokenswap
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: Challenge Description.md
+    algorithm: sha256
+    value: d38c19247cc01bb095aaa3a5ce18799734bfae7851e5f8f7a35a4c5f5ec09299
+  - path: Dockerfile
+    algorithm: sha256
+    value: d276294d3d03886683ee6e72c8ec2fddb1525c3056bfc925a949226800091437
+  - path: app.py
+    algorithm: sha256
+    value: 2b2fb09c35e425dd02dd86ca97ca530bf6f347013744d7b1b1e9276183bfa47e
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: 96d1a342ada2af642b01ae94a5191dd8a9d469c38f3455eb54592ba1d15f4c06
+  - path: flag.txt
+    algorithm: sha256
+    value: c690f66e017f9f78637e03ed1be0ac87a37d383462644b7cfbb00bc34ec10b89
+  - path: init_db.py
+    algorithm: sha256
+    value: 4668bc7569616b1cf849b34281064dc70bd0037db9c3731fcb0db1fd531742ae
+  - path: requirements.txt
+    algorithm: sha256
+    value: 71936886be93516996b381303882ac8697152b8677af8f6667d7fc5fb01ba325
+  - path: templates/dashboard.html
+    algorithm: sha256
+    value: 4c569c34bd66699365978e572485ae9d6193066373b5852f7c14d8f3139efefe
+  - path: templates/login.html
+    algorithm: sha256
+    value: 3406efd18192bbaf274a6fb895ad6fee44c99a35ef00b0415783280e5dce5420
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: KUCSC National CTF 2025 challenge source
+  url: https://github.com/itshaithem/KUCSC-National-CTF-2025/tree/1de1d1819d38afbd0c52fb7ca3040f457d08c25e/web1/tokenswap
+  type: third_party_archive
+  accessed: '2026-12-12'
+- title: KUCSC National CTF 2025 writeups
+  url: https://github.com/itshaithem/KUCSC-National-CTF-2025/tree/1de1d1819d38afbd0c52fb7ca3040f457d08c25e/writeups
+  type: writeup
+  accessed: '2026-12-12'
+verification: needs_scope_review
+notes: KU National CTF 2025 challenge from the source repository's web/ and web1/ directories. The organizer ran an online qualifier and an in-person final, but the source does not label these directories as qualifier challenges; the qualifier placement is inferred. The uploader is not confirmed as a KUCSC organizer, and the repository has no license file.

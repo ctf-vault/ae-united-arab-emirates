@@ -1,0 +1,36 @@
+schema_version: '1.0'
+id: qualification
+competition_id: khalifa-university-national-ctf
+edition_year: 2025
+division_id: null
+name: Open Online Qualifier
+original_name: null
+sequence: 1
+type: qualification
+delivery: online
+description: Open online qualifier, 16:00-23:59 GST.
+dates:
+  start: '2025-10-28'
+  end: '2025-10-28'
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: 'KUCSC: National CTF 2025 announcement'
+  url: https://www.linkedin.com/posts/kucyberclub_ctf-cybersecurity-uae-activity-7384449275176349696-srTT
+  type: organizer_announcement
+  accessed: '2026-12-12'
+- title: 'KUCSC: National CTF 2025 results'
+  url: https://www.linkedin.com/posts/kucyberclub_khalifauniversity-%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%D8%AE%D9%84%D9%8A%D9%81%D8%A9-kucsc-activity-7390440170086498304-bglO
+  type: organizer_announcement
+  accessed: '2026-12-12'
+- title: KUCSC x LeetSec National CTF 2025
+  url: https://www.instagram.com/p/DQhcIrhExkA/
+  type: other
+  accessed: '2026-12-12'
+- title: Khalifa University Cybersecurity Club events
+  url: https://kucsc.net/events/
+  type: official_website
+  accessed: '2026-12-12'
+verification: verified
+notes: null

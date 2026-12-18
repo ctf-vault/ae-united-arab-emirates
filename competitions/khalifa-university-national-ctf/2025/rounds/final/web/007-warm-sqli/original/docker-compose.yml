@@ -1,0 +1,11 @@
+version: "3.9"
+services:
+  web-warm-sqli:
+    build: ./player/docker
+    image: kucsc-web-warm-sqli
+    container_name: kucsc-web-warm-sqli
+    environment:
+      - FLAG=KUCSC{warmup_sql_union_leak}
+    ports:
+      - "6001:5000"
+    restart: unless-stopped

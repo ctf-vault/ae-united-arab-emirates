@@ -1,0 +1,76 @@
+schema_version: '1.0'
+id: khalifa-university-national-ctf-2025-final-web-004
+name: Encoded SSRF
+slug: 004-encoded-ssrf
+original_name: encoded-ssrf
+competition_id: khalifa-university-national-ctf
+edition_year: 2025
+division_id: null
+round_id: final
+category: web
+original_category: Web Security
+description: '# Double Decode Gateway
+
+
+  The API gateway uses double URL decoding with prefix stripping. Can you bypass the filters to access internal endpoints?
+
+
+  http://localhost:7001/'
+difficulty:
+  value: null
+  source: unknown
+tags:
+- Web
+authors: []
+organization: null
+provenance:
+  archive_id: itshaithem-kucsc-national-ctf-2025
+  source_type: git
+  repository: https://github.com/itshaithem/KUCSC-National-CTF-2025
+  commit: 1de1d1819d38afbd0c52fb7ca3040f457d08c25e
+  original_path: final/encoded-ssrf
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: player/challenge.md
+    algorithm: sha256
+    value: 0c072e53cabdfec7356ddca13e176da5707980331a8d676fd24b666ed0a27546
+  - path: player/docker/.dockerignore
+    algorithm: sha256
+    value: 465503a1df3a4bdf7dd89a8a4233da9348510eb8b0d2d96b8768670ff46ec42e
+  - path: player/docker/Dockerfile
+    algorithm: sha256
+    value: c90069a2a26bbf2079b80eed52c2f94ed10a2f75d8a96233eeb3e84546dc4f1b
+  - path: player/docker/app.py
+    algorithm: sha256
+    value: a3c8e34d678066ab815511f31e53127e3850d661475fc93d81b4d7c5cbe3d478
+  - path: player/hints.md
+    algorithm: sha256
+    value: 5a5ce82f1ba31c4e0b61c2a8c057782d3849eba6674ef999818a83f92f5db39b
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: KUCSC National CTF 2025 challenge source
+  url: https://github.com/itshaithem/KUCSC-National-CTF-2025/tree/1de1d1819d38afbd0c52fb7ca3040f457d08c25e/final/encoded-ssrf
+  type: third_party_archive
+  accessed: '2026-12-12'
+- title: KUCSC National CTF 2025 writeups
+  url: https://github.com/itshaithem/KUCSC-National-CTF-2025/tree/1de1d1819d38afbd0c52fb7ca3040f457d08c25e/writeups
+  type: writeup
+  accessed: '2026-12-12'
+verification: unverified
+notes: KU National CTF 2025 challenge from the source repository's explicit final/ directory. The uploader is not confirmed as a KUCSC organizer, and the repository has no license file.

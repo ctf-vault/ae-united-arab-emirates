@@ -1,0 +1,1 @@
+Bypass NFC-only path check and reach `/admin/flag`.

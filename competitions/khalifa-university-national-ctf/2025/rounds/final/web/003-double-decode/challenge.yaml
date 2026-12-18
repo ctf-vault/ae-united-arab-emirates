@@ -1,0 +1,73 @@
+schema_version: '1.0'
+id: khalifa-university-national-ctf-2025-final-web-003
+name: Double Decode
+slug: 003-double-decode
+original_name: double-decode
+competition_id: khalifa-university-national-ctf
+edition_year: 2025
+division_id: null
+round_id: final
+category: web
+original_category: Web Security
+description: Read `/app/flag.txt` via `/view?file=`; double URL-decoding is in play.
+difficulty:
+  value: null
+  source: unknown
+tags:
+- Web
+authors: []
+organization: null
+provenance:
+  archive_id: itshaithem-kucsc-national-ctf-2025
+  source_type: git
+  repository: https://github.com/itshaithem/KUCSC-National-CTF-2025
+  commit: 1de1d1819d38afbd0c52fb7ca3040f457d08c25e
+  original_path: final/double-decode
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: b2e82272ec3ebfc11671353886094dddb15262374fadb0c60e25132b6ff2ded3
+  - path: player/challenge.md
+    algorithm: sha256
+    value: 555b2472eec0a53ae1e42655a86ab8aac485a8419e3512d8a0230a217a3d340e
+  - path: player/docker/.dockerignore
+    algorithm: sha256
+    value: 465503a1df3a4bdf7dd89a8a4233da9348510eb8b0d2d96b8768670ff46ec42e
+  - path: player/docker/Dockerfile
+    algorithm: sha256
+    value: c90069a2a26bbf2079b80eed52c2f94ed10a2f75d8a96233eeb3e84546dc4f1b
+  - path: player/docker/app.py
+    algorithm: sha256
+    value: a0f90f16912ef1a4b07a3660a62afc96435f61338deee7d792df1c36d2608e7e
+  - path: player/hints.md
+    algorithm: sha256
+    value: 8475f1a00ff5f45c40668c089e817766483ad47460a9df4922864d62e4753add
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: KUCSC National CTF 2025 challenge source
+  url: https://github.com/itshaithem/KUCSC-National-CTF-2025/tree/1de1d1819d38afbd0c52fb7ca3040f457d08c25e/final/double-decode
+  type: third_party_archive
+  accessed: '2026-12-12'
+- title: KUCSC National CTF 2025 writeups
+  url: https://github.com/itshaithem/KUCSC-National-CTF-2025/tree/1de1d1819d38afbd0c52fb7ca3040f457d08c25e/writeups
+  type: writeup
+  accessed: '2026-12-12'
+verification: unverified
+notes: KU National CTF 2025 challenge from the source repository's explicit final/ directory. The uploader is not confirmed as a KUCSC organizer, and the repository has no license file.

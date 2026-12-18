@@ -1,0 +1,9 @@
+version: '3.8'
+
+services:
+  web:
+    build: ./jwt_party
+    ports:
+      - "8080:8080"
+    container_name: jwt_injection_web
+    restart: unless-stopped

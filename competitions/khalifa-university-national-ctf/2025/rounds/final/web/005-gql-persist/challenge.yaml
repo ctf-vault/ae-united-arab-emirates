@@ -1,0 +1,70 @@
+schema_version: '1.0'
+id: khalifa-university-national-ctf-2025-final-web-005
+name: GraphQL Persist
+slug: 005-gql-persist
+original_name: gql-persist
+competition_id: khalifa-university-national-ctf
+edition_year: 2025
+division_id: null
+round_id: final
+category: web
+original_category: Web Security
+description: "# GraphQL API Challenge\n\n**Category:** Web Security  \n**Difficulty:** Medium  \n**Points:** 300\n\n## Description\n\nA GraphQL API service is running. Find a way to access the flag.\n\n**Target:** `http://localhost:7002`\n\n## Objective\n\nRetrieve the flag.\n\n## Rules\n\n- No brute force attacks\n- No denial of service\n\nGood luck! \U0001F52E"
+difficulty:
+  value: null
+  source: unknown
+tags:
+- Web
+authors: []
+organization: null
+provenance:
+  archive_id: itshaithem-kucsc-national-ctf-2025
+  source_type: git
+  repository: https://github.com/itshaithem/KUCSC-National-CTF-2025
+  commit: 1de1d1819d38afbd0c52fb7ca3040f457d08c25e
+  original_path: final/gql-persist
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: player/challenge.md
+    algorithm: sha256
+    value: db23fc827dd5c1976103365772a19c53fa59f4425b1d42bf90143f72b6adebf7
+  - path: player/docker/.dockerignore
+    algorithm: sha256
+    value: 465503a1df3a4bdf7dd89a8a4233da9348510eb8b0d2d96b8768670ff46ec42e
+  - path: player/docker/Dockerfile
+    algorithm: sha256
+    value: c90069a2a26bbf2079b80eed52c2f94ed10a2f75d8a96233eeb3e84546dc4f1b
+  - path: player/docker/app.py
+    algorithm: sha256
+    value: f93ee9167b405d92973ecb55467ba35989e34b6f362c0bac78dca822bca4c881
+  - path: player/hints.md
+    algorithm: sha256
+    value: e9711dc22cdcc6543f97c3846ae978a58827eb568b98d952c0333289bbc8c415
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: KUCSC National CTF 2025 challenge source
+  url: https://github.com/itshaithem/KUCSC-National-CTF-2025/tree/1de1d1819d38afbd0c52fb7ca3040f457d08c25e/final/gql-persist
+  type: third_party_archive
+  accessed: '2026-12-12'
+- title: KUCSC National CTF 2025 writeups
+  url: https://github.com/itshaithem/KUCSC-National-CTF-2025/tree/1de1d1819d38afbd0c52fb7ca3040f457d08c25e/writeups
+  type: writeup
+  accessed: '2026-12-12'
+verification: unverified
+notes: KU National CTF 2025 challenge from the source repository's explicit final/ directory. The uploader is not confirmed as a KUCSC organizer, and the repository has no license file.

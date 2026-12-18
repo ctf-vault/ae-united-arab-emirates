@@ -1,0 +1,11 @@
+version: "3.9"
+services:
+  web-double-decode:
+    build: ./player/docker
+    image: kucsc-web-double-decode
+    container_name: kucsc-web-double-decode
+    environment:
+      - FLAG=KUCSC{double_decode_traversal}
+    ports:
+      - "6003:5000"
+    restart: unless-stopped

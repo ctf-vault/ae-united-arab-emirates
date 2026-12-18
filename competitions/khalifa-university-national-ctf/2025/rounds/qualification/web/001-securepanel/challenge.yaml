@@ -1,0 +1,99 @@
+schema_version: '1.0'
+id: khalifa-university-national-ctf-2025-qualification-web-001
+name: SecurePanel
+slug: 001-securepanel
+original_name: securepanel
+competition_id: khalifa-university-national-ctf
+edition_year: 2025
+division_id: null
+round_id: qualification
+category: web
+original_category: Web Security
+description: 'SecurePanel 2.0 is the internal authentication system for company staff.
+
+
+  Management says it’s “bulletproof” now — they added token-based auth and improved login validation.
+
+
+  Only verified admin users can access the sensitive audit dashboard.
+
+
+  Can you still break in and uncover the secret audit flag?
+
+
+  🔍 The login page uses “secure” queries — or so they claim...
+
+  🕵️‍♂️ Once inside, maybe your token has more power than you think?
+
+
+  URL: http://<challenge-ip>:8080
+
+
+  Goal: Access the admin dashboard and retrieve the flag.'
+difficulty:
+  value: null
+  source: unknown
+tags:
+- Web
+authors: []
+organization: null
+provenance:
+  archive_id: itshaithem-kucsc-national-ctf-2025
+  source_type: git
+  repository: https://github.com/itshaithem/KUCSC-National-CTF-2025
+  commit: 1de1d1819d38afbd0c52fb7ca3040f457d08c25e
+  original_path: web
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: Challenge Description.txt
+    algorithm: sha256
+    value: b55c3ad58f7b9a8c078d30b562570fb93a16ebea95e3682f102f814b6ec47e25
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: ae841d55d968335d06bdfb5c4749a205d9ca9520740b046dab9c88e5464ce4a9
+  - path: jwt_party/Dockerfile
+    algorithm: sha256
+    value: 8b41dabbf493978a57810085608d8a068528d04b01205c923d0cce144c719807
+  - path: jwt_party/app.py
+    algorithm: sha256
+    value: cb84f315c2382209185eb2e92db7b056da26a3e8039be104d1f92fba63c2387b
+  - path: jwt_party/flag.txt
+    algorithm: sha256
+    value: 1b4d515a52bd4f6968aff89ad280138a05b21ece34effdf243e0d667590cd13e
+  - path: jwt_party/init_db.py
+    algorithm: sha256
+    value: 375e9db5bb3dc493d2be176d24d97424e9bf4bb6dbe5876367f2fc1dc8e0ac5b
+  - path: jwt_party/requirements.txt
+    algorithm: sha256
+    value: 648c18e2f43403b2223f92a0a39edecb5a0398012d33e0bea34de25b2f037eb3
+  - path: jwt_party/templates/login.html
+    algorithm: sha256
+    value: ee6896bf79a5bbae76aa5eacf1c1ccb1283d805fcbacc8f45f1ab7b533d15b06
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: KUCSC National CTF 2025 challenge source
+  url: https://github.com/itshaithem/KUCSC-National-CTF-2025/tree/1de1d1819d38afbd0c52fb7ca3040f457d08c25e/web
+  type: third_party_archive
+  accessed: '2026-12-12'
+- title: KUCSC National CTF 2025 writeups
+  url: https://github.com/itshaithem/KUCSC-National-CTF-2025/tree/1de1d1819d38afbd0c52fb7ca3040f457d08c25e/writeups
+  type: writeup
+  accessed: '2026-12-12'
+verification: needs_scope_review
+notes: KU National CTF 2025 challenge from the source repository's web/ and web1/ directories. The organizer ran an online qualifier and an in-person final, but the source does not label these directories as qualifier challenges; the qualifier placement is inferred. The repository describes the challenge as SecurePanel while the directory is jwt_party. The uploader is not confirmed as a KUCSC organizer, and the repository has no license file.

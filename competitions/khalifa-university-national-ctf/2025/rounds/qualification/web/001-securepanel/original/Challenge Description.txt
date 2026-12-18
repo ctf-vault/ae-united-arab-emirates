@@ -1,0 +1,14 @@
+SecurePanel 2.0 is the internal authentication system for company staff.
+
+Management says it’s “bulletproof” now — they added token-based auth and improved login validation.
+
+Only verified admin users can access the sensitive audit dashboard.
+
+Can you still break in and uncover the secret audit flag?
+
+🔍 The login page uses “secure” queries — or so they claim...
+🕵️‍♂️ Once inside, maybe your token has more power than you think?
+
+URL: http://<challenge-ip>:8080
+
+Goal: Access the admin dashboard and retrieve the flag.

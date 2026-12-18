@@ -1,0 +1,32 @@
+schema_version: '1.0'
+id: khalifa-university-national-ctf-2025
+competition_id: khalifa-university-national-ctf
+year: 2025
+name: KUCSC National CTF 2025
+status: completed
+verification: corroborated
+dates:
+  start: '2025-10-28'
+  end: '2025-10-30'
+statistics:
+  participant_count: 300
+  challenge_count: null
+references:
+- title: 'KUCSC: National CTF 2025 announcement'
+  url: https://www.linkedin.com/posts/kucyberclub_ctf-cybersecurity-uae-activity-7384449275176349696-srTT
+  type: organizer_announcement
+  accessed: '2026-12-12'
+- title: 'KUCSC: National CTF 2025 results'
+  url: https://www.linkedin.com/posts/kucyberclub_khalifauniversity-%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%D8%AE%D9%84%D9%8A%D9%81%D8%A9-kucsc-activity-7390440170086498304-bglO
+  type: organizer_announcement
+  accessed: '2026-12-12'
+- title: KUCSC x LeetSec National CTF 2025
+  url: https://www.instagram.com/p/DQhcIrhExkA/
+  type: other
+  accessed: '2026-12-12'
+- title: Khalifa University Cybersecurity Club events
+  url: https://kucsc.net/events/
+  type: official_website
+  accessed: '2026-12-12'
+challenge_materials_imported: true
+notes: Reported as more than 300 participants and 75 or more teams. The qualifier ran online on 28 October; the final was held at the Khalifa Innovation Center on 30 October.

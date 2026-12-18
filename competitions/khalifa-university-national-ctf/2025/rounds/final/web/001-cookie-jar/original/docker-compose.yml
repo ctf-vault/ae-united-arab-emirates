@@ -1,0 +1,11 @@
+version: "3.9"
+services:
+  web-cookie-jar:
+    build: ./player/docker
+    image: kucsc-web-cookie-jar
+    container_name: kucsc-web-cookie-jar
+    environment:
+      - FLAG=KUCSC{cookie_jar_weak_hmac}
+    ports:
+      - "6002:5000"
+    restart: unless-stopped

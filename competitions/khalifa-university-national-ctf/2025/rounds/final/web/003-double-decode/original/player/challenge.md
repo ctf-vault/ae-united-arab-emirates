@@ -1,0 +1,1 @@
+Read `/app/flag.txt` via `/view?file=`; double URL-decoding is in play.

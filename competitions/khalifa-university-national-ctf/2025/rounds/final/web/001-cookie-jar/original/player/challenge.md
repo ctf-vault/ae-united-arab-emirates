@@ -1,0 +1,1 @@
+Access the admin area to retrieve the flag.

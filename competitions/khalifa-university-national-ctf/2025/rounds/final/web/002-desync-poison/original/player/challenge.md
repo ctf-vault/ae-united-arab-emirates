@@ -1,0 +1,1 @@
+The carousel API has some interesting caching behavior. Can you find the flag?

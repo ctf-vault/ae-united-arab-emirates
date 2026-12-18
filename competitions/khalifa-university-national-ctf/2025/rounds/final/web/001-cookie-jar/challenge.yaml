@@ -1,0 +1,73 @@
+schema_version: '1.0'
+id: khalifa-university-national-ctf-2025-final-web-001
+name: Cookie Jar
+slug: 001-cookie-jar
+original_name: cookie-jar
+competition_id: khalifa-university-national-ctf
+edition_year: 2025
+division_id: null
+round_id: final
+category: web
+original_category: Web Security
+description: Access the admin area to retrieve the flag.
+difficulty:
+  value: null
+  source: unknown
+tags:
+- Web
+authors: []
+organization: null
+provenance:
+  archive_id: itshaithem-kucsc-national-ctf-2025
+  source_type: git
+  repository: https://github.com/itshaithem/KUCSC-National-CTF-2025
+  commit: 1de1d1819d38afbd0c52fb7ca3040f457d08c25e
+  original_path: final/cookie-jar
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: 3b66c5a0f2e04d1b285da75fa436f689f22cb058194581713cfa403c2eae6331
+  - path: player/challenge.md
+    algorithm: sha256
+    value: dce6135d639135fd042a0419d75519b836f61a61e269701323d86257c948e54d
+  - path: player/docker/.dockerignore
+    algorithm: sha256
+    value: 465503a1df3a4bdf7dd89a8a4233da9348510eb8b0d2d96b8768670ff46ec42e
+  - path: player/docker/Dockerfile
+    algorithm: sha256
+    value: c90069a2a26bbf2079b80eed52c2f94ed10a2f75d8a96233eeb3e84546dc4f1b
+  - path: player/docker/app.py
+    algorithm: sha256
+    value: 0413ebb80dce56520717b8de88b84d9978822aec1592115f8358a756d315b62e
+  - path: player/hints.md
+    algorithm: sha256
+    value: c79edaf12a827b229f86dbdb998bfe9636c29ca421394fc65e0c7e621a7025ca
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: KUCSC National CTF 2025 challenge source
+  url: https://github.com/itshaithem/KUCSC-National-CTF-2025/tree/1de1d1819d38afbd0c52fb7ca3040f457d08c25e/final/cookie-jar
+  type: third_party_archive
+  accessed: '2026-12-12'
+- title: KUCSC National CTF 2025 writeups
+  url: https://github.com/itshaithem/KUCSC-National-CTF-2025/tree/1de1d1819d38afbd0c52fb7ca3040f457d08c25e/writeups
+  type: writeup
+  accessed: '2026-12-12'
+verification: unverified
+notes: KU National CTF 2025 challenge from the source repository's explicit final/ directory. The uploader is not confirmed as a KUCSC organizer, and the repository has no license file.

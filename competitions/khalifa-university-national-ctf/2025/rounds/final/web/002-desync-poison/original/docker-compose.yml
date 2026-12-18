@@ -1,0 +1,11 @@
+version: "3.9"
+services:
+  web-desync-poison:
+    build: ./player/docker
+    image: kucsc-web-desync-poison
+    container_name: kucsc-web-desync-poison
+    environment:
+      - FLAG=KUCSC{desync_cache_poison_sim}
+    ports:
+      - "6005:5000"
+    restart: unless-stopped

@@ -1,0 +1,1 @@
+Different normalization forms (NFC vs NFD) can disagree on prefixes.

@@ -1,0 +1,1 @@
+Try `%252e%252e/` so that after two decodes it becomes `../`.

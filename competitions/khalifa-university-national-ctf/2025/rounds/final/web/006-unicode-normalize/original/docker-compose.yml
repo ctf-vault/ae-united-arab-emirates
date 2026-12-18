@@ -1,0 +1,11 @@
+version: "3.9"
+services:
+  web-unicode-normalize:
+    build: ./player/docker
+    image: kucsc-web-unicode-normalize
+    container_name: kucsc-web-unicode-normalize
+    environment:
+      - FLAG=KUCSC{unicode_nfd_bypass}
+    ports:
+      - "6004:5000"
+    restart: unless-stopped
