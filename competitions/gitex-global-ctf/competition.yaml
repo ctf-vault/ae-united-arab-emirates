@@ -1,0 +1,38 @@
+schema_version: '1.0'
+id: gitex-global-ctf
+name: GITEX GLOBAL CTF
+country: AE
+organizer:
+  name: Dubai World Trade Centre (DWTC), CTF.ae and the UAE Cyber Security Council
+  website: https://www.gitex.com/
+website: https://www.gitex.com/ctf
+description: GITEX GLOBAL CTF is a capture-the-flag competition hosted at GITEX GLOBAL in Dubai by the Dubai World Trade Centre, CTF.ae and the UAE Cyber Security Council.
+metadata:
+  established_year: 2024
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: GITEX GLOBAL CTF official page
+  url: https://www.gitex.com/ctf
+  type: official_website
+  accessed: '2026-12-11'
+- title: 'CTF.ae: GITEX GLOBAL CTF 2024 - Quals'
+  url: https://gitex.ctf.ae/services/ctf/gitex-global-ctf-2024-quals/
+  type: other
+  accessed: '2026-12-11'
+- title: 'CTF.ae: GITEX GLOBAL CTF 2024 - Finals'
+  url: https://gitex.ctf.ae/services/ctf/gitex-global-ctf-2024-finals/
+  type: other
+  accessed: '2026-12-11'
+- title: 'CTF.ae: GITEX GLOBAL CTF 2025 - Quals'
+  url: https://gitex.ctf.ae/services/ctf/gitex-global-ctf-2025-quals/
+  type: other
+  accessed: '2026-12-11'
+- title: 'CTF.ae: GITEX GLOBAL CTF 2025 - Finals'
+  url: https://gitex.ctf.ae/services/ctf/gitex-global-ctf-2025-finals/
+  type: other
+  accessed: '2026-12-11'
+notes: The official GITEX page schedules the 2025 final across 13-14 October 2025; CTF.ae lists a 7-hour final on 13 October 2025. Per-stage statistics are recorded on the round records.

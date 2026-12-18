@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: final
+competition_id: gitex-global-ctf
+edition_year: 2025
+division_id: null
+name: Final
+original_name: Finals
+sequence: 2
+type: final
+delivery: onsite
+description: On-site final at GITEX GLOBAL, Dubai World Trade Centre.
+dates:
+  start: '2025-10-13'
+  end: '2025-10-14'
+statistics:
+  challenge_count: 25
+  participant_count: 70
+references:
+- title: 'CTF.ae: GITEX GLOBAL CTF 2025 - Finals'
+  url: https://gitex.ctf.ae/services/ctf/gitex-global-ctf-2025-finals/
+  type: other
+  accessed: '2026-12-11'
+verification: verified
+notes: The official GITEX schedule spans 13-14 October 2025; CTF.ae lists 13 October 2025 and a 7-hour final.

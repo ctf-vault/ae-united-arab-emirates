@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: qualification
+competition_id: gitex-global-ctf
+edition_year: 2024
+division_id: null
+name: Qualification
+original_name: Quals
+sequence: 1
+type: qualification
+delivery: online
+description: 24-hour online qualification round.
+dates:
+  start: '2024-09-30'
+  end: '2024-09-30'
+statistics:
+  challenge_count: 6
+  participant_count: 318
+references:
+- title: 'CTF.ae: GITEX GLOBAL CTF 2024 - Quals'
+  url: https://gitex.ctf.ae/services/ctf/gitex-global-ctf-2024-quals/
+  type: other
+  accessed: '2026-12-11'
+verification: verified
+notes: null

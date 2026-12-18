@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: gitex-global-ctf-2025
+competition_id: gitex-global-ctf
+year: 2025
+name: GITEX GLOBAL CTF 2025
+status: completed
+verification: verified
+dates:
+  start: '2025-10-08'
+  end: '2025-10-14'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: GITEX GLOBAL CTF official page
+  url: https://www.gitex.com/ctf
+  type: official_website
+  accessed: '2026-12-11'
+- title: 'CTF.ae: GITEX GLOBAL CTF 2025 - Quals'
+  url: https://gitex.ctf.ae/services/ctf/gitex-global-ctf-2025-quals/
+  type: other
+  accessed: '2026-12-11'
+- title: 'CTF.ae: GITEX GLOBAL CTF 2025 - Finals'
+  url: https://gitex.ctf.ae/services/ctf/gitex-global-ctf-2025-finals/
+  type: other
+  accessed: '2026-12-11'
+challenge_materials_imported: false
+notes: 'Qualification: 8 October 2025, online, 165 players, 3 challenges, 24 hours. Final: 13-14 October 2025 per the official GITEX schedule; CTF.ae reports 70 players, 25 challenges and 7 hours.'

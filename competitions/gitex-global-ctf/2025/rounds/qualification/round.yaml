@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: qualification
+competition_id: gitex-global-ctf
+edition_year: 2025
+division_id: null
+name: Qualification
+original_name: Quals
+sequence: 1
+type: qualification
+delivery: online
+description: 24-hour online qualification round.
+dates:
+  start: '2025-10-08'
+  end: '2025-10-08'
+statistics:
+  challenge_count: 3
+  participant_count: 165
+references:
+- title: 'CTF.ae: GITEX GLOBAL CTF 2025 - Quals'
+  url: https://gitex.ctf.ae/services/ctf/gitex-global-ctf-2025-quals/
+  type: other
+  accessed: '2026-12-11'
+verification: verified
+notes: null
