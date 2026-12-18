@@ -1,0 +1,36 @@
+schema_version: '1.0'
+id: dubai-police-ctf-2025
+competition_id: dubai-police-ctf
+year: 2025
+name: Dubai Police CTF 2025
+status: completed
+verification: corroborated
+dates:
+  start: '2025-10-11'
+  end: '2025-10-25'
+statistics:
+  participant_count: 930
+  challenge_count: null
+references:
+- title: 'CTF.ae: Dubai Police story'
+  url: https://ctf.ae/stories/dubai-police
+  type: other
+  accessed: '2026-12-11'
+- title: CTF.ae public event catalog
+  url: https://gitex.ctf.ae/services/ctf/public/
+  type: other
+  accessed: '2026-12-11'
+- title: 'CTF.ae: Dubai Police CTF 2025 - Pro Track Quals'
+  url: https://gitex.ctf.ae/services/ctf/dubai-police-ctf-2025-pro-track-quals/
+  type: other
+  accessed: '2026-12-11'
+- title: 'CTF.ae: Dubai Police CTF 2025 - Pro Track Finals'
+  url: https://gitex.ctf.ae/services/ctf/dubai-police-ctf-2025-pro-track-finals/
+  type: other
+  accessed: '2026-12-11'
+- title: 'Canadian University Dubai: CUD student wins first place in Dubai Police CTF 2025'
+  url: https://cud.ac.ae/news/cud-cybersecurity-student-wins-first-place-dubai-police-ctf-2025-competition
+  type: other
+  accessed: '2026-12-11'
+challenge_materials_imported: true
+notes: Approximately 930 participants per the CTF.ae story; the 2025 track pages repeat 883 players, 50 challenges and 10 hours on every track and stage. Qualifiers on 11 October 2025 and finals on 25 October 2025 for the schools, universities and professionals tracks. The season introduced an OT/hardware track with a physical scale model of Dubai at the Officers' Club. Per-stage statistics were not published. The imported challenge files come from a source that labels only Quals and Finals and does not identify a track, so their placement in the professionals division is an inference; the schools and universities divisions remain without imported challenge materials.

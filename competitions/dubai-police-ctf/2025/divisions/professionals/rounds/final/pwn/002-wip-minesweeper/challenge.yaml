@@ -1,0 +1,60 @@
+schema_version: '1.0'
+id: dubai-police-ctf-2025-professionals-final-pwn-002
+name: WIP_Minesweeper
+slug: 002-wip-minesweeper
+original_name: WIP_Minesweeper
+competition_id: dubai-police-ctf
+edition_year: 2025
+division_id: professionals
+round_id: final
+category: pwn
+original_category: PWN
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags:
+- Pwn
+authors: []
+organization: null
+provenance:
+  archive_id: deriv-security-ctf-writeups
+  source_type: git
+  repository: https://github.com/deriv-security/ctf-writeups
+  commit: fe26fdc71b265ddc7f2285afd24fae88c17caa29
+  original_path: 2025/Dubai-Police-CTF/Minesweeper
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: app
+    algorithm: sha256
+    value: a57a6053b9ea41d10706677b4da671e5b873eae1a0e3ed57d352239e4e35fc1f
+  - path: ld-linux-x86-64.so.2
+    algorithm: sha256
+    value: 4f961aefd1ecbc91b6de5980623aa389ca56e8bfb5f2a1d2a0b94b54b0fde894
+  - path: libc.so.6
+    algorithm: sha256
+    value: 331c688ea37e0deab0f9de409bbcfc7c69bfc88ef84907009e6426d6ca5128b6
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: deriv-security Dubai Police CTF 2025 challenge source
+  url: https://github.com/deriv-security/ctf-writeups/tree/fe26fdc71b265ddc7f2285afd24fae88c17caa29/2025/Dubai-Police-CTF/Minesweeper
+  type: third_party_archive
+  accessed: '2026-12-12'
+verification: unverified
+notes: Dubai Police CTF 2025 challenge from the deriv-security repository. The source does not state the round; it is archived under the professional final by maintainer decision, so the placement remains unverified. The released binary, matching libc and loader are preserved; the patched binary and reverse-engineering database are analysis material. No license file is present.

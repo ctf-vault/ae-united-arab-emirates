@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: main
+competition_id: dubai-police-ctf
+edition_year: 2020
+division_id: null
+name: Main
+original_name: Dubai Police CTF 2020
+sequence: 1
+type: other
+delivery: unknown
+description: Official writeup set from the Dubai Police CTF 2020 repository; the source does not identify stage or track.
+dates:
+  start: '2020-10-21'
+  end: '2020-11-04'
+statistics:
+  challenge_count: null
+  participant_count: 250
+references:
+- title: DPCTF20 official writeup repository
+  url: https://github.com/Isra-Mosad/DPCTF20
+  type: third_party_archive
+  accessed: '2026-12-12'
+- title: 'CTF.ae: Dubai Police story'
+  url: https://ctf.ae/stories/dubai-police
+  type: other
+  accessed: '2026-12-11'
+verification: unverified
+notes: The Isra-Mosad/DPCTF20 repository contains 15 official writeups but no challenge files and no round or division labels. The round is a documentation container, not evidence of a single in-platform stage.

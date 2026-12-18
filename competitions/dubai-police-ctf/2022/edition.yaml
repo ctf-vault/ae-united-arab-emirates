@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: dubai-police-ctf-2022
+competition_id: dubai-police-ctf
+year: 2022
+name: Dubai Police CTF 2022
+status: completed
+verification: corroborated
+dates:
+  start: '2022-09-28'
+  end: '2022-10-12'
+statistics:
+  participant_count: 460
+  challenge_count: null
+references:
+- title: 'CTF.ae: Dubai Police story'
+  url: https://ctf.ae/stories/dubai-police
+  type: other
+  accessed: '2026-12-11'
+- title: CTF.ae public event catalog
+  url: https://gitex.ctf.ae/services/ctf/public/
+  type: other
+  accessed: '2026-12-11'
+challenge_materials_imported: false
+notes: Approximately 460 participants per the CTF.ae Dubai Police story; the edition's track pages repeat 531 players, 12 challenges and 5 hours across all tracks and stages. Qualifiers on 2022-09-28; finals on 2022-10-12. The story places the finals at GITEX Global. Exact per-stage statistics were not published.

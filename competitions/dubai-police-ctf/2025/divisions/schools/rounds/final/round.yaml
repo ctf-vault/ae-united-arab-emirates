@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: final
+competition_id: dubai-police-ctf
+edition_year: 2025
+division_id: schools
+name: Final
+original_name: Finals
+sequence: 2
+type: final
+delivery: onsite
+description: 10-hour on-site final in Dubai.
+dates:
+  start: '2025-10-25'
+  end: '2025-10-25'
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: 'CTF.ae: Dubai Police CTF 2025 - Schools Track Finals'
+  url: https://gitex.ctf.ae/services/ctf/dubai-police-ctf-2025-schools-track-finals/
+  type: other
+  accessed: '2026-12-11'
+verification: corroborated
+notes: CTF.ae reports 883 players, 50 challenges and 10 hours on every 2025 track page; per-track statistics are not published.

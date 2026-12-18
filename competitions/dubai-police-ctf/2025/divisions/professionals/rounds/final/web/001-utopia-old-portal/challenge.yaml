@@ -1,0 +1,96 @@
+schema_version: '1.0'
+id: dubai-police-ctf-2025-professionals-final-web-001
+name: Utopia Old Portal
+slug: 001-utopia-old-portal
+original_name: Utopia Old Portal
+competition_id: dubai-police-ctf
+edition_year: 2025
+division_id: professionals
+round_id: final
+category: web
+original_category: Web
+description: Utopia City has deployed a government portal for citizens to contact city officials and access services. The portal allows users to submit contact forms with configurable options.
+difficulty:
+  value: null
+  source: unknown
+tags:
+- Web
+authors: []
+organization: null
+provenance:
+  archive_id: deriv-security-ctf-writeups
+  source_type: git
+  repository: https://github.com/deriv-security/ctf-writeups
+  commit: fe26fdc71b265ddc7f2285afd24fae88c17caa29
+  original_path: 2025/Dubai-Police-CTF/UtopiaOldPortal
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: Dockerfile
+    algorithm: sha256
+    value: ad5d0fcdb20ceaed245b1d84fff1d6bc451ead0bed1cb2ffba3493c5f699103e
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: f0feec4d446ec479bd379cdaa82bdaf0566a9fdf5d6c3170457915c4f1ef21dd
+  - path: public.zip
+    algorithm: sha256
+    value: 0592a0649fbe2224e84e6ff7fbc91eacea3ed803445282b3fc87d1147f2e3b8b
+  - path: src/.dockerignore
+    algorithm: sha256
+    value: 16d30e4462189fb14dd611bdb708c510630c576a1f35b9383e89a4352da36c97
+  - path: src/.gitignore
+    algorithm: sha256
+    value: 16d30e4462189fb14dd611bdb708c510630c576a1f35b9383e89a4352da36c97
+  - path: src/app.js
+    algorithm: sha256
+    value: 207facd57d65e6d2fc5f62f5b2779f42b181d7075aaf1f26d8182dbfbd8e8187
+  - path: src/package-lock.json
+    algorithm: sha256
+    value: 63e642d8bbf584c4c179e577abf7685a3f58cf9ecdf0a4d06209021bcbf053db
+  - path: src/package.json
+    algorithm: sha256
+    value: 3028b7d1e725f82c4abe660feb6134302a55e88f583c92d1ee67cf2abefb0129
+  - path: src/public/css/style.css
+    algorithm: sha256
+    value: 86190b31ecb47e04beb1d03c50fdb22501d02e960d28b56752efddbc23efef7a
+  - path: src/public/js/main.js
+    algorithm: sha256
+    value: 6f48b9e3033db7059839244914f475ac231f6af6ee45502ca697fac6c14d958a
+  - path: src/views/contact.handlebars
+    algorithm: sha256
+    value: 0d57277a3d0fca150568ab140367681e997d2e3be9c7acc3cf7e6790bbc266dc
+  - path: src/views/error.handlebars
+    algorithm: sha256
+    value: b305e28c265a56a53b973c71b07cc010bdc037d82a25baca967c3082666d3dda
+  - path: src/views/home.handlebars
+    algorithm: sha256
+    value: 57966be4e04ee78d02c549cec18bd274d829ed883cda6c20a054f0bd6abcacc5
+  - path: src/views/layouts/main.handlebars
+    algorithm: sha256
+    value: 91b97a3fde01c83547be4c4b6533246773093d4ae96d556a45f4a5b42a3edfdb
+  - path: src/views/services.handlebars
+    algorithm: sha256
+    value: 001ff81a8dc21d77718aa1bbc78822a87b7a0e27a89aacba7c186da1732398f8
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: deriv-security Dubai Police CTF 2025 challenge source
+  url: https://github.com/deriv-security/ctf-writeups/tree/fe26fdc71b265ddc7f2285afd24fae88c17caa29/2025/Dubai-Police-CTF/UtopiaOldPortal
+  type: third_party_archive
+  accessed: '2026-12-12'
+verification: unverified
+notes: Dubai Police CTF 2025 challenge from the deriv-security repository. The source does not state the round; it is archived under the professional final by maintainer decision, so the placement remains unverified. The deployment tree and public handout are preserved. No license file is present.

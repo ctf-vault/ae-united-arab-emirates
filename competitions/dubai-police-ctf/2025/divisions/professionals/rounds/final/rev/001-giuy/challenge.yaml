@@ -1,0 +1,54 @@
+schema_version: '1.0'
+id: dubai-police-ctf-2025-professionals-final-rev-001
+name: Giuy
+slug: 001-giuy
+original_name: Giuy
+competition_id: dubai-police-ctf
+edition_year: 2025
+division_id: professionals
+round_id: final
+category: rev
+original_category: Reverse Engineering
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags:
+- Reverse
+authors: []
+organization: null
+provenance:
+  archive_id: gmanctf-2025-dubai-police-ctf
+  source_type: git
+  repository: https://github.com/gmanctf/2025-Dubai-Police-CTF
+  commit: 17a202b92d79c7adabbffb6e2409fd0949caa9c4
+  original_path: Finals/Giuy
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: Giuy.exe
+    algorithm: sha256
+    value: eff939e31ba968c4097967563a0cba3d71e977fe6f6cdc0dc8f746b60c797820
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: gmanctf Dubai Police CTF 2025 challenge source
+  url: https://github.com/gmanctf/2025-Dubai-Police-CTF/tree/17a202b92d79c7adabbffb6e2409fd0949caa9c4/Finals/Giuy
+  type: third_party_archive
+  accessed: '2026-12-12'
+verification: corroborated
+notes: Dubai Police CTF 2025 final challenge, placed in the professional division. The gmanctf source labels only Quals/Finals and does not identify a track, so the division placement is an inference. The gmanctf writeup places the challenge in the finals and labels it Reverse Engineering; the writeup is marked unsolved. Only the released binary is present. The challenge-source repository has no license file; the gmanctf writeup repository is MIT-licensed.

@@ -1,0 +1,55 @@
+schema_version: '1.0'
+id: dubai-police-ctf-2025-professionals-qualification-web-001
+name: Utopia Smart City Property Management
+slug: 001-utopia-smart-city-property-management
+original_name: Utopia Smart City Property Management
+competition_id: dubai-police-ctf
+edition_year: 2025
+division_id: professionals
+round_id: qualification
+category: web
+original_category: Web
+description: Explore the advanced property management system of UTOPIA Smart City. This sophisticated platform manages residential properties with multiple user roles and complex database interactions. Can you bypass authentication, escalate privileges, and extract sensitive data from the smart city's property database?
+difficulty:
+  value: null
+  source: unknown
+tags:
+- Web
+- SQLi
+authors: []
+organization: null
+provenance:
+  archive_id: gmanctf-2025-dubai-police-ctf
+  source_type: git
+  repository: https://github.com/gmanctf/2025-Dubai-Police-CTF
+  commit: 17a202b92d79c7adabbffb6e2409fd0949caa9c4
+  original_path: Quals/Utopia Smart City Property Management
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: public.zip
+    algorithm: sha256
+    value: f2c07cd669ae0c23a123abd6df0f9000923575454e4008a42c26a56ee0ade146
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: gmanctf Dubai Police CTF 2025 challenge source
+  url: https://github.com/gmanctf/2025-Dubai-Police-CTF/tree/17a202b92d79c7adabbffb6e2409fd0949caa9c4/Quals/Utopia Smart City Property Management
+  type: third_party_archive
+  accessed: '2026-12-12'
+verification: corroborated
+notes: Dubai Police CTF 2025 qualifier challenge, placed in the professional division. The gmanctf source labels only Quals/Finals and does not identify a track, so the division placement is an inference. The gmanctf writeup places the challenge in the qualifiers and labels it Web. The gmanctf public handout is preserved. A fuller deployment tree and an independent participant writeup and exploit are also available. The challenge-source repositories have no license file; the gmanctf writeup repository is MIT-licensed.

@@ -1,0 +1,9 @@
+schema_version: '1.0'
+id: professionals
+name: Professionals
+original_name: Pro Track
+competition_id: dubai-police-ctf
+edition_year: 2024
+description: Working cybersecurity professionals.
+verification: verified
+notes: null

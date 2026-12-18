@@ -1,0 +1,54 @@
+schema_version: '1.0'
+id: dubai-police-ctf-2025-professionals-final-programming-001
+name: Emoji Classifier
+slug: 001-emoji-classifier
+original_name: Emoji Classifier
+competition_id: dubai-police-ctf
+edition_year: 2025
+division_id: professionals
+round_id: final
+category: programming
+original_category: Coding
+description: Your task is to find the mislabeled entries and submit their IDs to get the flag.
+difficulty:
+  value: null
+  source: unknown
+tags:
+- Coding
+authors: []
+organization: null
+provenance:
+  archive_id: gmanctf-2025-dubai-police-ctf
+  source_type: git
+  repository: https://github.com/gmanctf/2025-Dubai-Police-CTF
+  commit: 17a202b92d79c7adabbffb6e2409fd0949caa9c4
+  original_path: Finals/Emoji Classifier
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: emoji_dataset.csv
+    algorithm: sha256
+    value: 00ab840111650633f3652086b8566ebf698845e081eb7aada9ae05419960e78e
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: gmanctf Dubai Police CTF 2025 challenge source
+  url: https://github.com/gmanctf/2025-Dubai-Police-CTF/tree/17a202b92d79c7adabbffb6e2409fd0949caa9c4/Finals/Emoji Classifier
+  type: third_party_archive
+  accessed: '2026-12-12'
+verification: corroborated
+notes: Dubai Police CTF 2025 final challenge, placed in the professional division. The gmanctf source labels only Quals/Finals and does not identify a track, so the division placement is an inference. The gmanctf writeup places the challenge in the finals and labels it Coding. Only the released dataset is present. The challenge-source repository has no license file; the gmanctf writeup repository is MIT-licensed.

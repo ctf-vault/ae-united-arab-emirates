@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: final
+competition_id: dubai-police-ctf
+edition_year: 2022
+division_id: professionals
+name: Final
+original_name: Finals
+sequence: 2
+type: final
+delivery: onsite
+description: On-site final for the Professionals track in Dubai.
+dates:
+  start: '2022-10-12'
+  end: '2022-10-12'
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: 'CTF.ae: Dubai Police CTF 2022 - Professionals Track Finals'
+  url: https://gitex.ctf.ae/services/ctf/dubai-police-ctf-2022-pro-track-finals/
+  type: other
+  accessed: '2026-12-11'
+- title: CTF.ae public event catalog
+  url: https://gitex.ctf.ae/services/ctf/public/
+  type: other
+  accessed: '2026-12-11'
+verification: corroborated
+notes: CTF.ae repeats edition-level figures on every track and stage page; per-stage statistics are not published.

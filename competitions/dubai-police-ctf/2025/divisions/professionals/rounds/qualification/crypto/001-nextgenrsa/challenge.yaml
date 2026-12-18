@@ -1,0 +1,55 @@
+schema_version: '1.0'
+id: dubai-police-ctf-2025-professionals-qualification-crypto-001
+name: NextGenRSA
+slug: 001-nextgenrsa
+original_name: NextGenRSA
+competition_id: dubai-police-ctf
+edition_year: 2025
+division_id: professionals
+round_id: qualification
+category: crypto
+original_category: Crypto
+description: After the creation of quantum computers, RSA is no longer secure. However, researchers have developed a new variant of RSA that is believed to be secure against quantum attacks.
+difficulty:
+  value: null
+  source: unknown
+tags:
+- Crypto
+- RSA
+authors: []
+organization: null
+provenance:
+  archive_id: gmanctf-2025-dubai-police-ctf
+  source_type: git
+  repository: https://github.com/gmanctf/2025-Dubai-Police-CTF
+  commit: 17a202b92d79c7adabbffb6e2409fd0949caa9c4
+  original_path: Quals/NextGenRSA
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: challenge.py
+    algorithm: sha256
+    value: 57c6bfc5b5f39d1f6c22e0956813ff8424fd605816034125f8db835ad5e09e60
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: gmanctf Dubai Police CTF 2025 challenge source
+  url: https://github.com/gmanctf/2025-Dubai-Police-CTF/tree/17a202b92d79c7adabbffb6e2409fd0949caa9c4/Quals/NextGenRSA
+  type: third_party_archive
+  accessed: '2026-12-12'
+verification: corroborated
+notes: Dubai Police CTF 2025 qualifier challenge, placed in the professional division. The gmanctf source labels only Quals/Finals and does not identify a track, so the division placement is an inference. The gmanctf writeup places the challenge in the qualifiers and labels it Crypto. The released artifact is the challenge script. An independent participant solver is also available. The challenge-source repositories have no license file; the gmanctf writeup repository is MIT-licensed.

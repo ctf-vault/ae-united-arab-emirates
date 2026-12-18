@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: dubai-police-ctf-2020
+competition_id: dubai-police-ctf
+year: 2020
+name: Dubai Police CTF 2020
+status: completed
+verification: corroborated
+dates:
+  start: '2020-10-21'
+  end: '2020-11-04'
+statistics:
+  participant_count: 250
+  challenge_count: null
+references:
+- title: 'CTF.ae: Dubai Police story'
+  url: https://ctf.ae/stories/dubai-police
+  type: other
+  accessed: '2026-12-11'
+- title: 'Khaleej Times: Dubai Police launch cybersecurity competition'
+  url: https://www.khaleejtimes.com/uae/dubai-police-launch-cybersecurity-competition
+  type: other
+  accessed: '2026-12-11'
+- title: CTF.ae public event catalog
+  url: https://gitex.ctf.ae/services/ctf/public/
+  type: other
+  accessed: '2026-12-11'
+challenge_materials_imported: true
+notes: Approximately 250 participants per the CTF.ae Dubai Police story; the edition's track pages repeat 368 players, 25 challenges and 24 hours across all tracks and stages. Qualifiers on 2020-10-21; finals on 2020-11-04. The story describes the 2020 season as online. The edition had Professionals, Schools and Universities tracks, but the imported writeup set carries no track or stage labels. The 15 challenge records are therefore held in a single documented main round instead of being assigned to divisions or stages without evidence.

@@ -1,0 +1,54 @@
+schema_version: '1.0'
+id: dubai-police-ctf-2020-main-web-002
+name: Funky Login
+slug: 002-funky-login
+original_name: Funky Login
+competition_id: dubai-police-ctf
+edition_year: 2020
+division_id: null
+round_id: main
+category: web
+original_category: Web
+description: null
+difficulty:
+  value: Beginner
+  source: organizer
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: isra-mosad-dpctf20
+  source_type: git
+  repository: https://github.com/Isra-Mosad/DPCTF20
+  commit: 02dc0e2bcb8ff397185cb78abea2677a8a2b0f2d
+  original_path: Writeups/Web/funky_login.md
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: DPCTF20 writeup (self-described official)
+  url: https://github.com/Isra-Mosad/DPCTF20/blob/02dc0e2bcb8ff397185cb78abea2677a8a2b0f2d/Writeups/Web/funky_login.md
+  type: writeup
+  accessed: '2026-12-12'
+- title: DPCTF20 repository
+  url: https://github.com/Isra-Mosad/DPCTF20
+  type: third_party_archive
+  accessed: '2026-12-12'
+verification: unverified
+notes: Dubai Police CTF 2020 writeup from the self-described official DPCTF20 repository (Isra-Mosad/DPCTF20); Dubai Police or CTF.ae authorization was not independently verified. The repository provides writeups only, with no challenge distribution files and no round or division labels, so original/ intentionally contains no source artifacts. No license file is present.

@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: dubai-police-ctf-2023
+competition_id: dubai-police-ctf
+year: 2023
+name: Dubai Police CTF 2023
+status: completed
+verification: corroborated
+dates:
+  start: '2023-02-14'
+  end: '2023-02-28'
+statistics:
+  participant_count: 600
+  challenge_count: null
+references:
+- title: 'CTF.ae: Dubai Police story'
+  url: https://ctf.ae/stories/dubai-police
+  type: other
+  accessed: '2026-12-11'
+- title: CTF.ae public event catalog
+  url: https://gitex.ctf.ae/services/ctf/public/
+  type: other
+  accessed: '2026-12-11'
+challenge_materials_imported: false
+notes: Approximately 600 participants per the CTF.ae Dubai Police story; the edition's track pages repeat 1,408 players, 45 challenges and 12 hours across all tracks and stages. Qualifiers on 2023-02-14; finals on 2023-02-28. The story places the edition at the World Police Summit. Exact per-stage statistics were not published.

@@ -1,0 +1,96 @@
+schema_version: '1.0'
+id: dubai-police-ctf-2025-professionals-final-web-002
+name: Utopia Corrupted City
+slug: 002-utopia-corrupted-city
+original_name: Utopia Corrupted City
+competition_id: dubai-police-ctf
+edition_year: 2025
+division_id: professionals
+round_id: final
+category: web
+original_category: Web
+description: Shall you behold my revenge :) A property management web application for Utopia Smart City with authentication and CRUD operations for properties.
+difficulty:
+  value: null
+  source: unknown
+tags:
+- Web
+authors: []
+organization: null
+provenance:
+  archive_id: deriv-security-ctf-writeups
+  source_type: git
+  repository: https://github.com/deriv-security/ctf-writeups
+  commit: fe26fdc71b265ddc7f2285afd24fae88c17caa29
+  original_path: 2025/Dubai-Police-CTF/UtopiaCorruptedCity
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: public.zip
+    algorithm: sha256
+    value: b16a7ef5942d399c993d6b457ab1b6351412966510cbac5a86bc054a1a4255c4
+  - path: src/add-property.php
+    algorithm: sha256
+    value: dff55bc3ede5a5928f079d69b6112642c63b6cec8961496889163200edbe9806
+  - path: src/assets/js/main.js
+    algorithm: sha256
+    value: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: src/assets/styles.css
+    algorithm: sha256
+    value: 62932bb09392e130c8e207399c289eca75e7d323857fd9cc39bcf8485f6b8a30
+  - path: src/dashboard.php
+    algorithm: sha256
+    value: 1e0dc9a44db887f77da3674fd354134b15b7b2df1122b8355d06436f44601f4b
+  - path: src/delete-property.php
+    algorithm: sha256
+    value: d6115f82b046288a9809702d881de24077f5d8314cea9d53368ffc110742a0b6
+  - path: src/edit-property.php
+    algorithm: sha256
+    value: 4df42ee059863538834f3dd409fcb95b99137fa6405f003d8af853e2114080d1
+  - path: src/includes/auth.php
+    algorithm: sha256
+    value: 0b14668b43891111993a494d4e8199bd0363f8bfe93660b06e15e0507c1db5cc
+  - path: src/includes/config.php
+    algorithm: sha256
+    value: 1f401b10a3cc122581ff206fb75639715e6c7625c1a289c341d475290c3e7409
+  - path: src/includes/db.php
+    algorithm: sha256
+    value: 3f73f29061396a95f6986c4fef659c6cb9ad37b5e743db9cdf19a1d2b1f58477
+  - path: src/includes/functions.php
+    algorithm: sha256
+    value: 2e0b6ad0927a15a2149cb6e01ef9f3fe73cf713aa0e5fa305fb33a6158e05733
+  - path: src/index.php
+    algorithm: sha256
+    value: a961a21695469eae4ab9efa5369241a6031f77d2024d8460a0d9e7810398fb6c
+  - path: src/login.php
+    algorithm: sha256
+    value: a3ebf8147f3263e8b9a2c5100e8958f8e4580931fd20a545f091060f4686a8ae
+  - path: src/logout.php
+    algorithm: sha256
+    value: 9f42b86ba0affd0c59a90bd39ee780ca822f5cabcaa33b82ad29aa0e3e3de49f
+  - path: src/property.php
+    algorithm: sha256
+    value: d1af33a87cedd39ec9a003d586ff4bb1d7b9192969473504650e9002b54d4890
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: deriv-security Dubai Police CTF 2025 challenge source
+  url: https://github.com/deriv-security/ctf-writeups/tree/fe26fdc71b265ddc7f2285afd24fae88c17caa29/2025/Dubai-Police-CTF/UtopiaCorruptedCity
+  type: third_party_archive
+  accessed: '2026-12-12'
+verification: unverified
+notes: Dubai Police CTF 2025 challenge from the deriv-security repository. The source does not state the round; it is archived under the professional final by maintainer decision, so the placement remains unverified. The public handout and deployment source are preserved. No license file is present.

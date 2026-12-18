@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: dubai-police-ctf-2021
+competition_id: dubai-police-ctf
+year: 2021
+name: Dubai Police CTF 2021
+status: completed
+verification: corroborated
+dates:
+  start: null
+  end: null
+statistics:
+  participant_count: 370
+  challenge_count: null
+references:
+- title: 'CTF.ae: Dubai Police story'
+  url: https://ctf.ae/stories/dubai-police
+  type: other
+  accessed: '2026-12-11'
+challenge_materials_imported: false
+notes: Approximately 370 participants per the CTF.ae Dubai Police story. The CTF.ae public catalog has no 2021 Dubai Police entry, so dates, tracks and format are not independently documented.

@@ -1,0 +1,54 @@
+schema_version: '1.0'
+id: dubai-police-ctf-2025-professionals-final-crypto-002
+name: PostECSDA2
+slug: 002-postecsda2
+original_name: PostECSDA2
+competition_id: dubai-police-ctf
+edition_year: 2025
+division_id: professionals
+round_id: final
+category: crypto
+original_category: Crypto
+description: 'In Tech City, grudges are written in code. A disgruntled engineer once pushed a subtle, spiteful patch into a beloved service - not to break it, but to make it remember. Now the system answers with cold, personal riddles: responses that echo past slights, log entries that point at old aliases, and access controls that only open when you perform the exact sequence the saboteur expected.'
+difficulty:
+  value: null
+  source: unknown
+tags:
+- Crypto
+authors: []
+organization: null
+provenance:
+  archive_id: gmanctf-2025-dubai-police-ctf
+  source_type: git
+  repository: https://github.com/gmanctf/2025-Dubai-Police-CTF
+  commit: 17a202b92d79c7adabbffb6e2409fd0949caa9c4
+  original_path: Finals/PostECSDA2
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: challenge.py
+    algorithm: sha256
+    value: 6fa60039bd0c2c6e095cd3689f34a12d33105e27395eb9d165f4f9b7a5af2069
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: gmanctf Dubai Police CTF 2025 challenge source
+  url: https://github.com/gmanctf/2025-Dubai-Police-CTF/tree/17a202b92d79c7adabbffb6e2409fd0949caa9c4/Finals/PostECSDA2
+  type: third_party_archive
+  accessed: '2026-12-12'
+verification: corroborated
+notes: Dubai Police CTF 2025 final challenge, placed in the professional division. The gmanctf source labels only Quals/Finals and does not identify a track, so the division placement is an inference. The gmanctf writeup places the challenge in the finals and labels it Crypto. PostECSDA2 is distinct from PostECSDA. The challenge-source repository has no license file; the gmanctf writeup repository is MIT-licensed.

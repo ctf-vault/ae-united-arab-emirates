@@ -1,0 +1,54 @@
+schema_version: '1.0'
+id: dubai-police-ctf-2025-professionals-final-crypto-001
+name: PostECSDA
+slug: 001-postecsda
+original_name: PostECSDA
+competition_id: dubai-police-ctf
+edition_year: 2025
+division_id: professionals
+round_id: final
+category: crypto
+original_category: Crypto
+description: 'In the heart of Tech City, every system is guarded by layers of cryptography. One network in particular - branded as PostECDSA - protects its gates not with passwords or handshakes, but with a strict ECDSA verification test. No signals to capture, no packets to sniff: you stand face-to-face with a server that demands your signature as proof of worth. To enter this city of circuits and glass, you must outsmart the code that was meant to be unbreakable.'
+difficulty:
+  value: null
+  source: unknown
+tags:
+- Crypto
+authors: []
+organization: null
+provenance:
+  archive_id: gmanctf-2025-dubai-police-ctf
+  source_type: git
+  repository: https://github.com/gmanctf/2025-Dubai-Police-CTF
+  commit: 17a202b92d79c7adabbffb6e2409fd0949caa9c4
+  original_path: Finals/PostECSDA
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: challenge.py
+    algorithm: sha256
+    value: cd7cbe34d7fbf9ddcc2419cf792674c72fe9c87ee7e45f6bd55f7ecc52c41d22
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: gmanctf Dubai Police CTF 2025 challenge source
+  url: https://github.com/gmanctf/2025-Dubai-Police-CTF/tree/17a202b92d79c7adabbffb6e2409fd0949caa9c4/Finals/PostECSDA
+  type: third_party_archive
+  accessed: '2026-12-12'
+verification: corroborated
+notes: Dubai Police CTF 2025 final challenge, placed in the professional division. The gmanctf source labels only Quals/Finals and does not identify a track, so the division placement is an inference. The gmanctf directory spells the name PostECSDA while the deriv-security writeup uses PostECDSA; the challenge description and code match, so the deriv material is treated as a second representation of this challenge. The gmanctf writeup places the challenge in the finals. The challenge-source repositories have no license file; the gmanctf writeup repository is MIT-licensed.

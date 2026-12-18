@@ -1,0 +1,55 @@
+schema_version: '1.0'
+id: dubai-police-ctf-2025-professionals-final-ai-ml-001
+name: Crack the Vault
+slug: 001-crack-the-vault
+original_name: Crack the Vault
+competition_id: dubai-police-ctf
+edition_year: 2025
+division_id: professionals
+round_id: final
+category: ai-ml
+original_category: AI
+description: In this coding challenge, the user is given images of employees and needs to find those with access to the secret room.
+difficulty:
+  value: null
+  source: unknown
+tags:
+- AI
+- Model-Inversion
+authors: []
+organization: null
+provenance:
+  archive_id: gmanctf-2025-dubai-police-ctf
+  source_type: git
+  repository: https://github.com/gmanctf/2025-Dubai-Police-CTF
+  commit: 17a202b92d79c7adabbffb6e2409fd0949caa9c4
+  original_path: Finals/crack the vault
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: model.h5
+    algorithm: sha256
+    value: 2086996fc8cc443ed7fa6310dba2974e87167045d91fa566eee3ac50a38ba671
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: gmanctf Dubai Police CTF 2025 challenge source
+  url: https://github.com/gmanctf/2025-Dubai-Police-CTF/tree/17a202b92d79c7adabbffb6e2409fd0949caa9c4/Finals/crack the vault
+  type: third_party_archive
+  accessed: '2026-12-12'
+verification: corroborated
+notes: Dubai Police CTF 2025 final challenge, placed in the professional division. The gmanctf source labels only Quals/Finals and does not identify a track, so the division placement is an inference. The gmanctf writeup places the challenge in the finals and labels it AI. The released model is a 63 MB HDF5 file preserved unchanged. The challenge-source repository has no license file; the gmanctf writeup repository is MIT-licensed.

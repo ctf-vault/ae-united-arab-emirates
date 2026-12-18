@@ -1,0 +1,66 @@
+schema_version: '1.0'
+id: dubai-police-ctf-2025-professionals-final-pwn-001
+name: Heist
+slug: 001-heist
+original_name: Heist
+competition_id: dubai-police-ctf
+edition_year: 2025
+division_id: professionals
+round_id: final
+category: pwn
+original_category: PWN
+description: Nothing to say here, move along. A TCP-based pwn challenge with a format string vulnerability.
+difficulty:
+  value: null
+  source: unknown
+tags:
+- Pwn
+authors: []
+organization: null
+provenance:
+  archive_id: deriv-security-ctf-writeups
+  source_type: git
+  repository: https://github.com/deriv-security/ctf-writeups
+  commit: fe26fdc71b265ddc7f2285afd24fae88c17caa29
+  original_path: 2025/Dubai-Police-CTF/Heist
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: Dockerfile
+    algorithm: sha256
+    value: 2c2538bbb1e3791b150d9dd197fe6406a72c23d64b5dbcc48fd386cb457d3bb9
+  - path: src/app
+    algorithm: sha256
+    value: dd1da3cd6b3d6d2ff0fc59fcb8eebe6d46af9030d1f7ffe58214718427d1a1c8
+  - path: src/flag
+    algorithm: sha256
+    value: 873edc3f0f820e471172a04f373e32f63feca7d73bea70478b915a4e3ca197a1
+  - path: start.sh
+    algorithm: sha256
+    value: e9c864fd21d4e3bccc85a79281b0a556616651f0017c3559ba3e8ec851695f93
+  - path: ynetd
+    algorithm: sha256
+    value: 481a6381e16a7e177c54533537cb63a3b48e500f6f39dea7cc9dd3e42cdb22cb
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: deriv-security Dubai Police CTF 2025 challenge source
+  url: https://github.com/deriv-security/ctf-writeups/tree/fe26fdc71b265ddc7f2285afd24fae88c17caa29/2025/Dubai-Police-CTF/Heist
+  type: third_party_archive
+  accessed: '2026-12-12'
+verification: unverified
+notes: Dubai Police CTF 2025 challenge from the deriv-security repository. The source does not state the round; it is archived under the professional final by maintainer decision, so the placement remains unverified. The released deployment files are preserved. No license file is present.

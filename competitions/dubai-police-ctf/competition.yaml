@@ -1,0 +1,38 @@
+schema_version: '1.0'
+id: dubai-police-ctf
+name: Dubai Police CTF
+country: AE
+organizer:
+  name: Dubai Police
+  website: https://www.dubaipolice.gov.ae/
+website: https://dp.ctf.ae/
+description: Dubai Police CTF is Dubai Police's national capture-the-flag programme, running since 2020 with separate schools, universities and professionals tracks.
+metadata:
+  established_year: 2020
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: 'CTF.ae: Dubai Police story'
+  url: https://ctf.ae/stories/dubai-police
+  type: other
+  accessed: '2026-12-11'
+- title: 'CTF.ae: Dubai Police CTF 2025 - Pro Track Quals'
+  url: https://gitex.ctf.ae/services/ctf/dubai-police-ctf-2025-pro-track-quals/
+  type: other
+  accessed: '2026-12-11'
+- title: 'CTF.ae: Dubai Police CTF 2025 - Pro Track Finals'
+  url: https://gitex.ctf.ae/services/ctf/dubai-police-ctf-2025-pro-track-finals/
+  type: other
+  accessed: '2026-12-11'
+- title: 'Khaleej Times: Dubai Police launch cybersecurity competition'
+  url: https://www.khaleejtimes.com/uae/dubai-police-launch-cybersecurity-competition
+  type: other
+  accessed: '2026-12-11'
+- title: 'Canadian University Dubai: CUD student wins first place in Dubai Police CTF 2025'
+  url: https://cud.ac.ae/news/cud-cybersecurity-student-wins-first-place-dubai-police-ctf-2025-competition
+  type: other
+  accessed: '2026-12-11'
+notes: CTF.ae reports six seasons from 2020 to 2025, with approximately 250, 370, 460, 600, 720 and 930 participants. The public catalog lists qualifying and final stages for 2020 and 2022-2025, but has no 2021 Dubai Police entry. Track and stage pages repeat edition-level figures, so per-stage statistics are not recorded. The official DP CTF site (dp.ctf.ae) returned HTTP 522 during research.

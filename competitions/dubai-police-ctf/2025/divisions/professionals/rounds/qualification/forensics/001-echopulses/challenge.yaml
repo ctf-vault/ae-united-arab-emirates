@@ -1,0 +1,55 @@
+schema_version: '1.0'
+id: dubai-police-ctf-2025-professionals-qualification-forensics-001
+name: EchoPulses
+slug: 001-echopulses
+original_name: EchoPulses
+competition_id: dubai-police-ctf
+edition_year: 2025
+division_id: professionals
+round_id: qualification
+category: forensics
+original_category: DFIR
+description: An attacker gained access to a web server by exploiting a vulnerability. Analyze the provided artifacts to identify the commands the attacker executed and analyze the IOCs.
+difficulty:
+  value: null
+  source: unknown
+tags:
+- DFIR
+- pcap
+authors: []
+organization: null
+provenance:
+  archive_id: gmanctf-2025-dubai-police-ctf
+  source_type: git
+  repository: https://github.com/gmanctf/2025-Dubai-Police-CTF
+  commit: 17a202b92d79c7adabbffb6e2409fd0949caa9c4
+  original_path: Quals/EchoPulses
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: WebServer.pcap
+    algorithm: sha256
+    value: b7f112dd8a2478b7e12971d8be90d01471430216e31727552c7bc5e458cecf15
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: gmanctf Dubai Police CTF 2025 challenge source
+  url: https://github.com/gmanctf/2025-Dubai-Police-CTF/tree/17a202b92d79c7adabbffb6e2409fd0949caa9c4/Quals/EchoPulses
+  type: third_party_archive
+  accessed: '2026-12-12'
+verification: corroborated
+notes: Dubai Police CTF 2025 qualifier challenge, placed in the professional division. The gmanctf source labels only Quals/Finals and does not identify a track, so the division placement is an inference. The gmanctf writeup places the challenge in the qualifiers and labels it DFIR. The released artifact is a packet capture. An independent participant analysis is also available. The challenge-source repositories have no license file; the gmanctf writeup repository is MIT-licensed.
