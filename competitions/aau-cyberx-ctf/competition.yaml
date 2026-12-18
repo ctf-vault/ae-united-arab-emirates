@@ -1,0 +1,26 @@
+schema_version: '1.0'
+id: aau-cyberx-ctf
+name: AAU CyberX CTF
+country: AE
+organizer:
+  name: Al Ain University with CyberElites, under the UAE Cyber Security Council
+  website: https://www.aau.ac.ae/
+website: https://engineering.aau.ac.ae/en/news/2026/aau-drives-innovation-in-digital-defense-through-ctf-competition
+description: The AAU CyberX CTF is a student capture-the-flag competition held during AAU CyberX Day at Al Ain University's Abu Dhabi campus and hosted by CyberElites.
+metadata:
+  established_year: null
+  recurring: null
+  formats:
+  - jeopardy
+status: unknown
+verification: verified
+references:
+- title: 'Al Ain University: AAU CyberX CTF Competition'
+  url: https://engineering.aau.ac.ae/en/news/2026/aau-drives-innovation-in-digital-defense-through-ctf-competition
+  type: official_website
+  accessed: '2026-12-12'
+- title: 'Exploit3rs: UAE student CTF calendar'
+  url: https://www.exploit3rs.ae/blog/ctf-competitions-for-students-in-the-uae-the-yearly-calendar-and-how-to-join
+  type: other
+  accessed: '2026-12-12'
+notes: The 2026 edition drew 36 participants in 14 teams from six universities and offered an AED 6,000 prize pool. It was held under the patronage of Dr. Mohamed Al Kuwaiti, Head of the UAE Cyber Security Council.

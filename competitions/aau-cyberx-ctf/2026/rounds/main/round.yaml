@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: main
+competition_id: aau-cyberx-ctf
+edition_year: 2026
+division_id: null
+name: Main
+original_name: null
+sequence: 1
+type: other
+delivery: onsite
+description: Single-day CTF at AAU CyberX Day, Abu Dhabi campus.
+dates:
+  start: '2026-02-12'
+  end: '2026-02-12'
+statistics:
+  challenge_count: null
+  participant_count: 36
+references:
+- title: 'Al Ain University: AAU CyberX CTF Competition'
+  url: https://engineering.aau.ac.ae/en/news/2026/aau-drives-innovation-in-digital-defense-through-ctf-competition
+  type: official_website
+  accessed: '2026-12-12'
+- title: 'Exploit3rs: UAE student CTF calendar'
+  url: https://www.exploit3rs.ae/blog/ctf-competitions-for-students-in-the-uae-the-yearly-calendar-and-how-to-join
+  type: other
+  accessed: '2026-12-12'
+verification: verified
+notes: null
