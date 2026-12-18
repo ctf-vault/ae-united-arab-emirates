@@ -1,2 +1,250 @@
-schema_version: "1.0"
-candidates: []
+schema_version: '1.0'
+candidates:
+- name: GDRFAD CTF 2024
+  possible_id: gdrfad-ctf
+  status: needs_scope_review
+  reason: 'Two GDRFA Dubai activities dated 14 October 2024 may be conflated: an official GDRFA page reports a one-day CTF for 25 university students at GITEX Global 2024, while CTF.ae lists a 120-hour event with 357 players and 20 challenges on the same date.'
+  next_steps:
+  - Confirm with GDRFA Dubai or CTF.ae whether these were one event or two.
+  - Establish the organizer, scope, format and participant count of each event.
+  - Create separate records if two distinct editions are confirmed.
+  references:
+  - title: 'GDRFA Dubai: Cybersecurity Hackathon for University Students'
+    url: https://gdrfad.gov.ae/en/node/14375
+    type: official_website
+    accessed: '2026-12-11'
+  - title: 'CTF.ae: GDRFAD CTF 2024'
+    url: https://gitex.ctf.ae/services/ctf/gdrfad-ctf-2024/
+    type: other
+    accessed: '2026-12-11'
+- name: DDA CTF 2023
+  possible_id: dda-ctf
+  status: needs_scope_review
+  reason: Internal employee CTF for DDA on 25 October 2023 (31 players, 19 challenges, 5 hours). The full organizer name and official event evidence have not been confirmed.
+  next_steps:
+  - Confirm the organizer's full name and its relationship to Dubai Government.
+  - Find an official announcement or archive of the event.
+  - Decide whether internal employee training events are in scope.
+  references:
+  - title: 'CTF.ae: DDA CTF 2023'
+    url: https://gitex.ctf.ae/services/ctf/dda-ctf-2023/
+    type: other
+    accessed: '2026-12-11'
+- name: ADQ CTF 2023
+  possible_id: adq-ctf
+  status: needs_scope_review
+  reason: ADQ Jeopardy CTF on 28 November 2023 (260 participants, 35 challenges, 7 hours). No official ADQ announcement was found; the organizer role and participant scope need confirmation.
+  next_steps:
+  - Find an official ADQ announcement or event page.
+  - Confirm whether ADQ organized the event or commissioned CTF.ae.
+  - Verify the participant scope (professionals, students, or mixed).
+  references:
+  - title: 'CTF.ae: ADQ CTF 2023'
+    url: https://gitex.ctf.ae/services/ctf/adq-ctf-2023/
+    type: other
+    accessed: '2026-12-11'
+- name: HITB Abu Dhabi CTF 2021
+  possible_id: hitb-abu-dhabi-ctf
+  status: needs_scope_review
+  reason: HITB+ CyberWeek Abu Dhabi CTF on 25 November 2021 (150 players, 30 challenges, 48 hours). HITB is a Malaysia-based organization and CTF.ae ran the UAE national CTF; the organizing entity and scope are unclear.
+  next_steps:
+  - Confirm which entity organized the CTF versus the wider conference.
+  - Determine whether the competition was a UAE national CTF or an international HITB event.
+  - Record only if an Emirati entity is the organizer.
+  references:
+  - title: 'CTF.ae: HITB Abu Dhabi CTF 2021'
+    url: https://gitex.ctf.ae/services/ctf/hitb-abu-dhabi-ctf-2021/
+    type: other
+    accessed: '2026-12-11'
+  - title: 'CTF.ae: HITB story'
+    url: https://ctf.ae/stories/hitb
+    type: other
+    accessed: '2026-12-11'
+- name: CyberHub CTF 2022
+  possible_id: cyberhub-ctf
+  status: excluded_pending_evidence
+  reason: CyberHub CTF 2022 is an initiative of the Saudi Federation for Cybersecurity, Programming and Drones (SAFCSP), based in Riyadh, Saudi Arabia, and is not an Emirati-organized competition.
+  next_steps:
+  - Keep excluded from the UAE archive unless an Emirati organizer is documented.
+  references:
+  - title: 'CTF.ae: CyberHub CTF 2022'
+    url: https://gitex.ctf.ae/services/ctf/cyberhub-ctf-2022/
+    type: other
+    accessed: '2026-12-11'
+  - title: CyberHub, an initiative from SAFCSP
+    url: https://www.cybersecurityintelligence.com/cyberhub-9251.html
+    type: third_party_archive
+    accessed: '2026-12-12'
+- name: atHack CTF 2021
+  possible_id: athack-ctf
+  status: excluded_pending_evidence
+  reason: atHack CTF 2021 was held in Riyadh, Saudi Arabia, and is not an Emirati-organized event despite CTF.ae providing the platform.
+  next_steps:
+  - Keep excluded unless evidence of an Emirati organizer emerges.
+  references:
+  - title: 'CTF.ae: atHack CTF 2021 - Finals'
+    url: https://gitex.ctf.ae/services/ctf/athack-ctf-2021-finals/
+    type: other
+    accessed: '2026-12-11'
+- name: AICS X DEFCON CTF 2025
+  possible_id: aics-x-defcon-ctf
+  status: excluded_pending_evidence
+  reason: AICS X DEFCON CTF 2025 is part of the Arab International Cybersecurity Conference in Bahrain and is not Emirati-organized.
+  next_steps:
+  - Keep excluded from the UAE archive.
+  references:
+  - title: 'CTF.ae: AICS X DEFCON CTF 2025'
+    url: https://gitex.ctf.ae/services/ctf/aics-x-defcon-ctf-2025/
+    type: other
+    accessed: '2026-12-11'
+- name: DeadSec CTF 2024
+  possible_id: deadsec-ctf
+  status: excluded_pending_evidence
+  reason: DeadSec CTF 2024 is an international community CTF hosted on CTF.ae; no Emirati organizer is identified.
+  next_steps:
+  - Keep excluded unless an Emirati organizer is documented.
+  references:
+  - title: 'CTF.ae: DeadSec CTF 2024'
+    url: https://gitex.ctf.ae/services/ctf/deadsec-ctf-2024/
+    type: other
+    accessed: '2026-12-11'
+- name: Cyber Sphere CTF 2024
+  possible_id: cyber-sphere-ctf
+  status: excluded_pending_evidence
+  reason: Cyber Sphere CTF 2024 is a community CTF hosted on CTF.ae; no Emirati organizer is identified.
+  next_steps:
+  - Keep excluded unless an Emirati organizer is documented.
+  references:
+  - title: 'CTF.ae: Cyber Sphere CTF 2024'
+    url: https://gitex.ctf.ae/services/ctf/cyber-sphere-ctf-2024/
+    type: other
+    accessed: '2026-12-11'
+- name: 0xlaugh CTF 2024
+  possible_id: 0xlaugh-ctf
+  status: excluded_pending_evidence
+  reason: 0xlaugh CTF 2024 is an international community CTF hosted on CTF.ae; no Emirati organizer is identified.
+  next_steps:
+  - Keep excluded unless an Emirati organizer is documented.
+  references:
+  - title: 'CTF.ae: 0xlaugh CTF 2024'
+    url: https://gitex.ctf.ae/services/ctf/0xlaugh-ctf-2024/
+    type: other
+    accessed: '2026-12-11'
+- name: Wicked 6 CTF 2025
+  possible_id: wicked-6-ctf
+  status: excluded_pending_evidence
+  reason: Wicked 6 CTF 2025 is a community CTF hosted on CTF.ae; no Emirati organizer is identified.
+  next_steps:
+  - Keep excluded unless an Emirati organizer is documented.
+  references:
+  - title: 'CTF.ae: Wicked 6 CTF 2025'
+    url: https://gitex.ctf.ae/services/ctf/wicked-6-ctf-2025/
+    type: other
+    accessed: '2026-12-11'
+- name: UAE National Cyber Drill
+  possible_id: uae-national-cyber-drill
+  status: excluded_pending_evidence
+  reason: The UAE National Cyber Drill is a defensive exercise, not a capture-the-flag competition.
+  next_steps:
+  - Keep excluded from the CTF archive.
+- name: RIT Dubai CTF
+  possible_id: rit-dubai-ctf
+  status: needs_scope_review
+  reason: University CTF lead identified during research; no official edition page, dates, or organizer details have been verified.
+  next_steps:
+  - Find an official RIT Dubai announcement.
+  - Record the edition year, dates, format, and whether the event is recurring.
+- name: Middlesex University Dubai CTF
+  possible_id: middlesex-dubai-ctf
+  status: needs_scope_review
+  reason: University CTF lead identified during research; no official edition page, dates, or organizer details have been verified.
+  next_steps:
+  - Find an official Middlesex University Dubai announcement.
+  - Record the edition year, dates, format, and whether the event is recurring.
+- name: NYUAD LLM CTF
+  possible_id: nyuad-llm-ctf
+  status: needs_scope_review
+  reason: University event lead described as an LLM CTF; the format, organizer, dates, and edition have not been verified.
+  next_steps:
+  - Confirm whether the event is a CTF competition and whether it is recurring.
+  - Find an official NYU Abu Dhabi announcement.
+- name: Canadian University Dubai CTF
+  possible_id: canadian-university-dubai-ctf
+  status: needs_scope_review
+  reason: University CTF lead identified during research; no official edition page, dates, or organizer details have been verified.
+  next_steps:
+  - Find an official Canadian University Dubai announcement.
+  - Record the edition year, dates, format, and whether the event is recurring.
+- name: Flag Rush CTF
+  possible_id: flag-rush-ctf
+  status: needs_scope_review
+  reason: Flag Rush is a recurring online capture-the-flag competition run by Exploit3rs, with editions in December 2025 and January 2026 and a cash prize pool. Its status as a platform monthly event rather than a national or institutional competition has not been decided.
+  next_steps:
+  - Decide whether an academy's recurring online monthly CTF is in scope for the archive.
+  - Collect the edition list, dates, formats and result statistics before creating records.
+  references:
+  - title: 'Exploit3rs: Monthly Flag Rush CTF'
+    url: https://www.exploit3rs.ae/events/flag-rush-ctf
+    type: official_website
+    accessed: '2026-12-12'
+- name: EC-Council CTF at Zayed University 2025
+  possible_id: ec-council-zayed-university-ctf
+  status: needs_scope_review
+  reason: An EC-Council capture-the-flag competition was reported at the Zayed University Convention Centre on 25 September 2025, but no official page or detailed organizer statement has been verified.
+  next_steps:
+  - Find an official EC-Council or Zayed University announcement.
+  - Confirm the organizer, participant scope, format and statistics.
+  references:
+  - title: 'BITS Pilani Dubai: EC-Council CTF at Zayed University'
+    url: https://www.facebook.com/bitsdubai/posts/1145342664920949/
+    type: other
+    accessed: '2026-12-12'
+- name: Murdoch University Dubai CTF
+  possible_id: murdoch-university-dubai-ctf
+  status: needs_scope_review
+  reason: A first capture-the-flag event with a AED 1,000 prize pool was reported at Murdoch University Dubai, but the edition date, organizer role and official event page have not been verified.
+  next_steps:
+  - Locate an official Murdoch University Dubai announcement.
+  - Record the event date, format, participants and recurrence.
+  references:
+  - title: 'AWS Builder: hosting a AED 1,000 prize pool CTF at Murdoch University Dubai'
+    url: https://builder.aws.com/content/3F0Nj4YP0jsQ6jGHOwsJilPYgv7/cracking-the-code-hosting-a-1000-aed-prize-pool-ctf-event-at-murdoch-university-dubai
+    type: writeup
+    accessed: '2026-12-12'
+- name: ADNOC Cyber Battle CTF
+  possible_id: adnoc-cyber-battle-ctf
+  status: needs_scope_review
+  reason: An Abu Dhabi Polytechnic news item mentions a Cyber Battle Capture the Flag Competition on 7 November organized by ADNOC in collaboration with an unnamed partner. The edition year, full organizer and event details are not documented.
+  next_steps:
+  - Confirm the edition year and full organizer list.
+  - Distinguish this event from the ADNOC CyberAware AI Hackathon.
+  - Find an official ADNOC or partner announcement.
+  references:
+  - title: 'Abu Dhabi Polytechnic: Cyber Battle Capture the Flag'
+    url: https://adpoly.ac.ae/adp-events-category/competition/
+    type: official_website
+    accessed: '2026-12-12'
+- name: CyberForge CTF 2025
+  possible_id: cyberforge-ctf
+  status: needs_scope_review
+  reason: An Al Ain University article refers to a CyberForge CTF, but it is unclear whether it is the same event as the US CyberForge conference or a separate UAE competition. The organizer and edition identity remain unresolved.
+  next_steps:
+  - Re-read the Al Ain University article and identify the event's official name and organizer.
+  - Confirm whether the event was held in the UAE and whether it is recurring.
+- name: CSAW MENA Embedded Security Challenge
+  possible_id: csaw-mena-embedded-security-challenge
+  status: needs_scope_review
+  reason: CSAW's Embedded Security Challenge (ESC) has a MENA region hosted at NYU Abu Dhabi, and MIT-licensed challenge repositories exist for 2017-2023. The archive currently records only the CSAW MENA Capture the Flag track, so this separate competition needs scope and edition review before promotion.
+  next_steps:
+  - Confirm that NYU Abu Dhabi CCSAD organizes the MENA region of the Embedded Security Challenge.
+  - Verify edition dates and whether the challenge sets are MENA-specific or shared globally.
+  - Decide whether to create a separate competition or record the ESC as a track of csaw-mena.
+  references:
+  - title: CSAW 2017 Embedded Security Challenge
+    url: https://github.com/momalab/csaw_esc_2017
+    type: official_repository
+    accessed: '2026-12-12'
+  - title: CSAW Embedded Security Challenge 2023
+    url: https://github.com/TrustworthyComputing/csaw_esc_2023
+    type: official_repository
+    accessed: '2026-12-12'

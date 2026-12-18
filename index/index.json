@@ -4,87 +4,1485 @@
       "editions": [
         {
           "divisions": [],
+          "name": "42 Abu Dhabi CTF 2025",
+          "path": "competitions/42-abu-dhabi-ctf/2025",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/42-abu-dhabi-ctf/2025/rounds/main"
+            }
+          ],
+          "year": 2025
+        }
+      ],
+      "id": "42-abu-dhabi-ctf",
+      "name": "42 Abu Dhabi CTF",
+      "path": "competitions/42-abu-dhabi-ctf"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "42 Abu Dhabi CTF 2025",
+          "path": "competitions/42-abu-dhabi-ctf-exploit3rs/2025",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/42-abu-dhabi-ctf-exploit3rs/2025/rounds/main"
+            }
+          ],
+          "year": 2025
+        }
+      ],
+      "id": "42-abu-dhabi-ctf-exploit3rs",
+      "name": "42 Abu Dhabi CTF",
+      "path": "competitions/42-abu-dhabi-ctf-exploit3rs"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "AAU CyberX CTF 2026",
+          "path": "competitions/aau-cyberx-ctf/2026",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/aau-cyberx-ctf/2026/rounds/main"
+            }
+          ],
+          "year": 2026
+        }
+      ],
+      "id": "aau-cyberx-ctf",
+      "name": "AAU CyberX CTF",
+      "path": "competitions/aau-cyberx-ctf"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
           "name": "ADDA 2022",
-          "path": "competitions/adda/2022",
+          "path": "competitions/adda-ctf/2022",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "crypto",
-                  "id": "adda-2022-main-crypto-001",
+                  "id": "adda-ctf-2022-main-crypto-001",
                   "name": "RainbowNoise",
-                  "path": "competitions/adda/2022/rounds/main/crypto/001-rainbownoise",
+                  "path": "competitions/adda-ctf/2022/rounds/main/crypto/001-rainbownoise",
                   "slug": "001-rainbownoise"
                 },
                 {
                   "category": "hardware",
-                  "id": "adda-2022-main-hardware-001",
+                  "id": "adda-ctf-2022-main-hardware-001",
                   "name": "Double_agent",
-                  "path": "competitions/adda/2022/rounds/main/hardware/001-double-agent",
+                  "path": "competitions/adda-ctf/2022/rounds/main/hardware/001-double-agent",
                   "slug": "001-double-agent"
                 },
                 {
                   "category": "mobile",
-                  "id": "adda-2022-main-mobile-001",
+                  "id": "adda-ctf-2022-main-mobile-001",
                   "name": "CoffeeCounter",
-                  "path": "competitions/adda/2022/rounds/main/mobile/001-coffeecounter",
+                  "path": "competitions/adda-ctf/2022/rounds/main/mobile/001-coffeecounter",
                   "slug": "001-coffeecounter"
                 },
                 {
                   "category": "mobile",
-                  "id": "adda-2022-main-mobile-002",
+                  "id": "adda-ctf-2022-main-mobile-002",
                   "name": "WonderMaze",
-                  "path": "competitions/adda/2022/rounds/main/mobile/002-wondermaze",
+                  "path": "competitions/adda-ctf/2022/rounds/main/mobile/002-wondermaze",
                   "slug": "002-wondermaze"
                 },
                 {
                   "category": "pwn",
-                  "id": "adda-2022-main-pwn-001",
+                  "id": "adda-ctf-2022-main-pwn-001",
                   "name": "PwnBank",
-                  "path": "competitions/adda/2022/rounds/main/pwn/001-pwnbank",
+                  "path": "competitions/adda-ctf/2022/rounds/main/pwn/001-pwnbank",
                   "slug": "001-pwnbank"
                 },
                 {
                   "category": "rev",
-                  "id": "adda-2022-main-rev-001",
+                  "id": "adda-ctf-2022-main-rev-001",
                   "name": "DataExfil",
-                  "path": "competitions/adda/2022/rounds/main/rev/001-dataexfil",
+                  "path": "competitions/adda-ctf/2022/rounds/main/rev/001-dataexfil",
                   "slug": "001-dataexfil"
                 },
                 {
                   "category": "rev",
-                  "id": "adda-2022-main-rev-002",
+                  "id": "adda-ctf-2022-main-rev-002",
                   "name": "ElvishLang",
-                  "path": "competitions/adda/2022/rounds/main/rev/002-elvishlang",
+                  "path": "competitions/adda-ctf/2022/rounds/main/rev/002-elvishlang",
                   "slug": "002-elvishlang"
                 },
                 {
                   "category": "rev",
-                  "id": "adda-2022-main-rev-003",
+                  "id": "adda-ctf-2022-main-rev-003",
                   "name": "passWORDLE",
-                  "path": "competitions/adda/2022/rounds/main/rev/003-passwordle",
+                  "path": "competitions/adda-ctf/2022/rounds/main/rev/003-passwordle",
                   "slug": "003-passwordle"
                 },
                 {
                   "category": "web",
-                  "id": "adda-2022-main-web-001",
+                  "id": "adda-ctf-2022-main-web-001",
                   "name": "BTC_address",
-                  "path": "competitions/adda/2022/rounds/main/web/001-btc-address",
+                  "path": "competitions/adda-ctf/2022/rounds/main/web/001-btc-address",
                   "slug": "001-btc-address"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/adda/2022/rounds/main"
+              "path": "competitions/adda-ctf/2022/rounds/main"
             }
           ],
           "year": 2022
         }
       ],
-      "id": "adda",
+      "id": "adda-ctf",
       "name": "ADDA",
-      "path": "competitions/adda"
+      "path": "competitions/adda-ctf"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [
+            {
+              "id": "government",
+              "name": "UAE Government Entities"
+            },
+            {
+              "id": "university-students",
+              "name": "UAE University Students"
+            }
+          ],
+          "name": "ADNOC CyberAware AI Hackathon 2026",
+          "path": "competitions/adnoc-cyberaware-ai-hackathon-ctf/2026",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": "government",
+              "id": "final",
+              "name": "Live Final",
+              "path": "competitions/adnoc-cyberaware-ai-hackathon-ctf/2026/divisions/government/rounds/final"
+            },
+            {
+              "challenges": [],
+              "division_id": "government",
+              "id": "qualification",
+              "name": "Online Qualification",
+              "path": "competitions/adnoc-cyberaware-ai-hackathon-ctf/2026/divisions/government/rounds/qualification"
+            },
+            {
+              "challenges": [],
+              "division_id": "university-students",
+              "id": "final",
+              "name": "Live Final",
+              "path": "competitions/adnoc-cyberaware-ai-hackathon-ctf/2026/divisions/university-students/rounds/final"
+            },
+            {
+              "challenges": [],
+              "division_id": "university-students",
+              "id": "qualification",
+              "name": "Online Qualification",
+              "path": "competitions/adnoc-cyberaware-ai-hackathon-ctf/2026/divisions/university-students/rounds/qualification"
+            }
+          ],
+          "year": 2026
+        }
+      ],
+      "id": "adnoc-cyberaware-ai-hackathon-ctf",
+      "name": "ADNOC CyberAware AI Hackathon",
+      "path": "competitions/adnoc-cyberaware-ai-hackathon-ctf"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "ADPoly Cybersecurity Hackathon 2025",
+          "path": "competitions/adpoly-cybersecurity-hackathon-ctf/2025",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "final",
+              "name": "Final",
+              "path": "competitions/adpoly-cybersecurity-hackathon-ctf/2025/rounds/final"
+            },
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "qualification",
+              "name": "Qualification",
+              "path": "competitions/adpoly-cybersecurity-hackathon-ctf/2025/rounds/qualification"
+            }
+          ],
+          "year": 2025
+        }
+      ],
+      "id": "adpoly-cybersecurity-hackathon-ctf",
+      "name": "ADPoly Cybersecurity Hackathon",
+      "path": "competitions/adpoly-cybersecurity-hackathon-ctf"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "Afkar Flag Hunters 2026",
+          "path": "competitions/afkar-flag-hunters-ctf/2026",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "final",
+              "name": "Final",
+              "path": "competitions/afkar-flag-hunters-ctf/2026/rounds/final"
+            },
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "qualification",
+              "name": "Online Preliminaries",
+              "path": "competitions/afkar-flag-hunters-ctf/2026/rounds/qualification"
+            }
+          ],
+          "year": 2026
+        }
+      ],
+      "id": "afkar-flag-hunters-ctf",
+      "name": "Afkar Flag Hunters",
+      "path": "competitions/afkar-flag-hunters-ctf"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "Ajman University CTF 2023",
+          "path": "competitions/ajman-university-ctf/2023",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "final",
+              "name": "Final",
+              "path": "competitions/ajman-university-ctf/2023/rounds/final"
+            },
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "qualification",
+              "name": "Qualification",
+              "path": "competitions/ajman-university-ctf/2023/rounds/qualification"
+            }
+          ],
+          "year": 2023
+        }
+      ],
+      "id": "ajman-university-ctf",
+      "name": "Ajman University CTF",
+      "path": "competitions/ajman-university-ctf"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "CodersHQ CTF 2025",
+          "path": "competitions/codershq-ctf/2025",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/codershq-ctf/2025/rounds/main"
+            }
+          ],
+          "year": 2025
+        }
+      ],
+      "id": "codershq-ctf",
+      "name": "CodersHQ CTF",
+      "path": "competitions/codershq-ctf"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "CSAW MENA 2025",
+          "path": "competitions/csaw-mena-ctf/2025",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "final",
+              "name": "Final",
+              "path": "competitions/csaw-mena-ctf/2025/rounds/final"
+            },
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "qualification",
+              "name": "Qualification",
+              "path": "competitions/csaw-mena-ctf/2025/rounds/qualification"
+            }
+          ],
+          "year": 2025
+        },
+        {
+          "divisions": [],
+          "name": "CSAW MENA 2026",
+          "path": "competitions/csaw-mena-ctf/2026",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "final",
+              "name": "Final",
+              "path": "competitions/csaw-mena-ctf/2026/rounds/final"
+            },
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "qualification",
+              "name": "Qualification",
+              "path": "competitions/csaw-mena-ctf/2026/rounds/qualification"
+            }
+          ],
+          "year": 2026
+        }
+      ],
+      "id": "csaw-mena-ctf",
+      "name": "CSAW MENA",
+      "path": "competitions/csaw-mena-ctf"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "Curtin Dubai CTF 2025",
+          "path": "competitions/curtin-dubai-ctf/2025",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/curtin-dubai-ctf/2025/rounds/main"
+            }
+          ],
+          "year": 2025
+        }
+      ],
+      "id": "curtin-dubai-ctf",
+      "name": "Curtin Dubai CTF",
+      "path": "competitions/curtin-dubai-ctf"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "CyberQ CTF 2025",
+          "path": "competitions/cyberq-ctf/2025",
+          "rounds": [
+            {
+              "challenges": [
+                {
+                  "category": "ai-ml",
+                  "id": "cyberq-ctf-2025-final-ai-ml-001",
+                  "name": "Backdoor Discovery",
+                  "path": "competitions/cyberq-ctf/2025/rounds/final/ai-ml/001-backdoor-discovery",
+                  "slug": "001-backdoor-discovery"
+                },
+                {
+                  "category": "ai-ml",
+                  "id": "cyberq-ctf-2025-final-ai-ml-002",
+                  "name": "Privacy Vulnerability Classifier",
+                  "path": "competitions/cyberq-ctf/2025/rounds/final/ai-ml/002-privacy-vulnerability-classifier",
+                  "slug": "002-privacy-vulnerability-classifier"
+                },
+                {
+                  "category": "crypto",
+                  "id": "cyberq-ctf-2025-final-crypto-001",
+                  "name": "ECDSA",
+                  "path": "competitions/cyberq-ctf/2025/rounds/final/crypto/001-ecdsa",
+                  "slug": "001-ecdsa"
+                },
+                {
+                  "category": "crypto",
+                  "id": "cyberq-ctf-2025-final-crypto-002",
+                  "name": "Gradient Descent into Secret Recovery",
+                  "path": "competitions/cyberq-ctf/2025/rounds/final/crypto/002-gradient-descent-into-secret-recovery",
+                  "slug": "002-gradient-descent-into-secret-recovery"
+                },
+                {
+                  "category": "crypto",
+                  "id": "cyberq-ctf-2025-final-crypto-003",
+                  "name": "Groundhog Day",
+                  "path": "competitions/cyberq-ctf/2025/rounds/final/crypto/003-groundhog-day",
+                  "slug": "003-groundhog-day"
+                },
+                {
+                  "category": "crypto",
+                  "id": "cyberq-ctf-2025-final-crypto-004",
+                  "name": "HashTag Broken",
+                  "path": "competitions/cyberq-ctf/2025/rounds/final/crypto/004-hashtag-broken",
+                  "slug": "004-hashtag-broken"
+                },
+                {
+                  "category": "crypto",
+                  "id": "cyberq-ctf-2025-final-crypto-005",
+                  "name": "ML-DSAstrous",
+                  "path": "competitions/cyberq-ctf/2025/rounds/final/crypto/005-ml-dsastrous",
+                  "slug": "005-ml-dsastrous"
+                },
+                {
+                  "category": "crypto",
+                  "id": "cyberq-ctf-2025-final-crypto-006",
+                  "name": "Only a few bits are enough",
+                  "path": "competitions/cyberq-ctf/2025/rounds/final/crypto/006-only-a-few-bits-are-enough",
+                  "slug": "006-only-a-few-bits-are-enough"
+                },
+                {
+                  "category": "crypto",
+                  "id": "cyberq-ctf-2025-final-crypto-007",
+                  "name": "Oops I did it again",
+                  "path": "competitions/cyberq-ctf/2025/rounds/final/crypto/007-oops-i-did-it-again",
+                  "slug": "007-oops-i-did-it-again"
+                },
+                {
+                  "category": "crypto",
+                  "id": "cyberq-ctf-2025-final-crypto-008",
+                  "name": "Quotes",
+                  "path": "competitions/cyberq-ctf/2025/rounds/final/crypto/008-quotes",
+                  "slug": "008-quotes"
+                },
+                {
+                  "category": "crypto",
+                  "id": "cyberq-ctf-2025-final-crypto-009",
+                  "name": "Simple Oracle",
+                  "path": "competitions/cyberq-ctf/2025/rounds/final/crypto/009-simple-oracle",
+                  "slug": "009-simple-oracle"
+                }
+              ],
+              "division_id": null,
+              "id": "final",
+              "name": "Final",
+              "path": "competitions/cyberq-ctf/2025/rounds/final"
+            },
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "qualification",
+              "name": "Online Qualifiers",
+              "path": "competitions/cyberq-ctf/2025/rounds/qualification"
+            }
+          ],
+          "year": 2025
+        }
+      ],
+      "id": "cyberq-ctf",
+      "name": "CyberQ CTF",
+      "path": "competitions/cyberq-ctf"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "CyberVerse CTF 2025",
+          "path": "competitions/cyberverse-ctf/2025",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "final",
+              "name": "Final",
+              "path": "competitions/cyberverse-ctf/2025/rounds/final"
+            },
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "qualification",
+              "name": "Qualification",
+              "path": "competitions/cyberverse-ctf/2025/rounds/qualification"
+            }
+          ],
+          "year": 2025
+        }
+      ],
+      "id": "cyberverse-ctf",
+      "name": "CyberVerse CTF",
+      "path": "competitions/cyberverse-ctf"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "Dubai Cyber Challenge 2024",
+          "path": "competitions/dubai-cyber-challenge-ctf/2024",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/dubai-cyber-challenge-ctf/2024/rounds/main"
+            }
+          ],
+          "year": 2024
+        },
+        {
+          "divisions": [],
+          "name": "Dubai Cyber Challenge 2025",
+          "path": "competitions/dubai-cyber-challenge-ctf/2025",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/dubai-cyber-challenge-ctf/2025/rounds/main"
+            }
+          ],
+          "year": 2025
+        }
+      ],
+      "id": "dubai-cyber-challenge-ctf",
+      "name": "Dubai Cyber Challenge",
+      "path": "competitions/dubai-cyber-challenge-ctf"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "Dubai Police CTF 2020",
+          "path": "competitions/dubai-police-ctf/2020",
+          "rounds": [
+            {
+              "challenges": [
+                {
+                  "category": "forensics",
+                  "id": "dubai-police-ctf-2020-main-forensics-001",
+                  "name": "Fixer",
+                  "path": "competitions/dubai-police-ctf/2020/rounds/main/forensics/001-fixer",
+                  "slug": "001-fixer"
+                },
+                {
+                  "category": "misc",
+                  "id": "dubai-police-ctf-2020-main-misc-001",
+                  "name": "Multiple Identities",
+                  "path": "competitions/dubai-police-ctf/2020/rounds/main/misc/001-multiple-identities",
+                  "slug": "001-multiple-identities"
+                },
+                {
+                  "category": "osint",
+                  "id": "dubai-police-ctf-2020-main-osint-001",
+                  "name": "Trail of 404s",
+                  "path": "competitions/dubai-police-ctf/2020/rounds/main/osint/001-trail-of-404s",
+                  "slug": "001-trail-of-404s"
+                },
+                {
+                  "category": "pwn",
+                  "id": "dubai-police-ctf-2020-main-pwn-001",
+                  "name": "Odd Service",
+                  "path": "competitions/dubai-police-ctf/2020/rounds/main/pwn/001-odd-service",
+                  "slug": "001-odd-service"
+                },
+                {
+                  "category": "pwn",
+                  "id": "dubai-police-ctf-2020-main-pwn-002",
+                  "name": "ROP ROP ROP Away",
+                  "path": "competitions/dubai-police-ctf/2020/rounds/main/pwn/002-rop-rop-rop-away",
+                  "slug": "002-rop-rop-rop-away"
+                },
+                {
+                  "category": "pwn",
+                  "id": "dubai-police-ctf-2020-main-pwn-003",
+                  "name": "Shellcode Tester",
+                  "path": "competitions/dubai-police-ctf/2020/rounds/main/pwn/003-shellcode-tester",
+                  "slug": "003-shellcode-tester"
+                },
+                {
+                  "category": "pwn",
+                  "id": "dubai-police-ctf-2020-main-pwn-004",
+                  "name": "UUID Predict",
+                  "path": "competitions/dubai-police-ctf/2020/rounds/main/pwn/004-uuid-predict",
+                  "slug": "004-uuid-predict"
+                },
+                {
+                  "category": "web",
+                  "id": "dubai-police-ctf-2020-main-web-001",
+                  "name": "Digging For Gold",
+                  "path": "competitions/dubai-police-ctf/2020/rounds/main/web/001-digging-for-gold",
+                  "slug": "001-digging-for-gold"
+                },
+                {
+                  "category": "web",
+                  "id": "dubai-police-ctf-2020-main-web-002",
+                  "name": "Funky Login",
+                  "path": "competitions/dubai-police-ctf/2020/rounds/main/web/002-funky-login",
+                  "slug": "002-funky-login"
+                },
+                {
+                  "category": "web",
+                  "id": "dubai-police-ctf-2020-main-web-003",
+                  "name": "Haiku Lover",
+                  "path": "competitions/dubai-police-ctf/2020/rounds/main/web/003-haiku-lover",
+                  "slug": "003-haiku-lover"
+                },
+                {
+                  "category": "web",
+                  "id": "dubai-police-ctf-2020-main-web-004",
+                  "name": "I <3 Open Source",
+                  "path": "competitions/dubai-police-ctf/2020/rounds/main/web/004-i-heart-open-source",
+                  "slug": "004-i-heart-open-source"
+                },
+                {
+                  "category": "web",
+                  "id": "dubai-police-ctf-2020-main-web-005",
+                  "name": "Lazy Developer",
+                  "path": "competitions/dubai-police-ctf/2020/rounds/main/web/005-lazy-developer",
+                  "slug": "005-lazy-developer"
+                },
+                {
+                  "category": "web",
+                  "id": "dubai-police-ctf-2020-main-web-006",
+                  "name": "Secure Search Engine 1",
+                  "path": "competitions/dubai-police-ctf/2020/rounds/main/web/006-secure-search-engine-1",
+                  "slug": "006-secure-search-engine-1"
+                },
+                {
+                  "category": "web",
+                  "id": "dubai-police-ctf-2020-main-web-007",
+                  "name": "Secure Search Engine 2",
+                  "path": "competitions/dubai-police-ctf/2020/rounds/main/web/007-secure-search-engine-2",
+                  "slug": "007-secure-search-engine-2"
+                },
+                {
+                  "category": "web",
+                  "id": "dubai-police-ctf-2020-main-web-008",
+                  "name": "Support Ticket",
+                  "path": "competitions/dubai-police-ctf/2020/rounds/main/web/008-support-ticket",
+                  "slug": "008-support-ticket"
+                }
+              ],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/dubai-police-ctf/2020/rounds/main"
+            }
+          ],
+          "year": 2020
+        },
+        {
+          "divisions": [],
+          "name": "Dubai Police CTF 2021",
+          "path": "competitions/dubai-police-ctf/2021",
+          "rounds": [],
+          "year": 2021
+        },
+        {
+          "divisions": [
+            {
+              "id": "professionals",
+              "name": "Professionals"
+            },
+            {
+              "id": "schools",
+              "name": "Schools"
+            },
+            {
+              "id": "universities",
+              "name": "Universities"
+            }
+          ],
+          "name": "Dubai Police CTF 2022",
+          "path": "competitions/dubai-police-ctf/2022",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": "professionals",
+              "id": "final",
+              "name": "Final",
+              "path": "competitions/dubai-police-ctf/2022/divisions/professionals/rounds/final"
+            },
+            {
+              "challenges": [],
+              "division_id": "professionals",
+              "id": "qualification",
+              "name": "Qualification",
+              "path": "competitions/dubai-police-ctf/2022/divisions/professionals/rounds/qualification"
+            },
+            {
+              "challenges": [],
+              "division_id": "schools",
+              "id": "final",
+              "name": "Final",
+              "path": "competitions/dubai-police-ctf/2022/divisions/schools/rounds/final"
+            },
+            {
+              "challenges": [],
+              "division_id": "schools",
+              "id": "qualification",
+              "name": "Qualification",
+              "path": "competitions/dubai-police-ctf/2022/divisions/schools/rounds/qualification"
+            },
+            {
+              "challenges": [],
+              "division_id": "universities",
+              "id": "final",
+              "name": "Final",
+              "path": "competitions/dubai-police-ctf/2022/divisions/universities/rounds/final"
+            },
+            {
+              "challenges": [],
+              "division_id": "universities",
+              "id": "qualification",
+              "name": "Qualification",
+              "path": "competitions/dubai-police-ctf/2022/divisions/universities/rounds/qualification"
+            }
+          ],
+          "year": 2022
+        },
+        {
+          "divisions": [
+            {
+              "id": "professionals",
+              "name": "Professionals"
+            },
+            {
+              "id": "schools",
+              "name": "Schools"
+            },
+            {
+              "id": "universities",
+              "name": "Universities"
+            }
+          ],
+          "name": "Dubai Police CTF 2023",
+          "path": "competitions/dubai-police-ctf/2023",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": "professionals",
+              "id": "final",
+              "name": "Final",
+              "path": "competitions/dubai-police-ctf/2023/divisions/professionals/rounds/final"
+            },
+            {
+              "challenges": [],
+              "division_id": "professionals",
+              "id": "qualification",
+              "name": "Qualification",
+              "path": "competitions/dubai-police-ctf/2023/divisions/professionals/rounds/qualification"
+            },
+            {
+              "challenges": [],
+              "division_id": "schools",
+              "id": "final",
+              "name": "Final",
+              "path": "competitions/dubai-police-ctf/2023/divisions/schools/rounds/final"
+            },
+            {
+              "challenges": [],
+              "division_id": "schools",
+              "id": "qualification",
+              "name": "Qualification",
+              "path": "competitions/dubai-police-ctf/2023/divisions/schools/rounds/qualification"
+            },
+            {
+              "challenges": [],
+              "division_id": "universities",
+              "id": "final",
+              "name": "Final",
+              "path": "competitions/dubai-police-ctf/2023/divisions/universities/rounds/final"
+            },
+            {
+              "challenges": [],
+              "division_id": "universities",
+              "id": "qualification",
+              "name": "Qualification",
+              "path": "competitions/dubai-police-ctf/2023/divisions/universities/rounds/qualification"
+            }
+          ],
+          "year": 2023
+        },
+        {
+          "divisions": [
+            {
+              "id": "professionals",
+              "name": "Professionals"
+            },
+            {
+              "id": "schools",
+              "name": "Schools"
+            },
+            {
+              "id": "universities",
+              "name": "Universities"
+            }
+          ],
+          "name": "Dubai Police CTF 2024",
+          "path": "competitions/dubai-police-ctf/2024",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": "professionals",
+              "id": "final",
+              "name": "Final",
+              "path": "competitions/dubai-police-ctf/2024/divisions/professionals/rounds/final"
+            },
+            {
+              "challenges": [],
+              "division_id": "professionals",
+              "id": "qualification",
+              "name": "Qualification",
+              "path": "competitions/dubai-police-ctf/2024/divisions/professionals/rounds/qualification"
+            },
+            {
+              "challenges": [],
+              "division_id": "schools",
+              "id": "final",
+              "name": "Final",
+              "path": "competitions/dubai-police-ctf/2024/divisions/schools/rounds/final"
+            },
+            {
+              "challenges": [],
+              "division_id": "schools",
+              "id": "qualification",
+              "name": "Qualification",
+              "path": "competitions/dubai-police-ctf/2024/divisions/schools/rounds/qualification"
+            },
+            {
+              "challenges": [],
+              "division_id": "universities",
+              "id": "final",
+              "name": "Final",
+              "path": "competitions/dubai-police-ctf/2024/divisions/universities/rounds/final"
+            },
+            {
+              "challenges": [],
+              "division_id": "universities",
+              "id": "qualification",
+              "name": "Qualification",
+              "path": "competitions/dubai-police-ctf/2024/divisions/universities/rounds/qualification"
+            }
+          ],
+          "year": 2024
+        },
+        {
+          "divisions": [
+            {
+              "id": "professionals",
+              "name": "Professionals"
+            },
+            {
+              "id": "schools",
+              "name": "Schools"
+            },
+            {
+              "id": "universities",
+              "name": "Universities"
+            }
+          ],
+          "name": "Dubai Police CTF 2025",
+          "path": "competitions/dubai-police-ctf/2025",
+          "rounds": [
+            {
+              "challenges": [
+                {
+                  "category": "ai-ml",
+                  "id": "dubai-police-ctf-2025-professionals-final-ai-ml-001",
+                  "name": "Crack the Vault",
+                  "path": "competitions/dubai-police-ctf/2025/divisions/professionals/rounds/final/ai-ml/001-crack-the-vault",
+                  "slug": "001-crack-the-vault"
+                },
+                {
+                  "category": "crypto",
+                  "id": "dubai-police-ctf-2025-professionals-final-crypto-001",
+                  "name": "PostECSDA",
+                  "path": "competitions/dubai-police-ctf/2025/divisions/professionals/rounds/final/crypto/001-postecsda",
+                  "slug": "001-postecsda"
+                },
+                {
+                  "category": "crypto",
+                  "id": "dubai-police-ctf-2025-professionals-final-crypto-002",
+                  "name": "PostECSDA2",
+                  "path": "competitions/dubai-police-ctf/2025/divisions/professionals/rounds/final/crypto/002-postecsda2",
+                  "slug": "002-postecsda2"
+                },
+                {
+                  "category": "programming",
+                  "id": "dubai-police-ctf-2025-professionals-final-programming-001",
+                  "name": "Emoji Classifier",
+                  "path": "competitions/dubai-police-ctf/2025/divisions/professionals/rounds/final/programming/001-emoji-classifier",
+                  "slug": "001-emoji-classifier"
+                },
+                {
+                  "category": "pwn",
+                  "id": "dubai-police-ctf-2025-professionals-final-pwn-001",
+                  "name": "Heist",
+                  "path": "competitions/dubai-police-ctf/2025/divisions/professionals/rounds/final/pwn/001-heist",
+                  "slug": "001-heist"
+                },
+                {
+                  "category": "pwn",
+                  "id": "dubai-police-ctf-2025-professionals-final-pwn-002",
+                  "name": "WIP_Minesweeper",
+                  "path": "competitions/dubai-police-ctf/2025/divisions/professionals/rounds/final/pwn/002-wip-minesweeper",
+                  "slug": "002-wip-minesweeper"
+                },
+                {
+                  "category": "rev",
+                  "id": "dubai-police-ctf-2025-professionals-final-rev-001",
+                  "name": "Giuy",
+                  "path": "competitions/dubai-police-ctf/2025/divisions/professionals/rounds/final/rev/001-giuy",
+                  "slug": "001-giuy"
+                },
+                {
+                  "category": "web",
+                  "id": "dubai-police-ctf-2025-professionals-final-web-001",
+                  "name": "Utopia Old Portal",
+                  "path": "competitions/dubai-police-ctf/2025/divisions/professionals/rounds/final/web/001-utopia-old-portal",
+                  "slug": "001-utopia-old-portal"
+                },
+                {
+                  "category": "web",
+                  "id": "dubai-police-ctf-2025-professionals-final-web-002",
+                  "name": "Utopia Corrupted City",
+                  "path": "competitions/dubai-police-ctf/2025/divisions/professionals/rounds/final/web/002-utopia-corrupted-city",
+                  "slug": "002-utopia-corrupted-city"
+                }
+              ],
+              "division_id": "professionals",
+              "id": "final",
+              "name": "Final",
+              "path": "competitions/dubai-police-ctf/2025/divisions/professionals/rounds/final"
+            },
+            {
+              "challenges": [
+                {
+                  "category": "crypto",
+                  "id": "dubai-police-ctf-2025-professionals-qualification-crypto-001",
+                  "name": "NextGenRSA",
+                  "path": "competitions/dubai-police-ctf/2025/divisions/professionals/rounds/qualification/crypto/001-nextgenrsa",
+                  "slug": "001-nextgenrsa"
+                },
+                {
+                  "category": "forensics",
+                  "id": "dubai-police-ctf-2025-professionals-qualification-forensics-001",
+                  "name": "EchoPulses",
+                  "path": "competitions/dubai-police-ctf/2025/divisions/professionals/rounds/qualification/forensics/001-echopulses",
+                  "slug": "001-echopulses"
+                },
+                {
+                  "category": "web",
+                  "id": "dubai-police-ctf-2025-professionals-qualification-web-001",
+                  "name": "Utopia Smart City Property Management",
+                  "path": "competitions/dubai-police-ctf/2025/divisions/professionals/rounds/qualification/web/001-utopia-smart-city-property-management",
+                  "slug": "001-utopia-smart-city-property-management"
+                }
+              ],
+              "division_id": "professionals",
+              "id": "qualification",
+              "name": "Qualification",
+              "path": "competitions/dubai-police-ctf/2025/divisions/professionals/rounds/qualification"
+            },
+            {
+              "challenges": [],
+              "division_id": "schools",
+              "id": "final",
+              "name": "Final",
+              "path": "competitions/dubai-police-ctf/2025/divisions/schools/rounds/final"
+            },
+            {
+              "challenges": [],
+              "division_id": "schools",
+              "id": "qualification",
+              "name": "Qualification",
+              "path": "competitions/dubai-police-ctf/2025/divisions/schools/rounds/qualification"
+            },
+            {
+              "challenges": [],
+              "division_id": "universities",
+              "id": "final",
+              "name": "Final",
+              "path": "competitions/dubai-police-ctf/2025/divisions/universities/rounds/final"
+            },
+            {
+              "challenges": [],
+              "division_id": "universities",
+              "id": "qualification",
+              "name": "Qualification",
+              "path": "competitions/dubai-police-ctf/2025/divisions/universities/rounds/qualification"
+            }
+          ],
+          "year": 2025
+        }
+      ],
+      "id": "dubai-police-ctf",
+      "name": "Dubai Police CTF",
+      "path": "competitions/dubai-police-ctf"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "Emirati CTF 2023",
+          "path": "competitions/emirati-ctf/2023",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/emirati-ctf/2023/rounds/main"
+            }
+          ],
+          "year": 2023
+        }
+      ],
+      "id": "emirati-ctf",
+      "name": "Emirati CTF",
+      "path": "competitions/emirati-ctf"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "Exploit3rs CTF 2025",
+          "path": "competitions/exploit3rs-ctf/2025",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "final",
+              "name": "Final",
+              "path": "competitions/exploit3rs-ctf/2025/rounds/final"
+            },
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "qualification",
+              "name": "Qualification",
+              "path": "competitions/exploit3rs-ctf/2025/rounds/qualification"
+            }
+          ],
+          "year": 2025
+        }
+      ],
+      "id": "exploit3rs-ctf",
+      "name": "Exploit3rs CTF",
+      "path": "competitions/exploit3rs-ctf"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "GITEX GLOBAL CTF 2024",
+          "path": "competitions/gitex-global-ctf/2024",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "final",
+              "name": "Final",
+              "path": "competitions/gitex-global-ctf/2024/rounds/final"
+            },
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "qualification",
+              "name": "Qualification",
+              "path": "competitions/gitex-global-ctf/2024/rounds/qualification"
+            }
+          ],
+          "year": 2024
+        },
+        {
+          "divisions": [],
+          "name": "GITEX GLOBAL CTF 2025",
+          "path": "competitions/gitex-global-ctf/2025",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "final",
+              "name": "Final",
+              "path": "competitions/gitex-global-ctf/2025/rounds/final"
+            },
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "qualification",
+              "name": "Qualification",
+              "path": "competitions/gitex-global-ctf/2025/rounds/qualification"
+            }
+          ],
+          "year": 2025
+        }
+      ],
+      "id": "gitex-global-ctf",
+      "name": "GITEX GLOBAL CTF",
+      "path": "competitions/gitex-global-ctf"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "IDEX CTF 2025",
+          "path": "competitions/idex-ctf/2025",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/idex-ctf/2025/rounds/main"
+            }
+          ],
+          "year": 2025
+        }
+      ],
+      "id": "idex-ctf",
+      "name": "IDEX CTF",
+      "path": "competitions/idex-ctf"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "IEEE CyberX Day CTF 2026",
+          "path": "competitions/ieee-cyberx-day-ctf/2026",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/ieee-cyberx-day-ctf/2026/rounds/main"
+            }
+          ],
+          "year": 2026
+        }
+      ],
+      "id": "ieee-cyberx-day-ctf",
+      "name": "IEEE CyberX Day CTF",
+      "path": "competitions/ieee-cyberx-day-ctf"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "in{cyber} Hack Arena CTF 2024",
+          "path": "competitions/intersec-hack-arena-ctf/2024",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Hack Arena",
+              "path": "competitions/intersec-hack-arena-ctf/2024/rounds/main"
+            }
+          ],
+          "year": 2024
+        }
+      ],
+      "id": "intersec-hack-arena-ctf",
+      "name": "in{cyber} Hack Arena CTF",
+      "path": "competitions/intersec-hack-arena-ctf"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "ISNR CTF 2024",
+          "path": "competitions/isnr-ctf/2024",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/isnr-ctf/2024/rounds/main"
+            }
+          ],
+          "year": 2024
+        },
+        {
+          "divisions": [],
+          "name": "ISNR CTF 2026",
+          "path": "competitions/isnr-ctf/2026",
+          "rounds": [
+            {
+              "challenges": [
+                {
+                  "category": "forensics",
+                  "id": "isnr-ctf-2026-main-forensics-001",
+                  "name": "the-defector's-archive",
+                  "path": "competitions/isnr-ctf/2026/rounds/main/forensics/001-the-defectors-archive",
+                  "slug": "001-the-defectors-archive"
+                },
+                {
+                  "category": "forensics",
+                  "id": "isnr-ctf-2026-main-forensics-002",
+                  "name": "operation-sandstorm",
+                  "path": "competitions/isnr-ctf/2026/rounds/main/forensics/002-operation-sandstorm",
+                  "slug": "002-operation-sandstorm"
+                },
+                {
+                  "category": "pwn",
+                  "id": "isnr-ctf-2026-main-pwn-001",
+                  "name": "bank",
+                  "path": "competitions/isnr-ctf/2026/rounds/main/pwn/001-bank",
+                  "slug": "001-bank"
+                },
+                {
+                  "category": "web",
+                  "id": "isnr-ctf-2026-main-web-001",
+                  "name": "crosstalk",
+                  "path": "competitions/isnr-ctf/2026/rounds/main/web/001-crosstalk",
+                  "slug": "001-crosstalk"
+                }
+              ],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/isnr-ctf/2026/rounds/main"
+            }
+          ],
+          "year": 2026
+        }
+      ],
+      "id": "isnr-ctf",
+      "name": "ISNR CTF",
+      "path": "competitions/isnr-ctf"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "KUCSC National CTF 2025",
+          "path": "competitions/khalifa-university-national-ctf/2025",
+          "rounds": [
+            {
+              "challenges": [
+                {
+                  "category": "web",
+                  "id": "khalifa-university-national-ctf-2025-final-web-001",
+                  "name": "Cookie Jar",
+                  "path": "competitions/khalifa-university-national-ctf/2025/rounds/final/web/001-cookie-jar",
+                  "slug": "001-cookie-jar"
+                },
+                {
+                  "category": "web",
+                  "id": "khalifa-university-national-ctf-2025-final-web-002",
+                  "name": "Desync Poison",
+                  "path": "competitions/khalifa-university-national-ctf/2025/rounds/final/web/002-desync-poison",
+                  "slug": "002-desync-poison"
+                },
+                {
+                  "category": "web",
+                  "id": "khalifa-university-national-ctf-2025-final-web-003",
+                  "name": "Double Decode",
+                  "path": "competitions/khalifa-university-national-ctf/2025/rounds/final/web/003-double-decode",
+                  "slug": "003-double-decode"
+                },
+                {
+                  "category": "web",
+                  "id": "khalifa-university-national-ctf-2025-final-web-004",
+                  "name": "Encoded SSRF",
+                  "path": "competitions/khalifa-university-national-ctf/2025/rounds/final/web/004-encoded-ssrf",
+                  "slug": "004-encoded-ssrf"
+                },
+                {
+                  "category": "web",
+                  "id": "khalifa-university-national-ctf-2025-final-web-005",
+                  "name": "GraphQL Persist",
+                  "path": "competitions/khalifa-university-national-ctf/2025/rounds/final/web/005-gql-persist",
+                  "slug": "005-gql-persist"
+                },
+                {
+                  "category": "web",
+                  "id": "khalifa-university-national-ctf-2025-final-web-006",
+                  "name": "Unicode Normalize",
+                  "path": "competitions/khalifa-university-national-ctf/2025/rounds/final/web/006-unicode-normalize",
+                  "slug": "006-unicode-normalize"
+                },
+                {
+                  "category": "web",
+                  "id": "khalifa-university-national-ctf-2025-final-web-007",
+                  "name": "Warm SQLi",
+                  "path": "competitions/khalifa-university-national-ctf/2025/rounds/final/web/007-warm-sqli",
+                  "slug": "007-warm-sqli"
+                }
+              ],
+              "division_id": null,
+              "id": "final",
+              "name": "Final",
+              "path": "competitions/khalifa-university-national-ctf/2025/rounds/final"
+            },
+            {
+              "challenges": [
+                {
+                  "category": "web",
+                  "id": "khalifa-university-national-ctf-2025-qualification-web-001",
+                  "name": "SecurePanel",
+                  "path": "competitions/khalifa-university-national-ctf/2025/rounds/qualification/web/001-securepanel",
+                  "slug": "001-securepanel"
+                },
+                {
+                  "category": "web",
+                  "id": "khalifa-university-national-ctf-2025-qualification-web-002",
+                  "name": "TokenSwap",
+                  "path": "competitions/khalifa-university-national-ctf/2025/rounds/qualification/web/002-tokenswap",
+                  "slug": "002-tokenswap"
+                }
+              ],
+              "division_id": null,
+              "id": "qualification",
+              "name": "Open Online Qualifier",
+              "path": "competitions/khalifa-university-national-ctf/2025/rounds/qualification"
+            }
+          ],
+          "year": 2025
+        }
+      ],
+      "id": "khalifa-university-national-ctf",
+      "name": "KUCSC National CTF",
+      "path": "competitions/khalifa-university-national-ctf"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "Root the Night 2026",
+          "path": "competitions/root-the-night-ctf/2026",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/root-the-night-ctf/2026/rounds/main"
+            }
+          ],
+          "year": 2026
+        }
+      ],
+      "id": "root-the-night-ctf",
+      "name": "Root the Night",
+      "path": "competitions/root-the-night-ctf"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "School of Cyber Defence CTF 2025",
+          "path": "competitions/school-of-cyber-defence-ctf/2025",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "final",
+              "name": "Final",
+              "path": "competitions/school-of-cyber-defence-ctf/2025/rounds/final"
+            },
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "qualification",
+              "name": "Qualification",
+              "path": "competitions/school-of-cyber-defence-ctf/2025/rounds/qualification"
+            }
+          ],
+          "year": 2025
+        },
+        {
+          "divisions": [],
+          "name": "School of Cyber Defence CTF 2026",
+          "path": "competitions/school-of-cyber-defence-ctf/2026",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "case-review",
+              "name": "Stage 2 - Case and jury review",
+              "path": "competitions/school-of-cyber-defence-ctf/2026/rounds/case-review"
+            },
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "final",
+              "name": "Stage 3 - Offline final",
+              "path": "competitions/school-of-cyber-defence-ctf/2026/rounds/final"
+            },
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "qualification",
+              "name": "Stage 1 - Online qualification",
+              "path": "competitions/school-of-cyber-defence-ctf/2026/rounds/qualification"
+            }
+          ],
+          "year": 2026
+        }
+      ],
+      "id": "school-of-cyber-defence-ctf",
+      "name": "School of Cyber Defence CTF",
+      "path": "competitions/school-of-cyber-defence-ctf"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "Sharjah Police CTF 2025",
+          "path": "competitions/sharjah-police-ctf/2025",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/sharjah-police-ctf/2025/rounds/main"
+            }
+          ],
+          "year": 2025
+        }
+      ],
+      "id": "sharjah-police-ctf",
+      "name": "Sharjah Police CTF",
+      "path": "competitions/sharjah-police-ctf"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "The Hacker Games 2025",
+          "path": "competitions/the-hacker-games-ctf/2025",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/the-hacker-games-ctf/2025/rounds/main"
+            }
+          ],
+          "year": 2025
+        }
+      ],
+      "id": "the-hacker-games-ctf",
+      "name": "The Hacker Games",
+      "path": "competitions/the-hacker-games-ctf"
     }
   ],
   "schema_version": "1.0"

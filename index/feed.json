@@ -2,7 +2,107 @@
   "country": "AE",
   "events": [
     {
-      "id": "adda",
+      "id": "42-abu-dhabi-ctf",
+      "name": "42 Abu Dhabi CTF",
+      "organizer": "42 Abu Dhabi with CTF.ae",
+      "years": {
+        "2025": {
+          "archived": false,
+          "date_end": "2025-05-01",
+          "date_start": "2025-05-01",
+          "name": "42 Abu Dhabi CTF 2025",
+          "participant_count": 76,
+          "refs": [
+            {
+              "title": "CTF.ae: 42 Abu Dhabi CTF 2025",
+              "type": "official_website",
+              "url": "https://gitex.ctf.ae/services/ctf/42-abu-dhabi-ctf-2025/"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "onsite",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/42-abu-dhabi-ctf/2025",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "42-abu-dhabi-ctf-exploit3rs",
+      "name": "42 Abu Dhabi CTF",
+      "organizer": "Exploit3rs with 42 Abu Dhabi",
+      "url": "https://www.exploit3rs.ae/events/42-abu-dhabi-ctf-2025",
+      "years": {
+        "2025": {
+          "archived": false,
+          "date_end": "2025-07-24",
+          "date_start": "2025-07-24",
+          "name": "42 Abu Dhabi CTF 2025",
+          "participant_count": 17,
+          "refs": [
+            {
+              "title": "Exploit3rs: 42 Abu Dhabi CTF 2025",
+              "type": "official_website",
+              "url": "https://www.exploit3rs.ae/events/42-abu-dhabi-ctf-2025"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "onsite",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/42-abu-dhabi-ctf-exploit3rs/2025",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "aau-cyberx-ctf",
+      "name": "AAU CyberX CTF",
+      "organizer": "Al Ain University with CyberElites, under the UAE Cyber Security Council",
+      "url": "https://engineering.aau.ac.ae/en/news/2026/aau-drives-innovation-in-digital-defense-through-ctf-competition",
+      "years": {
+        "2026": {
+          "archived": false,
+          "date_end": "2026-02-12",
+          "date_start": "2026-02-12",
+          "name": "AAU CyberX CTF 2026",
+          "participant_count": 36,
+          "refs": [
+            {
+              "title": "Al Ain University: AAU CyberX CTF Competition",
+              "type": "official_website",
+              "url": "https://engineering.aau.ac.ae/en/news/2026/aau-drives-innovation-in-digital-defense-through-ctf-competition"
+            },
+            {
+              "title": "Exploit3rs: UAE student CTF calendar",
+              "type": "other",
+              "url": "https://www.exploit3rs.ae/blog/ctf-competitions-for-students-in-the-uae-the-yearly-calendar-and-how-to-join"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "onsite",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/aau-cyberx-ctf/2026",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "adda-ctf",
       "name": "ADDA",
       "organizer": "ADDA CTF",
       "url": "https://ctf.adda.gov.ae/",
@@ -43,7 +143,1494 @@
               "type": "other"
             }
           ],
-          "slug": "competitions/adda/2022",
+          "slug": "competitions/adda-ctf/2022",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "adnoc-cyberaware-ai-hackathon-ctf",
+      "name": "ADNOC CyberAware AI Hackathon",
+      "organizer": "ADNOC with CyberElites and Exploit3rs, at ADIPEC",
+      "url": "https://www.adipec.com/conferences/adnoc-cyberaware/",
+      "years": {
+        "2026": {
+          "archived": false,
+          "date_end": "2026-11-05",
+          "name": "ADNOC CyberAware AI Hackathon 2026",
+          "refs": [
+            {
+              "title": "ADIPEC: ADNOC CyberAware AI Hackathon",
+              "type": "official_website",
+              "url": "https://www.adipec.com/conferences/adnoc-cyberaware/"
+            },
+            {
+              "title": "Exploit3rs: ADIPEC Hackathon",
+              "type": "official_website",
+              "url": "https://www.exploit3rs.ae/events/adipec-nov-2026"
+            },
+            {
+              "title": "Exploit3rs: ADNOC AI Hackathon final",
+              "type": "other",
+              "url": "https://www.instagram.com/p/DffgXilztIp/"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "division_id": "government",
+              "id": "qualification",
+              "name": "Online Qualification",
+              "type": "qualification"
+            },
+            {
+              "delivery": "online",
+              "division_id": "university-students",
+              "id": "qualification",
+              "name": "Online Qualification",
+              "type": "qualification"
+            },
+            {
+              "delivery": "onsite",
+              "division_id": "government",
+              "id": "final",
+              "name": "Live Final",
+              "type": "final"
+            },
+            {
+              "delivery": "onsite",
+              "division_id": "university-students",
+              "id": "final",
+              "name": "Live Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/adnoc-cyberaware-ai-hackathon-ctf/2026",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "adpoly-cybersecurity-hackathon-ctf",
+      "name": "ADPoly Cybersecurity Hackathon",
+      "organizer": "Abu Dhabi Polytechnic (ADPoly) with CyberGate Defense, sponsored by the UAE Cyber Security Council",
+      "url": "https://adpoly.ac.ae/",
+      "years": {
+        "2025": {
+          "archived": false,
+          "date_end": "2025-06-03",
+          "name": "ADPoly Cybersecurity Hackathon 2025",
+          "refs": [
+            {
+              "title": "Abu Dhabi Polytechnic: competitions",
+              "type": "official_website",
+              "url": "https://adpoly.ac.ae/adp-events-category/competition/"
+            },
+            {
+              "title": "University of Dubai: ADPoly Cybersecurity Hackathon 2025 result",
+              "type": "other",
+              "url": "https://csar.ud.ac.ae/c-str-students-win-2nd-place-at-adpoly-cybersecurity-hackathon-2025/"
+            },
+            {
+              "title": "Abu Dhabi Polytechnic: ADPoly Cybersecurity Hackathon 2025 announcement",
+              "type": "organizer_announcement",
+              "url": "https://www.linkedin.com/posts/abu-dhabi-polytechnic_adpoly-hackathon-2025-activity-7333172703375323137-YqoT"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "delivery": "onsite",
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/adpoly-cybersecurity-hackathon-ctf/2025",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "afkar-flag-hunters-ctf",
+      "name": "Afkar Flag Hunters",
+      "organizer": "Coding Club, IIT Delhi - Abu Dhabi",
+      "url": "https://iitdabudhabi.ac.ae/afkar/flag-hunters/",
+      "years": {
+        "2026": {
+          "archived": false,
+          "date_end": "2026-11-13",
+          "date_start": "2026-11-06",
+          "name": "Afkar Flag Hunters 2026",
+          "refs": [
+            {
+              "title": "Afkar 2026: Flag Hunters",
+              "type": "official_website",
+              "url": "https://iitdabudhabi.ac.ae/afkar/flag-hunters/"
+            },
+            {
+              "title": "Afkar 2026: Flag Hunters guidelines",
+              "type": "official_website",
+              "url": "https://iitdabudhabi.ac.ae/afkar/guidelines/flag-hunters.pdf"
+            },
+            {
+              "title": "Exploit3rs: UAE student CTF calendar",
+              "type": "other",
+              "url": "https://www.exploit3rs.ae/blog/ctf-competitions-for-students-in-the-uae-the-yearly-calendar-and-how-to-join"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Online Preliminaries",
+              "type": "qualification"
+            },
+            {
+              "delivery": "onsite",
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/afkar-flag-hunters-ctf/2026",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "ajman-university-ctf",
+      "name": "Ajman University CTF",
+      "organizer": "UAE Cyber Security Council with Ajman University, powered by Red Team Hacker Academy",
+      "url": "https://www.ajman.ac.ae/",
+      "years": {
+        "2023": {
+          "archived": false,
+          "name": "Ajman University CTF 2023",
+          "participant_count": 157,
+          "refs": [
+            {
+              "title": "Ajman University",
+              "type": "official_website",
+              "url": "https://www.ajman.ac.ae/"
+            },
+            {
+              "title": "Khaleej Times: UAE Cyber Security Council and Ajman University CTF",
+              "type": "third_party_archive",
+              "url": "https://www.khaleejtimes.com/kt-network/cyber-security-council-in-collaboration-with-ajman-university-organises-capture-the-flag-competi"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/ajman-university-ctf/2023",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "codershq-ctf",
+      "name": "CodersHQ CTF",
+      "organizer": "CodersHQ, National Program for Coders (UAE Artificial Intelligence Office), on the CTF.ae platform",
+      "url": "https://ai.gov.ae/codershq/",
+      "years": {
+        "2025": {
+          "archived": false,
+          "date_end": "2025-02-23",
+          "date_start": "2025-02-23",
+          "name": "CodersHQ CTF 2025",
+          "participant_count": 365,
+          "refs": [
+            {
+              "title": "CodersHQ, UAE Artificial Intelligence Office",
+              "type": "official_website",
+              "url": "https://ai.gov.ae/codershq/"
+            },
+            {
+              "title": "CTF.ae: CodersHQ CTF 2025",
+              "type": "other",
+              "url": "https://gitex.ctf.ae/services/ctf/codershq-ctf-2025/"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "onsite",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/codershq-ctf/2025",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "csaw-mena-ctf",
+      "name": "CSAW MENA",
+      "organizer": "Center for Cyber Security, NYU Abu Dhabi (CCSAD)",
+      "url": "https://sites.nyuad.nyu.edu/ccs-ad/",
+      "years": {
+        "2025": {
+          "archived": false,
+          "date_end": "2025-11-08",
+          "date_start": "2025-09-12",
+          "name": "CSAW MENA 2025",
+          "refs": [
+            {
+              "title": "NYU Abu Dhabi: CSAW'25",
+              "type": "official_website",
+              "url": "https://nyuad.nyu.edu/en/events/2025/november/csaw-2025.html"
+            },
+            {
+              "title": "NYU Abu Dhabi: CSAW'26",
+              "type": "official_website",
+              "url": "https://nyuad.nyu.edu/en/events/2026/november/csaw-2026.html"
+            },
+            {
+              "title": "CSAW MENA: Center for Cyber Security, NYU Abu Dhabi",
+              "type": "official_website",
+              "url": "https://sites.nyuad.nyu.edu/ccs-ad/"
+            },
+            {
+              "title": "CSAW Capture the Flag",
+              "type": "official_website",
+              "url": "https://www.csaw.io/competition/capture-the-flag"
+            },
+            {
+              "title": "CSAW Capture the Flag 2025 timeline",
+              "type": "official_website",
+              "url": "https://www.csaw.io/competition/capture-the-flag-25"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "delivery": "onsite",
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/csaw-mena-ctf/2025",
+          "status": "completed"
+        },
+        "2026": {
+          "archived": false,
+          "date_end": "2026-11-14",
+          "date_start": "2026-09-18",
+          "name": "CSAW MENA 2026",
+          "refs": [
+            {
+              "title": "NYU Abu Dhabi: CSAW'25",
+              "type": "official_website",
+              "url": "https://nyuad.nyu.edu/en/events/2025/november/csaw-2025.html"
+            },
+            {
+              "title": "NYU Abu Dhabi: CSAW'26",
+              "type": "official_website",
+              "url": "https://nyuad.nyu.edu/en/events/2026/november/csaw-2026.html"
+            },
+            {
+              "title": "CSAW MENA: Center for Cyber Security, NYU Abu Dhabi",
+              "type": "official_website",
+              "url": "https://sites.nyuad.nyu.edu/ccs-ad/"
+            },
+            {
+              "title": "CSAW Capture the Flag",
+              "type": "official_website",
+              "url": "https://www.csaw.io/competition/capture-the-flag"
+            },
+            {
+              "title": "CSAW Capture the Flag 2025 timeline",
+              "type": "official_website",
+              "url": "https://www.csaw.io/competition/capture-the-flag-25"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "delivery": "onsite",
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/csaw-mena-ctf/2026",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "curtin-dubai-ctf",
+      "name": "Curtin Dubai CTF",
+      "organizer": "Exploit3rs with Curtin University Dubai",
+      "url": "https://www.exploit3rs.ae/events/curtin-dubai-ctf-competition",
+      "years": {
+        "2025": {
+          "archived": false,
+          "date_end": "2025-11-17",
+          "date_start": "2025-11-17",
+          "name": "Curtin Dubai CTF 2025",
+          "refs": [
+            {
+              "title": "Exploit3rs: UAE student CTF calendar",
+              "type": "other",
+              "url": "https://www.exploit3rs.ae/blog/ctf-competitions-for-students-in-the-uae-the-yearly-calendar-and-how-to-join"
+            },
+            {
+              "title": "Exploit3rs: Curtin Dubai CTF competition",
+              "type": "official_website",
+              "url": "https://www.exploit3rs.ae/events/curtin-dubai-ctf-competition"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "onsite",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/curtin-dubai-ctf/2025",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "cyberq-ctf",
+      "name": "CyberQ CTF",
+      "organizer": "UAE Cyber Security Council",
+      "url": "https://cyberq.ae/hackathon/",
+      "years": {
+        "2025": {
+          "archived": true,
+          "category_counts": {
+            "ai-ml": 2,
+            "crypto": 9
+          },
+          "challenge_count": 11,
+          "date_end": "2025-11-27",
+          "date_start": "2025-10-20",
+          "name": "CyberQ CTF 2025",
+          "participant_count": 775,
+          "refs": [
+            {
+              "title": "CyberQ official site",
+              "type": "official_website",
+              "url": "https://cyberq.ae/"
+            },
+            {
+              "title": "CyberQ Hackathon official page",
+              "type": "official_website",
+              "url": "https://cyberq.ae/hackathon/"
+            },
+            {
+              "title": "CTF.ae: CyberQ CTF 2025 - Quals",
+              "type": "other",
+              "url": "https://gitex.ctf.ae/services/ctf/cyberq-ctf-2025-quals/"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Online Qualifiers",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 11,
+              "delivery": "onsite",
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/cyberq-ctf/2025",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "cyberverse-ctf",
+      "name": "CyberVerse CTF",
+      "organizer": "Exploit3rs with GDG on Campus BITS Pilani Dubai",
+      "url": "https://www.exploit3rs.ae/events/cyberverse-ctf-final-round",
+      "years": {
+        "2025": {
+          "archived": false,
+          "date_end": "2025-11-22",
+          "date_start": "2025-11-16",
+          "name": "CyberVerse CTF 2025",
+          "refs": [
+            {
+              "title": "GDG on Campus BITS Pilani Dubai: CyberVerse CTF",
+              "type": "other",
+              "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-bits-pilani-dubai-united-arab-emirates-presents-cyberverse-ctf/"
+            },
+            {
+              "title": "Exploit3rs: CyberVerse CTF final round",
+              "type": "official_website",
+              "url": "https://www.exploit3rs.ae/events/cyberverse-ctf-final-round"
+            },
+            {
+              "title": "Exploit3rs: CyberVerse CTF qualification round",
+              "type": "official_website",
+              "url": "https://www.exploit3rs.ae/events/cyberverse-ctf-qualification-round"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "delivery": "onsite",
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/cyberverse-ctf/2025",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "dubai-cyber-challenge-ctf",
+      "name": "Dubai Cyber Challenge",
+      "organizer": "Dubai Electronic Security Center (DESC)",
+      "url": "https://gisec.ae/dubai-cyber-challenge",
+      "years": {
+        "2024": {
+          "archived": false,
+          "date_end": "2024-04-23",
+          "date_start": "2024-04-23",
+          "name": "Dubai Cyber Challenge 2024",
+          "participant_count": 70,
+          "refs": [
+            {
+              "title": "DESC/GISEC: Dubai Cyber Challenge",
+              "type": "official_website",
+              "url": "https://gisec.ae/dubai-cyber-challenge"
+            },
+            {
+              "title": "CTF.ae: The Dubai Cyber Challenge 2024",
+              "type": "other",
+              "url": "https://gitex.ctf.ae/services/ctf/the-dubai-cyber-challenge-2024/"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/dubai-cyber-challenge-ctf/2024",
+          "status": "completed"
+        },
+        "2025": {
+          "archived": false,
+          "name": "Dubai Cyber Challenge 2025",
+          "refs": [
+            {
+              "title": "DESC/GISEC: Dubai Cyber Challenge",
+              "type": "official_website",
+              "url": "https://gisec.ae/dubai-cyber-challenge"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/dubai-cyber-challenge-ctf/2025",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "dubai-police-ctf",
+      "name": "Dubai Police CTF",
+      "organizer": "Dubai Police",
+      "url": "https://dp.ctf.ae/",
+      "years": {
+        "2020": {
+          "archived": true,
+          "category_counts": {
+            "forensics": 1,
+            "misc": 1,
+            "osint": 1,
+            "pwn": 4,
+            "web": 8
+          },
+          "challenge_count": 15,
+          "date_end": "2020-11-04",
+          "date_start": "2020-10-21",
+          "name": "Dubai Police CTF 2020",
+          "participant_count": 250,
+          "refs": [
+            {
+              "title": "CTF.ae: Dubai Police story",
+              "type": "other",
+              "url": "https://ctf.ae/stories/dubai-police"
+            },
+            {
+              "title": "CTF.ae public event catalog",
+              "type": "other",
+              "url": "https://gitex.ctf.ae/services/ctf/public/"
+            },
+            {
+              "title": "Khaleej Times: Dubai Police launch cybersecurity competition",
+              "type": "other",
+              "url": "https://www.khaleejtimes.com/uae/dubai-police-launch-cybersecurity-competition"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 15,
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/dubai-police-ctf/2020",
+          "status": "completed"
+        },
+        "2021": {
+          "archived": false,
+          "name": "Dubai Police CTF 2021",
+          "participant_count": 370,
+          "refs": [
+            {
+              "title": "CTF.ae: Dubai Police story",
+              "type": "other",
+              "url": "https://ctf.ae/stories/dubai-police"
+            }
+          ],
+          "slug": "competitions/dubai-police-ctf/2021",
+          "status": "completed"
+        },
+        "2022": {
+          "archived": false,
+          "date_end": "2022-10-12",
+          "date_start": "2022-09-28",
+          "name": "Dubai Police CTF 2022",
+          "participant_count": 460,
+          "refs": [
+            {
+              "title": "CTF.ae: Dubai Police story",
+              "type": "other",
+              "url": "https://ctf.ae/stories/dubai-police"
+            },
+            {
+              "title": "CTF.ae public event catalog",
+              "type": "other",
+              "url": "https://gitex.ctf.ae/services/ctf/public/"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "division_id": "professionals",
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "delivery": "online",
+              "division_id": "schools",
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "delivery": "online",
+              "division_id": "universities",
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "delivery": "onsite",
+              "division_id": "professionals",
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            },
+            {
+              "delivery": "onsite",
+              "division_id": "schools",
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            },
+            {
+              "delivery": "onsite",
+              "division_id": "universities",
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/dubai-police-ctf/2022",
+          "status": "completed"
+        },
+        "2023": {
+          "archived": false,
+          "date_end": "2023-02-28",
+          "date_start": "2023-02-14",
+          "name": "Dubai Police CTF 2023",
+          "participant_count": 600,
+          "refs": [
+            {
+              "title": "CTF.ae: Dubai Police story",
+              "type": "other",
+              "url": "https://ctf.ae/stories/dubai-police"
+            },
+            {
+              "title": "CTF.ae public event catalog",
+              "type": "other",
+              "url": "https://gitex.ctf.ae/services/ctf/public/"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "division_id": "professionals",
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "delivery": "online",
+              "division_id": "schools",
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "delivery": "online",
+              "division_id": "universities",
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "delivery": "onsite",
+              "division_id": "professionals",
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            },
+            {
+              "delivery": "onsite",
+              "division_id": "schools",
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            },
+            {
+              "delivery": "onsite",
+              "division_id": "universities",
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/dubai-police-ctf/2023",
+          "status": "completed"
+        },
+        "2024": {
+          "archived": false,
+          "date_end": "2024-03-05",
+          "date_start": "2024-02-20",
+          "name": "Dubai Police CTF 2024",
+          "participant_count": 720,
+          "refs": [
+            {
+              "title": "CTF.ae: Dubai Police story",
+              "type": "other",
+              "url": "https://ctf.ae/stories/dubai-police"
+            },
+            {
+              "title": "CTF.ae public event catalog",
+              "type": "other",
+              "url": "https://gitex.ctf.ae/services/ctf/public/"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "division_id": "professionals",
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "delivery": "online",
+              "division_id": "schools",
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "delivery": "online",
+              "division_id": "universities",
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "delivery": "onsite",
+              "division_id": "professionals",
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            },
+            {
+              "delivery": "onsite",
+              "division_id": "schools",
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            },
+            {
+              "delivery": "onsite",
+              "division_id": "universities",
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/dubai-police-ctf/2024",
+          "status": "completed"
+        },
+        "2025": {
+          "archived": true,
+          "category_counts": {
+            "ai-ml": 1,
+            "crypto": 3,
+            "forensics": 1,
+            "programming": 1,
+            "pwn": 2,
+            "rev": 1,
+            "web": 3
+          },
+          "challenge_count": 12,
+          "date_end": "2025-10-25",
+          "date_start": "2025-10-11",
+          "name": "Dubai Police CTF 2025",
+          "participant_count": 930,
+          "refs": [
+            {
+              "title": "CTF.ae: Dubai Police story",
+              "type": "other",
+              "url": "https://ctf.ae/stories/dubai-police"
+            },
+            {
+              "title": "Canadian University Dubai: CUD student wins first place in Dubai Police CTF 2025",
+              "type": "other",
+              "url": "https://cud.ac.ae/news/cud-cybersecurity-student-wins-first-place-dubai-police-ctf-2025-competition"
+            },
+            {
+              "title": "CTF.ae: Dubai Police CTF 2025 - Pro Track Finals",
+              "type": "other",
+              "url": "https://gitex.ctf.ae/services/ctf/dubai-police-ctf-2025-pro-track-finals/"
+            },
+            {
+              "title": "CTF.ae: Dubai Police CTF 2025 - Pro Track Quals",
+              "type": "other",
+              "url": "https://gitex.ctf.ae/services/ctf/dubai-police-ctf-2025-pro-track-quals/"
+            },
+            {
+              "title": "CTF.ae public event catalog",
+              "type": "other",
+              "url": "https://gitex.ctf.ae/services/ctf/public/"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 3,
+              "delivery": "online",
+              "division_id": "professionals",
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "delivery": "online",
+              "division_id": "schools",
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "delivery": "online",
+              "division_id": "universities",
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 9,
+              "delivery": "onsite",
+              "division_id": "professionals",
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            },
+            {
+              "delivery": "onsite",
+              "division_id": "schools",
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            },
+            {
+              "delivery": "onsite",
+              "division_id": "universities",
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/dubai-police-ctf/2025",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "emirati-ctf",
+      "name": "Emirati CTF",
+      "organizer": "Digital Dubai (Dubai Cyber Innovation Park)",
+      "url": "https://emirati.ctf.ae/",
+      "years": {
+        "2023": {
+          "archived": false,
+          "date_end": "2023-10-10",
+          "date_start": "2023-10-07",
+          "name": "Emirati CTF 2023",
+          "participant_count": 385,
+          "refs": [
+            {
+              "title": "WAM via Emirates 24/7: Digital Dubai launches Emirati Capture The Flag Challenge",
+              "type": "other",
+              "url": "https://emirates247.com/technology/digital-dubai-launches-emirati-capture-the-flag-challenge-to-uncover-web-application-cybersecurity-vulnerabilities-2023-09-28-1.724242"
+            },
+            {
+              "title": "CTF.ae: Emirati CTF 2023",
+              "type": "other",
+              "url": "https://gitex.ctf.ae/services/ctf/emirati-ctf-2023/"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/emirati-ctf/2023",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "exploit3rs-ctf",
+      "name": "Exploit3rs CTF",
+      "organizer": "Exploit3rs, sponsored by Zayed University, in collaboration with CyberE71",
+      "url": "https://www.exploit3rs.ae/events/zu-ctf-qualification-2025",
+      "years": {
+        "2025": {
+          "archived": false,
+          "date_end": "2025-04-09",
+          "date_start": "2025-03-16",
+          "name": "Exploit3rs CTF 2025",
+          "refs": [
+            {
+              "title": "Exploit3rs: UAE student CTF calendar",
+              "type": "other",
+              "url": "https://www.exploit3rs.ae/blog/ctf-competitions-for-students-in-the-uae-the-yearly-calendar-and-how-to-join"
+            },
+            {
+              "title": "Exploit3rs: Exploit3rs CTF 2025 qualification round",
+              "type": "official_website",
+              "url": "https://www.exploit3rs.ae/events/zu-ctf-qualification-2025"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "delivery": "onsite",
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/exploit3rs-ctf/2025",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "gitex-global-ctf",
+      "name": "GITEX GLOBAL CTF",
+      "organizer": "Dubai World Trade Centre (DWTC), CTF.ae and the UAE Cyber Security Council",
+      "url": "https://www.gitex.com/ctf",
+      "years": {
+        "2024": {
+          "archived": false,
+          "date_end": "2024-10-14",
+          "date_start": "2024-09-30",
+          "name": "GITEX GLOBAL CTF 2024",
+          "refs": [
+            {
+              "title": "CTF.ae: GITEX GLOBAL CTF 2024 - Finals",
+              "type": "other",
+              "url": "https://gitex.ctf.ae/services/ctf/gitex-global-ctf-2024-finals/"
+            },
+            {
+              "title": "CTF.ae: GITEX GLOBAL CTF 2024 - Quals",
+              "type": "other",
+              "url": "https://gitex.ctf.ae/services/ctf/gitex-global-ctf-2024-quals/"
+            },
+            {
+              "title": "GITEX GLOBAL CTF official page",
+              "type": "official_website",
+              "url": "https://www.gitex.com/ctf"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "delivery": "onsite",
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/gitex-global-ctf/2024",
+          "status": "completed"
+        },
+        "2025": {
+          "archived": false,
+          "date_end": "2025-10-14",
+          "date_start": "2025-10-08",
+          "name": "GITEX GLOBAL CTF 2025",
+          "refs": [
+            {
+              "title": "CTF.ae: GITEX GLOBAL CTF 2025 - Finals",
+              "type": "other",
+              "url": "https://gitex.ctf.ae/services/ctf/gitex-global-ctf-2025-finals/"
+            },
+            {
+              "title": "CTF.ae: GITEX GLOBAL CTF 2025 - Quals",
+              "type": "other",
+              "url": "https://gitex.ctf.ae/services/ctf/gitex-global-ctf-2025-quals/"
+            },
+            {
+              "title": "GITEX GLOBAL CTF official page",
+              "type": "official_website",
+              "url": "https://www.gitex.com/ctf"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "delivery": "onsite",
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/gitex-global-ctf/2025",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "idex-ctf",
+      "name": "IDEX CTF",
+      "organizer": "ADNEC Group",
+      "years": {
+        "2025": {
+          "archived": false,
+          "date_end": "2025-02-20",
+          "date_start": "2025-02-20",
+          "name": "IDEX CTF 2025",
+          "participant_count": 793,
+          "refs": [
+            {
+              "title": "CTF.ae: IDEX CTF 2025",
+              "type": "other",
+              "url": "https://gitex.ctf.ae/services/ctf/idex-ctf-2025/"
+            },
+            {
+              "title": "ADNEC Group",
+              "type": "official_website",
+              "url": "https://www.adnec.ae/"
+            }
+          ],
+          "rounds": [
+            {
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/idex-ctf/2025",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "ieee-cyberx-day-ctf",
+      "name": "IEEE CyberX Day CTF",
+      "organizer": "IEEE UAE Section with the University of Dubai and the C-SAR Center, supported by the Dubai Electronic Security Center",
+      "url": "https://csar.ud.ac.ae/c-sar-supports-ieee-cyberx-day-2026-advancing-hands-on-cybersecurity-education/",
+      "years": {
+        "2026": {
+          "archived": false,
+          "date_end": "2026-01-24",
+          "date_start": "2026-01-24",
+          "name": "IEEE CyberX Day CTF 2026",
+          "refs": [
+            {
+              "title": "Abu Dhabi Polytechnic: IEEE CyberX",
+              "type": "official_website",
+              "url": "https://adpoly.ac.ae/adp-events/ieee-cyberx/"
+            },
+            {
+              "title": "University of Dubai: IEEE CyberX Day 2026",
+              "type": "official_website",
+              "url": "https://csar.ud.ac.ae/c-sar-supports-ieee-cyberx-day-2026-advancing-hands-on-cybersecurity-education/"
+            },
+            {
+              "title": "Exploit3rs: UAE student CTF calendar",
+              "type": "other",
+              "url": "https://www.exploit3rs.ae/blog/ctf-competitions-for-students-in-the-uae-the-yearly-calendar-and-how-to-join"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "onsite",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/ieee-cyberx-day-ctf/2026",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "intersec-hack-arena-ctf",
+      "name": "in{cyber} Hack Arena CTF",
+      "organizer": "Malcrove / CTF.ae, hosted at Intersec Dubai by Messe Frankfurt Middle East",
+      "url": "https://intersec.ae.messefrankfurt.com/dubai/en/show-features/the-cybersecurity/incyber-hack-arena.html",
+      "years": {
+        "2024": {
+          "archived": false,
+          "date_end": "2024-01-18",
+          "date_start": "2024-01-16",
+          "name": "in{cyber} Hack Arena CTF 2024",
+          "participant_count": 60,
+          "refs": [
+            {
+              "title": "CTF.ae: Intersec Dubai CTF 2024",
+              "type": "other",
+              "url": "https://gitex.ctf.ae/services/ctf/intersec-dubai-ctf-2024/"
+            },
+            {
+              "title": "Intersec Dubai: in{cyber} Hack Arena",
+              "type": "official_website",
+              "url": "https://intersec.ae.messefrankfurt.com/dubai/en/show-features/the-cybersecurity/incyber-hack-arena.html"
+            },
+            {
+              "title": "Dubai World Trade Centre: Intersec 2024",
+              "type": "other",
+              "url": "https://www.dwtc.com/en/events/intersec-exhibition-2024/"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "onsite",
+              "id": "main",
+              "name": "Hack Arena",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/intersec-hack-arena-ctf/2024",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "isnr-ctf",
+      "name": "ISNR CTF",
+      "organizer": "ADNEC Group",
+      "url": "https://www.isnrabudhabi.com/",
+      "years": {
+        "2024": {
+          "archived": false,
+          "date_end": "2024-05-23",
+          "date_start": "2024-05-23",
+          "name": "ISNR CTF 2024",
+          "participant_count": 40,
+          "refs": [
+            {
+              "title": "CTF.ae: ISNR CTF 2024",
+              "type": "other",
+              "url": "https://gitex.ctf.ae/services/ctf/isnr-ctf-2024/"
+            },
+            {
+              "title": "ISNR official website",
+              "type": "official_website",
+              "url": "https://www.isnrabudhabi.com/"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "onsite",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/isnr-ctf/2024",
+          "status": "completed"
+        },
+        "2026": {
+          "archived": true,
+          "category_counts": {
+            "forensics": 2,
+            "pwn": 1,
+            "web": 1
+          },
+          "challenge_count": 4,
+          "date_end": "2026-05-20",
+          "date_start": "2026-05-20",
+          "name": "ISNR CTF 2026",
+          "participant_count": 150,
+          "refs": [
+            {
+              "title": "CTF.ae: ISNR CTF 2026",
+              "type": "other",
+              "url": "https://gitex.ctf.ae/services/ctf/isnr-ctf-2026/"
+            },
+            {
+              "title": "ISNR official website",
+              "type": "official_website",
+              "url": "https://www.isnrabudhabi.com/"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 4,
+              "delivery": "onsite",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/isnr-ctf/2026",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "khalifa-university-national-ctf",
+      "name": "KUCSC National CTF",
+      "organizer": "Khalifa University Cybersecurity Club (KUCSC) with LeetSec",
+      "url": "https://kucsc.net/",
+      "years": {
+        "2025": {
+          "archived": true,
+          "category_counts": {
+            "web": 9
+          },
+          "challenge_count": 9,
+          "date_end": "2025-10-30",
+          "date_start": "2025-10-28",
+          "name": "KUCSC National CTF 2025",
+          "participant_count": 300,
+          "refs": [
+            {
+              "title": "Khalifa University Cybersecurity Club events",
+              "type": "official_website",
+              "url": "https://kucsc.net/events/"
+            },
+            {
+              "title": "KUCSC x LeetSec National CTF 2025",
+              "type": "other",
+              "url": "https://www.instagram.com/p/DQhcIrhExkA/"
+            },
+            {
+              "title": "KUCSC: National CTF 2025 announcement",
+              "type": "organizer_announcement",
+              "url": "https://www.linkedin.com/posts/kucyberclub_ctf-cybersecurity-uae-activity-7384449275176349696-srTT"
+            },
+            {
+              "title": "KUCSC: National CTF 2025 results",
+              "type": "organizer_announcement",
+              "url": "https://www.linkedin.com/posts/kucyberclub_khalifauniversity-%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%D8%AE%D9%84%D9%8A%D9%81%D8%A9-kucsc-activity-7390440170086498304-bglO"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 2,
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Open Online Qualifier",
+              "type": "qualification"
+            },
+            {
+              "challenge_count": 7,
+              "delivery": "onsite",
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/khalifa-university-national-ctf/2025",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "root-the-night-ctf",
+      "name": "Root the Night",
+      "organizer": "OffSec UAE Chapter",
+      "url": "https://ctftime.org/event/3523/",
+      "years": {
+        "2026": {
+          "archived": false,
+          "date_end": "2026-12-18",
+          "date_start": "2026-12-18",
+          "name": "Root the Night 2026",
+          "refs": [
+            {
+              "title": "CTFtime: Root the Night - OffSec Dubai Chapter CTF 2026",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/3523/"
+            },
+            {
+              "title": "Root the Night: OffSec Dubai Chapter CTF 2026",
+              "type": "official_website",
+              "url": "https://oxidized-root-d90.notion.site/e11e47fd717b823582f58162db6a0878?pvs=105"
+            },
+            {
+              "title": "OffSec: UAE Chapter",
+              "type": "official_website",
+              "url": "https://www.offsec.com/community/chapters/uae/"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "onsite",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/root-the-night-ctf/2026",
+          "status": "planned"
+        }
+      }
+    },
+    {
+      "id": "school-of-cyber-defence-ctf",
+      "name": "School of Cyber Defence CTF",
+      "organizer": "Dubai Electronic Security Center (DESC)",
+      "url": "https://techfirm.ae/ctf",
+      "years": {
+        "2025": {
+          "archived": false,
+          "date_end": "2025-05-08",
+          "date_start": "2025-05-06",
+          "name": "School of Cyber Defence CTF 2025",
+          "participant_count": 130,
+          "refs": [
+            {
+              "title": "GISEC: The First-Ever School of Cyber Defense (CTF) Competition Successfully Concluded at GISEC GLOBAL 2025",
+              "type": "organizer_announcement",
+              "url": "https://gisec.ae/the-firstever-school-of-cyber-defense-ctf-competition-successfully-concluded-at-gisec-global-2025"
+            },
+            {
+              "title": "Tech Firm: School of Cyber Defence CTF",
+              "type": "official_website",
+              "url": "https://techfirm.ae/ctf"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "onsite",
+              "id": "qualification",
+              "name": "Qualification",
+              "type": "qualification"
+            },
+            {
+              "delivery": "onsite",
+              "id": "final",
+              "name": "Final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/school-of-cyber-defence-ctf/2025",
+          "status": "completed"
+        },
+        "2026": {
+          "archived": false,
+          "date_end": "2026-09-18",
+          "name": "School of Cyber Defence CTF 2026",
+          "refs": [
+            {
+              "title": "Tech Firm: School of Cyber Defence CTF",
+              "type": "official_website",
+              "url": "https://techfirm.ae/ctf"
+            },
+            {
+              "title": "Tech Firm: School of Cyber Defence CTF 2026",
+              "type": "official_website",
+              "url": "https://techfirm.ae/ctf/2026"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "qualification",
+              "name": "Stage 1 - Online qualification",
+              "type": "qualification"
+            },
+            {
+              "delivery": "online",
+              "id": "case-review",
+              "name": "Stage 2 - Case and jury review",
+              "type": "other"
+            },
+            {
+              "delivery": "onsite",
+              "id": "final",
+              "name": "Stage 3 - Offline final",
+              "type": "final"
+            }
+          ],
+          "slug": "competitions/school-of-cyber-defence-ctf/2026",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "sharjah-police-ctf",
+      "name": "Sharjah Police CTF",
+      "organizer": "Sharjah Police with Exploit3rs",
+      "url": "https://www.exploit3rs.ae/events/sharjah-police-ctf",
+      "years": {
+        "2025": {
+          "archived": false,
+          "date_end": "2025-01-27",
+          "date_start": "2025-01-27",
+          "name": "Sharjah Police CTF 2025",
+          "refs": [
+            {
+              "title": "Exploit3rs: Sharjah Police CTF",
+              "type": "official_website",
+              "url": "https://www.exploit3rs.ae/events/sharjah-police-ctf"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "onsite",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/sharjah-police-ctf/2025",
+          "status": "completed"
+        }
+      }
+    },
+    {
+      "id": "the-hacker-games-ctf",
+      "name": "The Hacker Games",
+      "organizer": "Exploit3rs, Anxinsec Technology and Abu Dhabi University",
+      "url": "https://www.exploit3rs.ae/events/adu-ctf-apr-2025",
+      "years": {
+        "2025": {
+          "archived": false,
+          "date_end": "2025-04-22",
+          "date_start": "2025-04-22",
+          "name": "The Hacker Games 2025",
+          "participant_count": 250,
+          "refs": [
+            {
+              "title": "Exploit3rs: UAE student CTF calendar",
+              "type": "other",
+              "url": "https://www.exploit3rs.ae/blog/ctf-competitions-for-students-in-the-uae-the-yearly-calendar-and-how-to-join"
+            },
+            {
+              "title": "Exploit3rs: The Hacker Games - Abu Dhabi University 2025",
+              "type": "official_website",
+              "url": "https://www.exploit3rs.ae/events/adu-ctf-apr-2025"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "onsite",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/the-hacker-games-ctf/2025",
           "status": "completed"
         }
       }

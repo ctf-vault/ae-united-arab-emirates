@@ -1,5 +1,1335 @@
-# Registry of upstream repositories and archives.
-# Copy items from templates/archive.yaml into repositories.
-# A registry entry is not permission to redistribute its contents.
-schema_version: "1.0"
-repositories: []
+schema_version: '1.0'
+repositories:
+- schema_version: '1.0'
+  id: ctf-ae-public-catalog
+  name: CTF.ae public event catalog
+  source:
+    type: website
+    url: https://gitex.ctf.ae/services/ctf/public/
+    owner: CTF.ae
+    repository: null
+    branch: null
+    commit: null
+    path: null
+  competition_id: null
+  edition_year: null
+  round_id: null
+  maintainer:
+    type: organization
+    name: CTF.ae
+    url: https://ctf.ae/
+  access:
+    visibility: public
+    access_date: '2026-12-11'
+  content_types:
+  - event_metadata
+  challenge_count: null
+  categories: []
+  verification:
+    status: partially_verified
+    last_checked: '2026-12-11'
+  licensing:
+    declared_license: null
+    redistribution: unknown
+  references:
+  - title: CTF.ae public event catalog
+    url: https://gitex.ctf.ae/services/ctf/public/
+    type: other
+    accessed: '2026-12-11'
+  notes: Catalog of events hosted or supported by CTF.ae. A listing does not establish the commissioning organizer or redistribution rights.
+- schema_version: '1.0'
+  id: gitex-global-ctf-official
+  name: GITEX GLOBAL CTF official page
+  source:
+    type: website
+    url: https://www.gitex.com/ctf
+    owner: Dubai World Trade Centre (DWTC)
+    repository: null
+    branch: null
+    commit: null
+    path: null
+  competition_id: null
+  edition_year: null
+  round_id: null
+  maintainer:
+    type: organization
+    name: Dubai World Trade Centre (DWTC)
+    url: https://www.gitex.com/
+  access:
+    visibility: public
+    access_date: '2026-12-11'
+  content_types:
+  - event_metadata
+  challenge_count: null
+  categories: []
+  verification:
+    status: verified
+    last_checked: '2026-12-11'
+  licensing:
+    declared_license: null
+    redistribution: unknown
+  references:
+  - title: GITEX GLOBAL CTF official page
+    url: https://www.gitex.com/ctf
+    type: official_website
+    accessed: '2026-12-11'
+  notes: Official GITEX page for the GITEX GLOBAL CTF.
+- schema_version: '1.0'
+  id: cyberq-ctf-official
+  name: CyberQ Hackathon official page
+  source:
+    type: website
+    url: https://cyberq.ae/hackathon/
+    owner: UAE Cyber Security Council
+    repository: null
+    branch: null
+    commit: null
+    path: null
+  competition_id: null
+  edition_year: null
+  round_id: null
+  maintainer:
+    type: organization
+    name: UAE Cyber Security Council
+    url: https://cyberq.ae/
+  access:
+    visibility: public
+    access_date: '2026-12-11'
+  content_types:
+  - event_metadata
+  challenge_count: null
+  categories: []
+  verification:
+    status: verified
+    last_checked: '2026-12-11'
+  licensing:
+    declared_license: null
+    redistribution: unknown
+  references:
+  - title: CyberQ Hackathon official page
+    url: https://cyberq.ae/hackathon/
+    type: official_website
+    accessed: '2026-12-11'
+  notes: Official CyberQ page describing the 2025 qualifier and final schedule.
+- schema_version: '1.0'
+  id: school-of-cyber-defence-official
+  name: School of Cyber Defence CTF official page
+  source:
+    type: website
+    url: https://techfirm.ae/ctf
+    owner: Tech Firm Technology LLC
+    repository: null
+    branch: null
+    commit: null
+    path: null
+  competition_id: null
+  edition_year: null
+  round_id: null
+  maintainer:
+    type: organization
+    name: Tech Firm Technology LLC
+    url: https://techfirm.ae/
+  access:
+    visibility: public
+    access_date: '2026-12-11'
+  content_types:
+  - event_metadata
+  challenge_count: null
+  categories: []
+  verification:
+    status: verified
+    last_checked: '2026-12-11'
+  licensing:
+    declared_license: null
+    redistribution: unknown
+  references:
+  - title: 'Tech Firm: School of Cyber Defence CTF'
+    url: https://techfirm.ae/ctf
+    type: official_website
+    accessed: '2026-12-11'
+  notes: Official organizer page for the 2025 and 2026 School of Cyber Defence CTF editions.
+- schema_version: '1.0'
+  id: dubai-cyber-challenge-official
+  name: Dubai Cyber Challenge official page
+  source:
+    type: website
+    url: https://gisec.ae/dubai-cyber-challenge
+    owner: Dubai Electronic Security Center (DESC)
+    repository: null
+    branch: null
+    commit: null
+    path: null
+  competition_id: null
+  edition_year: null
+  round_id: null
+  maintainer:
+    type: organization
+    name: Dubai Electronic Security Center (DESC)
+    url: https://www.desc.gov.ae/
+  access:
+    visibility: public
+    access_date: '2026-12-11'
+  content_types:
+  - event_metadata
+  challenge_count: null
+  categories: []
+  verification:
+    status: verified
+    last_checked: '2026-12-11'
+  licensing:
+    declared_license: null
+    redistribution: unknown
+  references:
+  - title: 'DESC/GISEC: Dubai Cyber Challenge'
+    url: https://gisec.ae/dubai-cyber-challenge
+    type: official_website
+    accessed: '2026-12-11'
+  notes: Official DESC page for the Dubai Cyber Challenge.
+- schema_version: '1.0'
+  id: csaw-mena-official
+  name: CSAW MENA official pages
+  source:
+    type: website
+    url: https://sites.nyuad.nyu.edu/ccs-ad/
+    owner: NYU Abu Dhabi Center for Cyber Security
+    repository: null
+    branch: null
+    commit: null
+    path: null
+  competition_id: csaw-mena
+  edition_year: null
+  round_id: null
+  maintainer:
+    type: organization
+    name: NYU Abu Dhabi Center for Cyber Security
+    url: https://sites.nyuad.nyu.edu/ccs-ad/
+  access:
+    visibility: public
+    access_date: '2026-12-12'
+  content_types:
+  - event_metadata
+  challenge_count: null
+  categories: []
+  verification:
+    status: verified
+    last_checked: '2026-12-12'
+  licensing:
+    declared_license: null
+    redistribution: unknown
+  references:
+  - title: CSAW MENA official pages
+    url: https://sites.nyuad.nyu.edu/ccs-ad/
+    type: official_website
+    accessed: '2026-12-12'
+  notes: Official CSAW MENA pages covering the 2025 and 2026 editions and the CTF qualifier/final structure.
+- schema_version: '1.0'
+  id: kucsc-national-ctf-announcements
+  name: KUCSC National CTF 2025 announcements
+  source:
+    type: website
+    url: https://www.linkedin.com/posts/kucyberclub_ctf-cybersecurity-uae-activity-7384449275176349696-srTT
+    owner: Khalifa University Cybersecurity Club
+    repository: null
+    branch: null
+    commit: null
+    path: null
+  competition_id: khalifa-university-national-ctf
+  edition_year: 2025
+  round_id: null
+  maintainer:
+    type: organization
+    name: Khalifa University Cybersecurity Club
+    url: https://kucsc.net/
+  access:
+    visibility: public
+    access_date: '2026-12-12'
+  content_types:
+  - event_metadata
+  challenge_count: null
+  categories: []
+  verification:
+    status: partially_verified
+    last_checked: '2026-12-12'
+  licensing:
+    declared_license: null
+    redistribution: unknown
+  references:
+  - title: KUCSC National CTF 2025 announcements
+    url: https://www.linkedin.com/posts/kucyberclub_ctf-cybersecurity-uae-activity-7384449275176349696-srTT
+    type: official_website
+    accessed: '2026-12-12'
+  notes: Official club posts announce the qualifier, final and results. The KUCSC website did not list the National CTF during review.
+- schema_version: '1.0'
+  id: adpoly-cybersecurity-hackathon-announcements
+  name: ADPoly Cybersecurity Hackathon 2025 announcements
+  source:
+    type: website
+    url: https://www.linkedin.com/posts/abu-dhabi-polytechnic_adpoly-hackathon-2025-activity-7333172703375323137-YqoT
+    owner: Abu Dhabi Polytechnic
+    repository: null
+    branch: null
+    commit: null
+    path: null
+  competition_id: adpoly-cybersecurity-hackathon
+  edition_year: 2025
+  round_id: null
+  maintainer:
+    type: organization
+    name: Abu Dhabi Polytechnic
+    url: https://adpoly.ac.ae/
+  access:
+    visibility: public
+    access_date: '2026-12-12'
+  content_types:
+  - event_metadata
+  challenge_count: null
+  categories: []
+  verification:
+    status: partially_verified
+    last_checked: '2026-12-12'
+  licensing:
+    declared_license: null
+    redistribution: unknown
+  references:
+  - title: ADPoly Cybersecurity Hackathon 2025 announcements
+    url: https://www.linkedin.com/posts/abu-dhabi-polytechnic_adpoly-hackathon-2025-activity-7333172703375323137-YqoT
+    type: official_website
+    accessed: '2026-12-12'
+  notes: Organizer announcement and a University of Dubai result report. Participant figures differ between sources.
+- schema_version: '1.0'
+  id: codershq-official
+  name: CodersHQ official site
+  source:
+    type: website
+    url: https://ai.gov.ae/codershq/
+    owner: UAE Artificial Intelligence Office
+    repository: null
+    branch: null
+    commit: null
+    path: null
+  competition_id: codershq-ctf
+  edition_year: null
+  round_id: null
+  maintainer:
+    type: organization
+    name: CodersHQ (National Program for Coders)
+    url: https://ai.gov.ae/codershq/
+  access:
+    visibility: public
+    access_date: '2026-12-12'
+  content_types:
+  - event_metadata
+  challenge_count: null
+  categories: []
+  verification:
+    status: verified
+    last_checked: '2026-12-12'
+  licensing:
+    declared_license: null
+    redistribution: unknown
+  references:
+  - title: CodersHQ official site
+    url: https://ai.gov.ae/codershq/
+    type: official_website
+    accessed: '2026-12-12'
+  notes: Official CodersHQ site. Event dates and statistics come from the CTF.ae public catalog.
+- schema_version: '1.0'
+  id: aau-cyberx-ctf-official
+  name: 'Al Ain University: AAU CyberX CTF'
+  source:
+    type: website
+    url: https://engineering.aau.ac.ae/en/news/2026/aau-drives-innovation-in-digital-defense-through-ctf-competition
+    owner: Al Ain University
+    repository: null
+    branch: null
+    commit: null
+    path: null
+  competition_id: aau-cyberx-ctf
+  edition_year: 2026
+  round_id: null
+  maintainer:
+    type: organization
+    name: Al Ain University
+    url: https://www.aau.ac.ae/
+  access:
+    visibility: public
+    access_date: '2026-12-12'
+  content_types:
+  - event_metadata
+  challenge_count: null
+  categories: []
+  verification:
+    status: verified
+    last_checked: '2026-12-12'
+  licensing:
+    declared_license: null
+    redistribution: unknown
+  references:
+  - title: 'Al Ain University: AAU CyberX CTF'
+    url: https://engineering.aau.ac.ae/en/news/2026/aau-drives-innovation-in-digital-defense-through-ctf-competition
+    type: official_website
+    accessed: '2026-12-12'
+  notes: Official university report on the 2026 AAU CyberX CTF Competition.
+- schema_version: '1.0'
+  id: afkar-flag-hunters-official
+  name: 'Afkar 2026: Flag Hunters'
+  source:
+    type: website
+    url: https://iitdabudhabi.ac.ae/afkar/flag-hunters/
+    owner: IIT Delhi - Abu Dhabi
+    repository: null
+    branch: null
+    commit: null
+    path: null
+  competition_id: afkar-flag-hunters
+  edition_year: 2026
+  round_id: null
+  maintainer:
+    type: organization
+    name: Coding Club, IIT Delhi - Abu Dhabi
+    url: https://iitdabudhabi.ac.ae/
+  access:
+    visibility: public
+    access_date: '2026-12-12'
+  content_types:
+  - event_metadata
+  challenge_count: null
+  categories: []
+  verification:
+    status: verified
+    last_checked: '2026-12-12'
+  licensing:
+    declared_license: null
+    redistribution: unknown
+  references:
+  - title: 'Afkar 2026: Flag Hunters'
+    url: https://iitdabudhabi.ac.ae/afkar/flag-hunters/
+    type: official_website
+    accessed: '2026-12-12'
+  notes: Official event page and guidelines PDF for the 2026 Flag Hunters CTF.
+- schema_version: '1.0'
+  id: adnoc-cyberaware-official
+  name: 'ADIPEC: ADNOC CyberAware AI Hackathon'
+  source:
+    type: website
+    url: https://www.adipec.com/conferences/adnoc-cyberaware/
+    owner: ADNOC and dmg events
+    repository: null
+    branch: null
+    commit: null
+    path: null
+  competition_id: adnoc-cyberaware-ai-hackathon
+  edition_year: 2026
+  round_id: null
+  maintainer:
+    type: organization
+    name: ADNOC
+    url: https://www.adnoc.ae/
+  access:
+    visibility: public
+    access_date: '2026-12-12'
+  content_types:
+  - event_metadata
+  challenge_count: null
+  categories: []
+  verification:
+    status: verified
+    last_checked: '2026-12-12'
+  licensing:
+    declared_license: null
+    redistribution: unknown
+  references:
+  - title: 'ADIPEC: ADNOC CyberAware AI Hackathon'
+    url: https://www.adipec.com/conferences/adnoc-cyberaware/
+    type: official_website
+    accessed: '2026-12-12'
+  notes: Official ADIPEC page describing both tracks, the qualifier and the live finals.
+- schema_version: '1.0'
+  id: ieee-cyberx-day-official
+  name: 'University of Dubai: IEEE CyberX Day 2026'
+  source:
+    type: website
+    url: https://csar.ud.ac.ae/c-sar-supports-ieee-cyberx-day-2026-advancing-hands-on-cybersecurity-education/
+    owner: University of Dubai
+    repository: null
+    branch: null
+    commit: null
+    path: null
+  competition_id: ieee-cyberx-day-ctf
+  edition_year: 2026
+  round_id: null
+  maintainer:
+    type: organization
+    name: University of Dubai C-SAR Center
+    url: https://csar.ud.ac.ae/
+  access:
+    visibility: public
+    access_date: '2026-12-12'
+  content_types:
+  - event_metadata
+  challenge_count: null
+  categories: []
+  verification:
+    status: verified
+    last_checked: '2026-12-12'
+  licensing:
+    declared_license: null
+    redistribution: unknown
+  references:
+  - title: 'University of Dubai: IEEE CyberX Day 2026'
+    url: https://csar.ud.ac.ae/c-sar-supports-ieee-cyberx-day-2026-advancing-hands-on-cybersecurity-education/
+    type: official_website
+    accessed: '2026-12-12'
+  notes: University report on IEEE CyberX Day 2026, including the CTF organizer and supporting entities.
+- schema_version: '1.0'
+  id: exploit3rs-events
+  name: Exploit3rs event pages
+  source:
+    type: website
+    url: https://www.exploit3rs.ae/events
+    owner: Exploit3rs Cybersecurity Academy
+    repository: null
+    branch: null
+    commit: null
+    path: null
+  competition_id: null
+  edition_year: null
+  round_id: null
+  maintainer:
+    type: organization
+    name: Exploit3rs Cybersecurity Academy
+    url: https://www.exploit3rs.ae/
+  access:
+    visibility: public
+    access_date: '2026-12-12'
+  content_types:
+  - event_metadata
+  challenge_count: null
+  categories: []
+  verification:
+    status: verified
+    last_checked: '2026-12-12'
+  licensing:
+    declared_license: null
+    redistribution: unknown
+  references:
+  - title: Exploit3rs event pages
+    url: https://www.exploit3rs.ae/events
+    type: official_website
+    accessed: '2026-12-12'
+  notes: Official event pages for 42 Abu Dhabi CTF 2025, Sharjah Police CTF 2025, Exploit3rs CTF with Zayed University 2025, The Hacker Games 2025, CyberVerse CTF 2025 and Curtin Dubai CTF 2025. Each event page records dates, venue, format and final standings.
+- schema_version: '1.0'
+  id: offsec-uae-chapter-root-the-night
+  name: 'Root the Night: OffSec Dubai Chapter CTF 2026'
+  source:
+    type: website
+    url: https://ctftime.org/event/3523/
+    owner: OffSec UAE Chapter
+    repository: null
+    branch: null
+    commit: null
+    path: null
+  competition_id: root-the-night
+  edition_year: 2026
+  round_id: null
+  maintainer:
+    type: organization
+    name: OffSec UAE Chapter
+    url: https://www.offsec.com/community/chapters/uae/
+  access:
+    visibility: public
+    access_date: '2026-12-12'
+  content_types:
+  - event_metadata
+  challenge_count: null
+  categories: []
+  verification:
+    status: verified
+    last_checked: '2026-12-12'
+  licensing:
+    declared_license: null
+    redistribution: unknown
+  references:
+  - title: 'Root the Night: OffSec Dubai Chapter CTF 2026'
+    url: https://ctftime.org/event/3523/
+    type: official_website
+    accessed: '2026-12-12'
+  notes: CTFtime listing and organizer event page for the 18 December 2026 on-site boot2root CTF at in5 Tech, Dubai.
+- schema_version: '1.0'
+  id: intersec-hack-arena-official
+  name: 'Intersec Dubai: in{cyber} Hack Arena'
+  source:
+    type: website
+    url: https://intersec.ae.messefrankfurt.com/dubai/en/show-features/the-cybersecurity/incyber-hack-arena.html
+    owner: Messe Frankfurt Middle East
+    repository: null
+    branch: null
+    commit: null
+    path: null
+  competition_id: intersec-hack-arena-ctf
+  edition_year: 2024
+  round_id: null
+  maintainer:
+    type: organization
+    name: Messe Frankfurt Middle East
+    url: https://intersec.ae.messefrankfurt.com/
+  access:
+    visibility: public
+    access_date: '2026-12-12'
+  content_types:
+  - event_metadata
+  challenge_count: null
+  categories: []
+  verification:
+    status: verified
+    last_checked: '2026-12-12'
+  licensing:
+    declared_license: null
+    redistribution: unknown
+  references:
+  - title: 'Intersec Dubai: in{cyber} Hack Arena'
+    url: https://intersec.ae.messefrankfurt.com/dubai/en/show-features/the-cybersecurity/incyber-hack-arena.html
+    type: official_website
+    accessed: '2026-12-12'
+  notes: Official Intersec page for the Hack Arena programme hosted by Malcrove and CTF.ae.
+- schema_version: '1.0'
+  id: ajman-university-ctf-report
+  name: 'Khaleej Times: Ajman University CTF'
+  source:
+    type: website
+    url: https://www.khaleejtimes.com/kt-network/cyber-security-council-in-collaboration-with-ajman-university-organises-capture-the-flag-competi
+    owner: Khaleej Times
+    repository: null
+    branch: null
+    commit: null
+    path: null
+  competition_id: ajman-university-ctf
+  edition_year: 2023
+  round_id: null
+  maintainer:
+    type: organization
+    name: Khaleej Times
+    url: https://www.khaleejtimes.com/
+  access:
+    visibility: public
+    access_date: '2026-12-12'
+  content_types:
+  - event_metadata
+  challenge_count: null
+  categories: []
+  verification:
+    status: partially_verified
+    last_checked: '2026-12-12'
+  licensing:
+    declared_license: null
+    redistribution: unknown
+  references:
+  - title: 'Khaleej Times: Ajman University CTF'
+    url: https://www.khaleejtimes.com/kt-network/cyber-security-council-in-collaboration-with-ajman-university-organises-capture-the-flag-competi
+    type: official_website
+    accessed: '2026-12-12'
+  notes: Third-party report naming the UAE Cyber Security Council and Ajman University as organizers. No official event page was located.
+- schema_version: '1.0'
+  id: sajjadium-ctf-archives
+  name: CTF Archives (sajjadium)
+  source:
+    type: github
+    url: https://github.com/sajjadium/ctf-archives
+    owner: sajjadium
+    repository: sajjadium/ctf-archives
+    branch: main
+    commit: 5bc289a4df1304c05effa7dfe63635511b2f5afb
+    path: ctfs/ADDA/2022
+  competition_id: adda
+  edition_year: 2022
+  round_id: null
+  maintainer:
+    type: person
+    name: sajjadium
+    url: https://github.com/sajjadium
+  access:
+    visibility: public
+    access_date: '2026-12-12'
+  content_types:
+  - challenges
+  challenge_count: 9
+  categories:
+  - crypto
+  - hardware
+  - mobile
+  - pwn
+  - rev
+  - web
+  verification:
+    status: verified
+    last_checked: '2026-12-12'
+  licensing:
+    declared_license: MIT
+    redistribution: permitted
+  references:
+  - title: CTF Archives
+    url: https://github.com/sajjadium/ctf-archives
+    type: third_party_archive
+    accessed: '2026-12-12'
+  - title: 'CTF Archives: ADDA 2022'
+    url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/ADDA/2022
+    type: third_party_archive
+    accessed: '2026-12-12'
+  notes: Repository-level MIT license. The ctfs/ADDA/2022 subtree is the source of the nine challenge records imported under competitions/adda; the commit recorded here is the one referenced by those records. Verify per-challenge attribution before further reuse.
+- schema_version: '1.0'
+  id: csaw-esc-2017
+  name: CSAW Embedded Security Challenge 2017
+  source:
+    type: github
+    url: https://github.com/momalab/csaw_esc_2017
+    owner: momalab
+    repository: momalab/csaw_esc_2017
+    branch: master
+    commit: 6cc6f5e5d48ac048ac1894bbb94d6a9d90f5f268
+    path: null
+  competition_id: null
+  edition_year: 2017
+  round_id: null
+  maintainer:
+    type: organization
+    name: MOMAlab
+    url: https://github.com/momalab
+  access:
+    visibility: public
+    access_date: '2026-12-12'
+  content_types:
+  - challenges
+  - documentation
+  challenge_count: null
+  categories:
+  - hardware
+  - rev
+  - pwn
+  verification:
+    status: verified
+    last_checked: '2026-12-12'
+  licensing:
+    declared_license: MIT
+    redistribution: permitted
+  references:
+  - title: CSAW Embedded Security Challenge 2017
+    url: https://github.com/momalab/csaw_esc_2017
+    type: official_repository
+    accessed: '2026-12-12'
+  - title: CSAW Embedded Security Challenge 2017 README
+    url: https://github.com/momalab/csaw_esc_2017/blob/master/README.md
+    type: official_repository
+    accessed: '2026-12-12'
+  notes: Official CSAW Embedded Security Challenge repository for 2017. The README identifies CSAW MENA at NYU Abu Dhabi as the regional host. MIT-licensed; challenge files may be reusable with attribution. This is the ESC track, not the CSAW MENA jeopardy CTF recorded as csaw-mena.
+- schema_version: '1.0'
+  id: csaw-esc-2018
+  name: CSAW Embedded Security Challenge 2018
+  source:
+    type: github
+    url: https://github.com/momalab/csaw_esc_2018
+    owner: momalab
+    repository: momalab/csaw_esc_2018
+    branch: master
+    commit: 59b8120c6b3e2ac8143d3d098ea0061b437070c7
+    path: null
+  competition_id: null
+  edition_year: 2018
+  round_id: null
+  maintainer:
+    type: organization
+    name: MOMAlab
+    url: https://github.com/momalab
+  access:
+    visibility: public
+    access_date: '2026-12-12'
+  content_types:
+  - challenges
+  - documentation
+  challenge_count: null
+  categories:
+  - hardware
+  - rev
+  - pwn
+  verification:
+    status: verified
+    last_checked: '2026-12-12'
+  licensing:
+    declared_license: MIT
+    redistribution: permitted
+  references:
+  - title: CSAW Embedded Security Challenge 2018
+    url: https://github.com/momalab/csaw_esc_2018
+    type: official_repository
+    accessed: '2026-12-12'
+  - title: CSAW Embedded Security Challenge 2018 README
+    url: https://github.com/momalab/csaw_esc_2018/blob/master/README.md
+    type: official_repository
+    accessed: '2026-12-12'
+  notes: Official CSAW Embedded Security Challenge repository for 2018. The README identifies CSAW MENA at NYU Abu Dhabi as the regional host. MIT-licensed; challenge files may be reusable with attribution. This is the ESC track, not the CSAW MENA jeopardy CTF recorded as csaw-mena.
+- schema_version: '1.0'
+  id: csaw-esc-2019
+  name: CSAW Embedded Security Challenge 2019
+  source:
+    type: github
+    url: https://github.com/TrustworthyComputing/csaw_esc_2019
+    owner: TrustworthyComputing
+    repository: TrustworthyComputing/csaw_esc_2019
+    branch: master
+    commit: 88cc5f772d526cb27d1f0ed4da9d70b0a2ef3866
+    path: null
+  competition_id: null
+  edition_year: 2019
+  round_id: null
+  maintainer:
+    type: organization
+    name: Trustworthy Computing Group
+    url: https://github.com/TrustworthyComputing
+  access:
+    visibility: public
+    access_date: '2026-12-12'
+  content_types:
+  - challenges
+  - documentation
+  challenge_count: null
+  categories:
+  - hardware
+  - rev
+  - pwn
+  verification:
+    status: verified
+    last_checked: '2026-12-12'
+  licensing:
+    declared_license: MIT
+    redistribution: permitted
+  references:
+  - title: CSAW Embedded Security Challenge 2019
+    url: https://github.com/TrustworthyComputing/csaw_esc_2019
+    type: official_repository
+    accessed: '2026-12-12'
+  - title: CSAW Embedded Security Challenge 2019 README
+    url: https://github.com/TrustworthyComputing/csaw_esc_2019/blob/master/README.md
+    type: official_repository
+    accessed: '2026-12-12'
+  notes: Official CSAW Embedded Security Challenge repository for 2019. The README identifies CSAW MENA at NYU Abu Dhabi as the regional host. MIT-licensed; challenge files may be reusable with attribution. This is the ESC track, not the CSAW MENA jeopardy CTF recorded as csaw-mena.
+- schema_version: '1.0'
+  id: csaw-esc-2020
+  name: CSAW Embedded Security Challenge 2020
+  source:
+    type: github
+    url: https://github.com/TrustworthyComputing/csaw_esc_2020
+    owner: TrustworthyComputing
+    repository: TrustworthyComputing/csaw_esc_2020
+    branch: master
+    commit: 9ba7f79e15246744cf46cd11c410da03145f725d
+    path: null
+  competition_id: null
+  edition_year: 2020
+  round_id: null
+  maintainer:
+    type: organization
+    name: Trustworthy Computing Group
+    url: https://github.com/TrustworthyComputing
+  access:
+    visibility: public
+    access_date: '2026-12-12'
+  content_types:
+  - challenges
+  - documentation
+  challenge_count: null
+  categories:
+  - hardware
+  - rev
+  - pwn
+  verification:
+    status: verified
+    last_checked: '2026-12-12'
+  licensing:
+    declared_license: MIT
+    redistribution: permitted
+  references:
+  - title: CSAW Embedded Security Challenge 2020
+    url: https://github.com/TrustworthyComputing/csaw_esc_2020
+    type: official_repository
+    accessed: '2026-12-12'
+  - title: CSAW Embedded Security Challenge 2020 README
+    url: https://github.com/TrustworthyComputing/csaw_esc_2020/blob/master/README.md
+    type: official_repository
+    accessed: '2026-12-12'
+  notes: Official CSAW Embedded Security Challenge repository for 2020. The README identifies CSAW MENA at NYU Abu Dhabi as the regional host. MIT-licensed; challenge files may be reusable with attribution. This is the ESC track, not the CSAW MENA jeopardy CTF recorded as csaw-mena.
+- schema_version: '1.0'
+  id: csaw-esc-2021
+  name: CSAW Embedded Security Challenge 2021
+  source:
+    type: github
+    url: https://github.com/TrustworthyComputing/csaw_esc_2021
+    owner: TrustworthyComputing
+    repository: TrustworthyComputing/csaw_esc_2021
+    branch: main
+    commit: 558f7649bac9dbf000e776d67fbdb257bab1b35d
+    path: null
+  competition_id: null
+  edition_year: 2021
+  round_id: null
+  maintainer:
+    type: organization
+    name: Trustworthy Computing Group
+    url: https://github.com/TrustworthyComputing
+  access:
+    visibility: public
+    access_date: '2026-12-12'
+  content_types:
+  - challenges
+  - documentation
+  challenge_count: null
+  categories:
+  - hardware
+  - rev
+  - pwn
+  verification:
+    status: verified
+    last_checked: '2026-12-12'
+  licensing:
+    declared_license: MIT
+    redistribution: permitted
+  references:
+  - title: CSAW Embedded Security Challenge 2021
+    url: https://github.com/TrustworthyComputing/csaw_esc_2021
+    type: official_repository
+    accessed: '2026-12-12'
+  - title: CSAW Embedded Security Challenge 2021 README
+    url: https://github.com/TrustworthyComputing/csaw_esc_2021/blob/main/README.md
+    type: official_repository
+    accessed: '2026-12-12'
+  notes: Official CSAW Embedded Security Challenge repository for 2021. The README identifies CSAW MENA at NYU Abu Dhabi as the regional host. MIT-licensed; challenge files may be reusable with attribution. This is the ESC track, not the CSAW MENA jeopardy CTF recorded as csaw-mena.
+- schema_version: '1.0'
+  id: csaw-esc-2022
+  name: CSAW Embedded Security Challenge 2022
+  source:
+    type: github
+    url: https://github.com/TrustworthyComputing/csaw_esc_2022
+    owner: TrustworthyComputing
+    repository: TrustworthyComputing/csaw_esc_2022
+    branch: main
+    commit: 91b8d636d0dd4cb35fbe5a7bad7fcc4b7513083c
+    path: null
+  competition_id: null
+  edition_year: 2022
+  round_id: null
+  maintainer:
+    type: organization
+    name: Trustworthy Computing Group
+    url: https://github.com/TrustworthyComputing
+  access:
+    visibility: public
+    access_date: '2026-12-12'
+  content_types:
+  - challenges
+  - documentation
+  challenge_count: null
+  categories:
+  - hardware
+  - rev
+  - pwn
+  verification:
+    status: verified
+    last_checked: '2026-12-12'
+  licensing:
+    declared_license: MIT
+    redistribution: permitted
+  references:
+  - title: CSAW Embedded Security Challenge 2022
+    url: https://github.com/TrustworthyComputing/csaw_esc_2022
+    type: official_repository
+    accessed: '2026-12-12'
+  - title: CSAW Embedded Security Challenge 2022 README
+    url: https://github.com/TrustworthyComputing/csaw_esc_2022/blob/main/README.md
+    type: official_repository
+    accessed: '2026-12-12'
+  notes: Official CSAW Embedded Security Challenge repository for 2022. The README identifies CSAW MENA at NYU Abu Dhabi as the regional host. MIT-licensed; challenge files may be reusable with attribution. This is the ESC track, not the CSAW MENA jeopardy CTF recorded as csaw-mena.
+- schema_version: '1.0'
+  id: csaw-esc-2023
+  name: CSAW Embedded Security Challenge 2023
+  source:
+    type: github
+    url: https://github.com/TrustworthyComputing/csaw_esc_2023
+    owner: TrustworthyComputing
+    repository: TrustworthyComputing/csaw_esc_2023
+    branch: main
+    commit: adcda38616518089b8c4d302303cc85286ffb905
+    path: null
+  competition_id: null
+  edition_year: 2023
+  round_id: null
+  maintainer:
+    type: organization
+    name: Trustworthy Computing Group
+    url: https://github.com/TrustworthyComputing
+  access:
+    visibility: public
+    access_date: '2026-12-12'
+  content_types:
+  - challenges
+  - documentation
+  challenge_count: null
+  categories:
+  - hardware
+  - rev
+  - pwn
+  verification:
+    status: verified
+    last_checked: '2026-12-12'
+  licensing:
+    declared_license: MIT
+    redistribution: permitted
+  references:
+  - title: CSAW Embedded Security Challenge 2023
+    url: https://github.com/TrustworthyComputing/csaw_esc_2023
+    type: official_repository
+    accessed: '2026-12-12'
+  - title: CSAW Embedded Security Challenge 2023 README
+    url: https://github.com/TrustworthyComputing/csaw_esc_2023/blob/main/README.md
+    type: official_repository
+    accessed: '2026-12-12'
+  notes: Official CSAW Embedded Security Challenge repository for 2023. The README identifies CSAW MENA at NYU Abu Dhabi as the regional host. MIT-licensed; challenge files may be reusable with attribution. This is the ESC track, not the CSAW MENA jeopardy CTF recorded as csaw-mena.
+- schema_version: '1.0'
+  id: deriv-security-ctf-writeups
+  name: Deriv Security CTF writeups and challenge sources
+  source:
+    type: github
+    url: https://github.com/deriv-security/ctf-writeups
+    owner: deriv-security
+    repository: deriv-security/ctf-writeups
+    branch: main
+    commit: fe26fdc71b265ddc7f2285afd24fae88c17caa29
+    path: null
+  competition_id: null
+  edition_year: null
+  round_id: null
+  maintainer:
+    type: organization
+    name: Deriv Security Team
+    url: https://github.com/deriv-security
+  access:
+    visibility: public
+    access_date: '2026-12-12'
+  content_types:
+  - challenges
+  - writeups
+  - solvers
+  challenge_count: null
+  categories:
+  - ai-ml
+  - crypto
+  - forensics
+  - pwn
+  - rev
+  - web
+  verification:
+    status: verified
+    last_checked: '2026-12-12'
+  licensing:
+    declared_license: null
+    redistribution: unknown
+  references:
+  - title: Deriv Security CTF writeups
+    url: https://github.com/deriv-security/ctf-writeups
+    type: third_party_archive
+    accessed: '2026-12-12'
+  - title: 'Deriv Security: Dubai Police CTF 2025'
+    url: https://github.com/deriv-security/ctf-writeups/tree/main/2025/Dubai-Police-CTF
+    type: third_party_archive
+    accessed: '2026-12-12'
+  - title: 'Deriv Security: CyberQ CTF 2025'
+    url: https://github.com/deriv-security/ctf-writeups/tree/main/2025/CyberQ-CTF
+    type: third_party_archive
+    accessed: '2026-12-12'
+  notes: 'Spans multiple events. Contains Dubai Police CTF 2025 challenge sources and solvers (including Heist, Minesweeper, PostECDSA and Utopia variants) and CyberQ CTF 2025 writeups and solvers. The CyberQ writeups are placed in the final round by inference: the repository does not label the stage, while CTF.ae finals records and the CTF.ae UAE Cyber Security Council story describe a hard post-quantum and AI final set including ML-DSAstrous and Backdoor Discovery, and the published solve counts fit a small final. Imported into the archive under maintainer instruction; no license file is present, so redistribution remains unknown. The repository includes flags.'
+- schema_version: '1.0'
+  id: gmanctf-ctf-writeups
+  name: gmanctf CTF writeups
+  source:
+    type: github
+    url: https://github.com/gmanctf/ctf-writeups
+    owner: gmanctf
+    repository: gmanctf/ctf-writeups
+    branch: v4
+    commit: 1ff179ec7f097a3caede78e3b9a04b105cce3449
+    path: null
+  competition_id: null
+  edition_year: null
+  round_id: null
+  maintainer:
+    type: person
+    name: gmanctf
+    url: https://github.com/gmanctf
+  access:
+    visibility: public
+    access_date: '2026-12-12'
+  content_types:
+  - writeups
+  challenge_count: null
+  categories:
+  - ai-ml
+  - crypto
+  - forensics
+  - rev
+  - web
+  verification:
+    status: verified
+    last_checked: '2026-12-12'
+  licensing:
+    declared_license: MIT
+    redistribution: permitted
+  references:
+  - title: gmanctf CTF writeups
+    url: https://github.com/gmanctf/ctf-writeups
+    type: third_party_archive
+    accessed: '2026-12-12'
+  notes: Writeup site by gmanctf. Includes 2025 CyberQ CTF and Dubai Police CTF writeup sets. The repository is MIT-licensed; embedded flags and third-party challenge text remain subject to the original event's terms.
+- schema_version: '1.0'
+  id: gmanctf-2025-dubai-police-ctf
+  name: Dubai Police CTF 2025 qualifier and final challenges
+  source:
+    type: github
+    url: https://github.com/gmanctf/2025-Dubai-Police-CTF
+    owner: gmanctf
+    repository: gmanctf/2025-Dubai-Police-CTF
+    branch: main
+    commit: 17a202b92d79c7adabbffb6e2409fd0949caa9c4
+    path: null
+  competition_id: dubai-police-ctf
+  edition_year: 2025
+  round_id: null
+  maintainer:
+    type: person
+    name: gmanctf
+    url: https://github.com/gmanctf
+  access:
+    visibility: public
+    access_date: '2026-12-12'
+  content_types:
+  - challenges
+  challenge_count: 8
+  categories:
+  - ai-ml
+  - crypto
+  - forensics
+  - rev
+  - web
+  verification:
+    status: partially_verified
+    last_checked: '2026-12-12'
+  licensing:
+    declared_license: null
+    redistribution: unknown
+  references:
+  - title: 'gmanctf: Dubai Police CTF 2025'
+    url: https://github.com/gmanctf/2025-Dubai-Police-CTF
+    type: third_party_archive
+    accessed: '2026-12-12'
+  notes: 'Community upload of Dubai Police CTF 2025 qualifier and final challenge files: three qualifier and five final directories. No license or organizer statement; files may be unofficial or incomplete.'
+- schema_version: '1.0'
+  id: empiricadam-dubai-police-ctf-2025-writeups
+  name: Dubai Police CTF 2025 professional-track writeups
+  source:
+    type: github
+    url: https://github.com/empiricAdam/Dubai-Police-CTF-Professional-Track-Writeups
+    owner: empiricAdam
+    repository: empiricAdam/Dubai-Police-CTF-Professional-Track-Writeups
+    branch: main
+    commit: b123d95061c55c6df0d6eeba0c4616eb6923bace
+    path: null
+  competition_id: dubai-police-ctf
+  edition_year: 2025
+  round_id: null
+  maintainer:
+    type: person
+    name: empiricAdam
+    url: https://github.com/empiricAdam
+  access:
+    visibility: public
+    access_date: '2026-12-12'
+  content_types:
+  - writeups
+  challenge_count: 3
+  categories:
+  - crypto
+  - forensics
+  - web
+  verification:
+    status: verified
+    last_checked: '2026-12-12'
+  licensing:
+    declared_license: null
+    redistribution: unknown
+  references:
+  - title: Dubai Police CTF professional-track writeups
+    url: https://github.com/empiricAdam/Dubai-Police-CTF-Professional-Track-Writeups
+    type: third_party_archive
+    accessed: '2026-12-12'
+  notes: Professional-track writeups for Dubai Police CTF 2025 covering EchoPulses, NextGenRSA and Utopia, with challenge artifacts and flags. No license; redistribution is not established.
+- schema_version: '1.0'
+  id: isra-mosad-dpctf20
+  name: Dubai Police CTF 2020 writeups
+  source:
+    type: github
+    url: https://github.com/Isra-Mosad/DPCTF20
+    owner: Isra-Mosad
+    repository: Isra-Mosad/DPCTF20
+    branch: main
+    commit: 02dc0e2bcb8ff397185cb78abea2677a8a2b0f2d
+    path: null
+  competition_id: dubai-police-ctf
+  edition_year: 2020
+  round_id: null
+  maintainer:
+    type: person
+    name: Isra-Mosad
+    url: https://github.com/Isra-Mosad
+  access:
+    visibility: public
+    access_date: '2026-12-12'
+  content_types:
+  - writeups
+  challenge_count: null
+  categories:
+  - forensics
+  - misc
+  - osint
+  - pwn
+  - web
+  verification:
+    status: verified
+    last_checked: '2026-12-12'
+  licensing:
+    declared_license: null
+    redistribution: unknown
+  references:
+  - title: 'DPCTF20: Dubai Police CTF 2020 writeup repository'
+    url: https://github.com/Isra-Mosad/DPCTF20
+    type: third_party_archive
+    accessed: '2026-12-12'
+  notes: Self-described official writeup repository for Dubai Police CTF 2020; writeups only, no challenge distribution. The repository owner is an individual and Dubai Police or CTF.ae authorization was not independently verified, so it is treated as third-party material. No license; redistribution is not established.
+- schema_version: '1.0'
+  id: itshaithem-kucsc-national-ctf-2025
+  name: KU National CTF 2025 challenges and writeups
+  source:
+    type: github
+    url: https://github.com/itshaithem/KUCSC-National-CTF-2025
+    owner: itshaithem
+    repository: itshaithem/KUCSC-National-CTF-2025
+    branch: main
+    commit: 1de1d1819d38afbd0c52fb7ca3040f457d08c25e
+    path: null
+  competition_id: khalifa-university-national-ctf
+  edition_year: 2025
+  round_id: null
+  maintainer:
+    type: person
+    name: itshaithem
+    url: https://github.com/itshaithem
+  access:
+    visibility: public
+    access_date: '2026-12-12'
+  content_types:
+  - challenges
+  - writeups
+  challenge_count: 9
+  categories:
+  - web
+  verification:
+    status: partially_verified
+    last_checked: '2026-12-12'
+  licensing:
+    declared_license: null
+    redistribution: unknown
+  references:
+  - title: KUCSC National CTF 2025 challenges and writeups
+    url: https://github.com/itshaithem/KUCSC-National-CTF-2025
+    type: third_party_archive
+    accessed: '2026-12-12'
+  notes: Community repository with nine KU National CTF 2025 web challenge directories (two qualifier-style and seven final), deployment files, writeups and flags. The uploader is not confirmed as KUCSC; no license; redistribution is not established.
+- schema_version: '1.0'
+  id: halkuwaiti-isnr-2026-writeups
+  name: ISNR Code Breaker CTF 2026 writeups
+  source:
+    type: github
+    url: https://github.com/halkuwaiti/ctf-writeups
+    owner: halkuwaiti
+    repository: halkuwaiti/ctf-writeups
+    branch: main
+    commit: baf8e8931184ec5b0fa30336f143984bcc164def
+    path: null
+  competition_id: isnr-ctf
+  edition_year: 2026
+  round_id: null
+  maintainer:
+    type: person
+    name: halkuwaiti
+    url: https://github.com/halkuwaiti
+  access:
+    visibility: public
+    access_date: '2026-12-12'
+  content_types:
+  - writeups
+  challenge_count: 4
+  categories:
+  - forensics
+  - pwn
+  - web
+  verification:
+    status: verified
+    last_checked: '2026-12-12'
+  licensing:
+    declared_license: null
+    redistribution: unknown
+  references:
+  - title: ISNR Code Breaker CTF 2026 writeups
+    url: https://github.com/halkuwaiti/ctf-writeups
+    type: third_party_archive
+    accessed: '2026-12-12'
+  notes: First-place ISNR Code Breaker CTF 2026 writeups covering four challenges. The author states publishing was cleared with the organizers; there is no license file or explicit redistribution terms for the underlying challenge files.
+- schema_version: '1.0'
+  id: cyberelites-club-challenges
+  name: CyberElites club challenges
+  source:
+    type: github
+    url: https://github.com/CyberElites/Club-Challenges-Repo
+    owner: CyberElites
+    repository: CyberElites/Club-Challenges-Repo
+    branch: main
+    commit: 7c9ac84cd095e5d4522f1c3d55acfd0f4bc83fc7
+    path: null
+  competition_id: null
+  edition_year: null
+  round_id: null
+  maintainer:
+    type: organization
+    name: CyberElites
+    url: https://github.com/CyberElites
+  access:
+    visibility: public
+    access_date: '2026-12-12'
+  content_types:
+  - challenges
+  challenge_count: null
+  categories:
+  - crypto
+  - forensics
+  - misc
+  - osint
+  - programming
+  - rev
+  - web
+  verification:
+    status: partially_verified
+    last_checked: '2026-12-12'
+  licensing:
+    declared_license: null
+    redistribution: unknown
+  references:
+  - title: CyberElites club challenges
+    url: https://github.com/CyberElites/Club-Challenges-Repo
+    type: third_party_archive
+    accessed: '2026-12-12'
+  notes: CyberElites student-club challenge repository for club sessions and a December CTF (2023-2025). Not tied to a specific public competition edition; contains flags and large binaries. A possible source for CyberElites-authored AAU CyberX challenges, but the relationship is unconfirmed. No license.
