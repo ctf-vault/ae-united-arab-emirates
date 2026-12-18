@@ -1,0 +1,9 @@
+schema_version: '1.0'
+id: government
+name: UAE Government Entities
+original_name: null
+competition_id: adnoc-cyberaware-ai-hackathon-ctf
+edition_year: 2026
+description: Track for participants representing UAE government entities.
+verification: verified
+notes: null

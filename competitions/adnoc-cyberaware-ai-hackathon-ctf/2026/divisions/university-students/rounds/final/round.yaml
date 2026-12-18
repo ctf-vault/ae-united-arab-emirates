@@ -1,0 +1,32 @@
+schema_version: '1.0'
+id: final
+competition_id: adnoc-cyberaware-ai-hackathon-ctf
+edition_year: 2026
+division_id: university-students
+name: Live Final
+original_name: null
+sequence: 2
+type: final
+delivery: onsite
+description: Live final at the ADIPEC AI Zone Talent Hub.
+dates:
+  start: '2026-11-05'
+  end: '2026-11-05'
+statistics:
+  challenge_count: null
+  participant_count: 15
+references:
+- title: 'ADIPEC: ADNOC CyberAware AI Hackathon'
+  url: https://www.adipec.com/conferences/adnoc-cyberaware/
+  type: official_website
+  accessed: '2026-12-12'
+- title: 'Exploit3rs: ADIPEC Hackathon'
+  url: https://www.exploit3rs.ae/events/adipec-nov-2026
+  type: official_website
+  accessed: '2026-12-12'
+- title: 'Exploit3rs: ADNOC AI Hackathon final'
+  url: https://www.instagram.com/p/DffgXilztIp/
+  type: other
+  accessed: '2026-12-12'
+verification: verified
+notes: The ADIPEC page states that the top 15 performers advanced to the live final.

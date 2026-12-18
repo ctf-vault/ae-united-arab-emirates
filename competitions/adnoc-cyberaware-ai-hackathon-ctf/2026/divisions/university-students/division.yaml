@@ -1,0 +1,9 @@
+schema_version: '1.0'
+id: university-students
+name: UAE University Students
+original_name: null
+competition_id: adnoc-cyberaware-ai-hackathon-ctf
+edition_year: 2026
+description: Track for UAE National university students aged 18-26, including an AI hackathon and CTF competition.
+verification: verified
+notes: null
