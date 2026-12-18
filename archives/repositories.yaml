@@ -196,7 +196,7 @@ repositories:
     branch: null
     commit: null
     path: null
-  competition_id: csaw-mena
+  competition_id: csaw-mena-ctf
   edition_year: null
   round_id: null
   maintainer:
@@ -270,7 +270,7 @@ repositories:
     branch: null
     commit: null
     path: null
-  competition_id: adpoly-cybersecurity-hackathon
+  competition_id: adpoly-cybersecurity-hackathon-ctf
   edition_year: 2025
   round_id: null
   maintainer:
@@ -381,7 +381,7 @@ repositories:
     branch: null
     commit: null
     path: null
-  competition_id: afkar-flag-hunters
+  competition_id: afkar-flag-hunters-ctf
   edition_year: 2026
   round_id: null
   maintainer:
@@ -418,7 +418,7 @@ repositories:
     branch: null
     commit: null
     path: null
-  competition_id: adnoc-cyberaware-ai-hackathon
+  competition_id: adnoc-cyberaware-ai-hackathon-ctf
   edition_year: 2026
   round_id: null
   maintainer:
@@ -529,7 +529,7 @@ repositories:
     branch: null
     commit: null
     path: null
-  competition_id: root-the-night
+  competition_id: root-the-night-ctf
   edition_year: 2026
   round_id: null
   maintainer:
@@ -640,7 +640,7 @@ repositories:
     branch: main
     commit: 5bc289a4df1304c05effa7dfe63635511b2f5afb
     path: ctfs/ADDA/2022
-  competition_id: adda
+  competition_id: adda-ctf
   edition_year: 2022
   round_id: null
   maintainer:
