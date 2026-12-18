@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: ieee-cyberx-day-ctf
+name: IEEE CyberX Day CTF
+country: AE
+organizer:
+  name: IEEE UAE Section with the University of Dubai and the C-SAR Center, supported by the Dubai Electronic Security Center
+  website: https://www.ieee.org/
+website: https://csar.ud.ac.ae/c-sar-supports-ieee-cyberx-day-2026-advancing-hands-on-cybersecurity-education/
+description: The IEEE CyberX Day CTF is a university capture-the-flag competition at IEEE CyberX Day, organized by the IEEE UAE Section with the University of Dubai and the C-SAR Center, with support from the Dubai Electronic Security Center.
+metadata:
+  established_year: null
+  recurring: null
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: 'University of Dubai: IEEE CyberX Day 2026'
+  url: https://csar.ud.ac.ae/c-sar-supports-ieee-cyberx-day-2026-advancing-hands-on-cybersecurity-education/
+  type: official_website
+  accessed: '2026-12-12'
+- title: 'Abu Dhabi Polytechnic: IEEE CyberX'
+  url: https://adpoly.ac.ae/adp-events/ieee-cyberx/
+  type: official_website
+  accessed: '2026-12-12'
+- title: 'Exploit3rs: UAE student CTF calendar'
+  url: https://www.exploit3rs.ae/blog/ctf-competitions-for-students-in-the-uae-the-yearly-calendar-and-how-to-join
+  type: other
+  accessed: '2026-12-12'
+notes: The 2026 event was dated 24 January and supported by Huawei and ZINAD. The ADPoly page describes the competition as organized by the University of Dubai, the IEEE UAE Section and the C-SAR Center, and supported by DESC.
