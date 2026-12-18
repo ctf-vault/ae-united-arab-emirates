@@ -1,0 +1,22 @@
+schema_version: '1.0'
+id: sharjah-police-ctf
+name: Sharjah Police CTF
+country: AE
+organizer:
+  name: Sharjah Police with Exploit3rs
+  website: https://www.exploit3rs.ae/
+website: https://www.exploit3rs.ae/events/sharjah-police-ctf
+description: The Sharjah Police CTF is a free solo capture-the-flag competition hosted by Sharjah Police as part of its 'Be Aware' cybersecurity outreach campaign at Aljada, Sharjah.
+metadata:
+  established_year: null
+  recurring: null
+  formats:
+  - jeopardy
+status: unknown
+verification: verified
+references:
+- title: 'Exploit3rs: Sharjah Police CTF'
+  url: https://www.exploit3rs.ae/events/sharjah-police-ctf
+  type: official_website
+  accessed: '2026-12-12'
+notes: The competition ran on 27 January 2025 from 09:00 to 14:00 as the culmination of a multi-day awareness event. Challenges covered web exploitation, cryptography, forensics, reverse engineering and binary exploitation on live targets.

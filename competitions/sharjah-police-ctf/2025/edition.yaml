@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: sharjah-police-ctf-2025
+competition_id: sharjah-police-ctf
+year: 2025
+name: Sharjah Police CTF 2025
+status: completed
+verification: verified
+dates:
+  start: '2025-01-27'
+  end: '2025-01-27'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: 'Exploit3rs: Sharjah Police CTF'
+  url: https://www.exploit3rs.ae/events/sharjah-police-ctf
+  type: official_website
+  accessed: '2026-12-12'
+challenge_materials_imported: false
+notes: null
