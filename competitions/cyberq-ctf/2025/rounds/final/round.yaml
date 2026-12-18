@@ -1,0 +1,32 @@
+schema_version: '1.0'
+id: final
+competition_id: cyberq-ctf
+edition_year: 2025
+division_id: null
+name: Final
+original_name: Finals
+sequence: 2
+type: final
+delivery: onsite
+description: In-person final at the CyberQ Conference, Abu Dhabi.
+dates:
+  start: '2025-11-26'
+  end: '2025-11-27'
+statistics:
+  challenge_count: 12
+  participant_count: 35
+references:
+- title: CyberQ Hackathon official page
+  url: https://cyberq.ae/hackathon/
+  type: official_website
+  accessed: '2026-12-11'
+- title: 'CTF.ae: CyberQ CTF 2025 - Finals'
+  url: https://gitex.ctf.ae/services/ctf/cyberq-ctf-2025-finals/
+  type: other
+  accessed: '2026-12-13'
+- title: 'CTF.ae: UAE Cyber Security Council partnership story'
+  url: https://ctf.ae/stories/uae-csc
+  type: other
+  accessed: '2026-12-13'
+verification: verified
+notes: 'CTF.ae reports 35 players (12 teams), 12 challenges and a 6-hour event on 26 November 2025; the official CyberQ page lists a 2-day final on 26-27 November 2025. The CTF.ae partnership story names ML-DSAstrous, Hint-fused LWE, Backdoor Discovery, Jailbreak Artist, Nonce Upon a Time and Hidden Signatures as final challenges.'

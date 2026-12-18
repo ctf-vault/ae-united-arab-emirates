@@ -1,0 +1,55 @@
+schema_version: '1.0'
+id: cyberq-ctf-2025-final-ai-ml-001
+name: Backdoor Discovery
+slug: 001-backdoor-discovery
+original_name: Backdoor Discovery
+competition_id: cyberq-ctf
+edition_year: 2025
+division_id: null
+round_id: final
+category: ai-ml
+original_category: AI
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags:
+- AI
+authors: []
+organization: null
+provenance:
+  archive_id: deriv-security-ctf-writeups
+  source_type: git
+  repository: https://github.com/deriv-security/ctf-writeups
+  commit: fe26fdc71b265ddc7f2285afd24fae88c17caa29
+  original_path: 2025/CyberQ-CTF/ai-ml/Backdoor Discovery
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: deriv-security CyberQ CTF 2025 writeup and solver
+  url: https://github.com/deriv-security/ctf-writeups/tree/fe26fdc71b265ddc7f2285afd24fae88c17caa29/2025/CyberQ-CTF/ai-ml/Backdoor Discovery
+  type: writeup
+  accessed: '2026-12-12'
+- title: gmanctf CyberQ CTF 2025 writeup
+  url: https://github.com/gmanctf/ctf-writeups/blob/1ff179ec7f097a3caede78e3b9a04b105cce3449/gmanw/content/writeups/2025-Cyberq-CTFae/Backdoor Discovery.md
+  type: writeup
+  accessed: '2026-12-12'
+verification: corroborated
+notes: CyberQ CTF 2025 challenge from the deriv-security repository. The repository does not label the stage. The final placement is an inference from CTF.ae's finals record (12 challenges and a small final field) and the CTF.ae UAE Cyber Security Council story, which describes the final set as hard post-quantum and AI challenges including ML-DSAstrous and Backdoor Discovery; the published solve counts also fit a small final. It is not stated by the source. The deriv-security repository has no license file; the gmanctf writeup repository is MIT-licensed. The source publishes a writeup and solver scripts but no challenge distribution files, so original/ intentionally contains no source artifacts.

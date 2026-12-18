@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: cyberq-ctf
+name: CyberQ CTF
+country: AE
+organizer:
+  name: UAE Cyber Security Council
+  website: https://cyberq.ae/
+website: https://cyberq.ae/hackathon/
+description: CyberQ CTF is the cybersecurity hackathon of the UAE Cyber Security Council's CyberQ conference, held in Abu Dhabi with online qualifiers and an in-person final.
+metadata:
+  established_year: 2025
+  recurring: null
+  formats:
+  - jeopardy
+status: unknown
+verification: verified
+references:
+- title: CyberQ Hackathon official page
+  url: https://cyberq.ae/hackathon/
+  type: official_website
+  accessed: '2026-12-11'
+- title: CyberQ official site
+  url: https://cyberq.ae/
+  type: official_website
+  accessed: '2026-12-11'
+- title: 'CTF.ae: CyberQ CTF 2025 - Quals'
+  url: https://gitex.ctf.ae/services/ctf/cyberq-ctf-2025-quals/
+  type: other
+  accessed: '2026-12-11'
+notes: The official CyberQ page lists online qualifiers on 20-21 October 2025 and finals on 26-27 November 2025. CTF.ae lists the qualifier on 22 October 2025 with 775 players, 27 challenges and a 48-hour duration.

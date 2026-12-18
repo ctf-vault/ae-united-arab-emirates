@@ -1,0 +1,57 @@
+schema_version: '1.0'
+id: cyberq-ctf-2025-final-crypto-006
+name: Only a few bits are enough
+slug: 006-only-a-few-bits-are-enough
+original_name: Only a few bits are enough
+competition_id: cyberq-ctf
+edition_year: 2025
+division_id: null
+round_id: final
+category: crypto
+original_category: Cryptography
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags:
+- Crypto
+authors: []
+organization: null
+provenance:
+  archive_id: deriv-security-ctf-writeups
+  source_type: git
+  repository: https://github.com/deriv-security/ctf-writeups
+  commit: fe26fdc71b265ddc7f2285afd24fae88c17caa29
+  original_path: 2025/CyberQ-CTF/crypto/Only a few bits are enough
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: public.zip
+    algorithm: sha256
+    value: 7340ed063c4350a741ae9d7fb19c2d64a2ce77d3a93e25d9ee49ccbd1c37eb0f
+  - path: public_data.json
+    algorithm: sha256
+    value: cea733bf6941ebe2859a9d639975da4b1d31cc3bd83153154c16ba7560611474
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: deriv-security CyberQ CTF 2025 writeup and solver
+  url: https://github.com/deriv-security/ctf-writeups/tree/fe26fdc71b265ddc7f2285afd24fae88c17caa29/2025/CyberQ-CTF/crypto/Only a few bits are enough
+  type: writeup
+  accessed: '2026-12-12'
+verification: unverified
+notes: CyberQ CTF 2025 challenge from the deriv-security repository. The repository does not label the stage. The final placement is an inference from CTF.ae's finals record (12 challenges and a small final field) and the CTF.ae UAE Cyber Security Council story, which describes the final set as hard post-quantum and AI challenges including ML-DSAstrous and Backdoor Discovery; the published solve counts also fit a small final. It is not stated by the source. No license file is present.

@@ -1,0 +1,61 @@
+schema_version: '1.0'
+id: cyberq-ctf-2025-final-crypto-009
+name: Simple Oracle
+slug: 009-simple-oracle
+original_name: Simple Oracle
+competition_id: cyberq-ctf
+edition_year: 2025
+division_id: null
+round_id: final
+category: crypto
+original_category: Cryptography
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags:
+- Crypto
+authors: []
+organization: null
+provenance:
+  archive_id: deriv-security-ctf-writeups
+  source_type: git
+  repository: https://github.com/deriv-security/ctf-writeups
+  commit: fe26fdc71b265ddc7f2285afd24fae88c17caa29
+  original_path: 2025/CyberQ-CTF/crypto/Simple Oracle
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: challenge.py
+    algorithm: sha256
+    value: a2ff54f3653adf60495669eca272c2f0b929b09e07e84957fc83dd5ce4c0cf18
+  - path: public.zip
+    algorithm: sha256
+    value: 2a3a596fc6364b412d4ada0878880d7e9fe9da5bf6156ff2fdd783fc559e0d92
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: deriv-security CyberQ CTF 2025 writeup and solver
+  url: https://github.com/deriv-security/ctf-writeups/tree/fe26fdc71b265ddc7f2285afd24fae88c17caa29/2025/CyberQ-CTF/crypto/Simple Oracle
+  type: writeup
+  accessed: '2026-12-12'
+- title: gmanctf CyberQ CTF 2025 writeup
+  url: https://github.com/gmanctf/ctf-writeups/blob/1ff179ec7f097a3caede78e3b9a04b105cce3449/gmanw/content/writeups/2025-Cyberq-CTFae/Simple Oracle.md
+  type: writeup
+  accessed: '2026-12-12'
+verification: corroborated
+notes: CyberQ CTF 2025 challenge from the deriv-security repository. The repository does not label the stage. The final placement is an inference from CTF.ae's finals record (12 challenges and a small final field) and the CTF.ae UAE Cyber Security Council story, which describes the final set as hard post-quantum and AI challenges including ML-DSAstrous and Backdoor Discovery; the published solve counts also fit a small final. It is not stated by the source. The deriv-security repository has no license file; the gmanctf writeup repository is MIT-licensed.

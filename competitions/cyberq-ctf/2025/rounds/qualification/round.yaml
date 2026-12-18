@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: qualification
+competition_id: cyberq-ctf
+edition_year: 2025
+division_id: null
+name: Online Qualifiers
+original_name: Quals
+sequence: 1
+type: qualification
+delivery: online
+description: Online qualifier on the CTF platform.
+dates:
+  start: '2025-10-20'
+  end: '2025-10-21'
+statistics:
+  challenge_count: 27
+  participant_count: 775
+references:
+- title: CyberQ Hackathon official page
+  url: https://cyberq.ae/hackathon/
+  type: official_website
+  accessed: '2026-12-11'
+- title: 'CTF.ae: CyberQ CTF 2025 - Quals'
+  url: https://gitex.ctf.ae/services/ctf/cyberq-ctf-2025-quals/
+  type: other
+  accessed: '2026-12-11'
+verification: verified
+notes: CTF.ae lists 22 October 2025 and a 48-hour duration; the official CyberQ page lists 20-21 October 2025.
