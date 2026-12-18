@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: adpoly-cybersecurity-hackathon-ctf
+name: ADPoly Cybersecurity Hackathon
+country: AE
+organizer:
+  name: Abu Dhabi Polytechnic (ADPoly) with CyberGate Defense, sponsored by the UAE Cyber Security Council
+  website: https://adpoly.ac.ae/
+website: https://adpoly.ac.ae/
+description: The ADPoly Cybersecurity Hackathon is a national cybersecurity competition hosted by Abu Dhabi Polytechnic at its Mohammed bin Zayed campus, with an online qualifier and an in-person final.
+metadata:
+  established_year: null
+  recurring: null
+  formats:
+  - jeopardy
+status: unknown
+verification: corroborated
+references:
+- title: 'Abu Dhabi Polytechnic: ADPoly Cybersecurity Hackathon 2025 announcement'
+  url: https://www.linkedin.com/posts/abu-dhabi-polytechnic_adpoly-hackathon-2025-activity-7333172703375323137-YqoT
+  type: organizer_announcement
+  accessed: '2026-12-12'
+- title: 'Abu Dhabi Polytechnic: competitions'
+  url: https://adpoly.ac.ae/adp-events-category/competition/
+  type: official_website
+  accessed: '2026-12-12'
+- title: 'University of Dubai: ADPoly Cybersecurity Hackathon 2025 result'
+  url: https://csar.ud.ac.ae/c-str-students-win-2nd-place-at-adpoly-cybersecurity-hackathon-2025/
+  type: other
+  accessed: '2026-12-12'
+notes: 'Organizer and participant sources disagree on participant figures: one announcement reports 240 or more registrants and 46 finalists, while a University of Dubai report gives 250 or more registrants, 178 qualifier completions and 45 finalists. Statistics are left null rather than choosing between them.'

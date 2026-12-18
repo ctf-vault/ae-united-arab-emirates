@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: adpoly-cybersecurity-hackathon-ctf-2025
+competition_id: adpoly-cybersecurity-hackathon-ctf
+year: 2025
+name: ADPoly Cybersecurity Hackathon 2025
+status: completed
+verification: corroborated
+dates:
+  start: null
+  end: '2025-06-03'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: 'Abu Dhabi Polytechnic: ADPoly Cybersecurity Hackathon 2025 announcement'
+  url: https://www.linkedin.com/posts/abu-dhabi-polytechnic_adpoly-hackathon-2025-activity-7333172703375323137-YqoT
+  type: organizer_announcement
+  accessed: '2026-12-12'
+- title: 'Abu Dhabi Polytechnic: competitions'
+  url: https://adpoly.ac.ae/adp-events-category/competition/
+  type: official_website
+  accessed: '2026-12-12'
+- title: 'University of Dubai: ADPoly Cybersecurity Hackathon 2025 result'
+  url: https://csar.ud.ac.ae/c-str-students-win-2nd-place-at-adpoly-cybersecurity-hackathon-2025/
+  type: other
+  accessed: '2026-12-12'
+challenge_materials_imported: false
+notes: The final was held on 3 June 2025; the qualifier date was not published in the sources reviewed.
