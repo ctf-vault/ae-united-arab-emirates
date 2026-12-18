@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: main
+competition_id: curtin-dubai-ctf
+edition_year: 2025
+division_id: null
+name: Main
+original_name: null
+sequence: 1
+type: other
+delivery: onsite
+description: Single-day inter-university CTF at Curtin University Dubai.
+dates:
+  start: '2025-11-17'
+  end: '2025-11-17'
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: 'Exploit3rs: Curtin Dubai CTF competition'
+  url: https://www.exploit3rs.ae/events/curtin-dubai-ctf-competition
+  type: official_website
+  accessed: '2026-12-12'
+- title: 'Exploit3rs: UAE student CTF calendar'
+  url: https://www.exploit3rs.ae/blog/ctf-competitions-for-students-in-the-uae-the-yearly-calendar-and-how-to-join
+  type: other
+  accessed: '2026-12-12'
+verification: verified
+notes: null

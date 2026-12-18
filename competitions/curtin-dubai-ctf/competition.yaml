@@ -1,0 +1,26 @@
+schema_version: '1.0'
+id: curtin-dubai-ctf
+name: Curtin Dubai CTF
+country: AE
+organizer:
+  name: Exploit3rs with Curtin University Dubai
+  website: https://www.exploit3rs.ae/
+website: https://www.exploit3rs.ae/events/curtin-dubai-ctf-competition
+description: Curtin Dubai CTF is an inter-university capture-the-flag competition at Curtin University Dubai, organized by Exploit3rs.
+metadata:
+  established_year: null
+  recurring: null
+  formats:
+  - jeopardy
+status: unknown
+verification: verified
+references:
+- title: 'Exploit3rs: Curtin Dubai CTF competition'
+  url: https://www.exploit3rs.ae/events/curtin-dubai-ctf-competition
+  type: official_website
+  accessed: '2026-12-12'
+- title: 'Exploit3rs: UAE student CTF calendar'
+  url: https://www.exploit3rs.ae/blog/ctf-competitions-for-students-in-the-uae-the-yearly-calendar-and-how-to-join
+  type: other
+  accessed: '2026-12-12'
+notes: The 2025 edition was held in Block 12 at Curtin University Dubai and was marked sold out.
