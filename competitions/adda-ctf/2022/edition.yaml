@@ -1,6 +1,6 @@
 schema_version: '1.0'
-id: adda-2022
-competition_id: adda
+id: adda-ctf-2022
+competition_id: adda-ctf
 year: 2022
 name: ADDA 2022
 status: completed

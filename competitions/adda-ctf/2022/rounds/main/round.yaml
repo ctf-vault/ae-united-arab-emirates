@@ -1,6 +1,6 @@
 schema_version: '1.0'
 id: main
-competition_id: adda
+competition_id: adda-ctf
 edition_year: 2022
 division_id: null
 name: Main

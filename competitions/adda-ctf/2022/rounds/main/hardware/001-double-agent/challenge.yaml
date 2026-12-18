@@ -1,14 +1,14 @@
 schema_version: '1.0'
-id: adda-2022-main-mobile-001
-name: CoffeeCounter
-slug: 001-coffeecounter
-original_name: CoffeeCounter
-competition_id: adda
+id: adda-ctf-2022-main-hardware-001
+name: Double_agent
+slug: 001-double-agent
+original_name: Double_agent
+competition_id: adda-ctf
 edition_year: 2022
 division_id: null
 round_id: main
-category: mobile
-original_category: mobile
+category: hardware
+original_category: hw
 description: null
 difficulty:
   value: null
@@ -21,7 +21,7 @@ provenance:
   source_type: git
   repository: https://github.com/sajjadium/ctf-archives
   commit: 5bc289a4df1304c05effa7dfe63635511b2f5afb
-  original_path: ctfs/ADDA/2022/mobile/CoffeeCounter
+  original_path: ctfs/ADDA/2022/hw/Double_agent
 preservation:
   path: original/
   original_structure: true

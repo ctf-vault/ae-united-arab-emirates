@@ -1,9 +1,9 @@
 schema_version: '1.0'
-id: adda-2022-main-mobile-002
-name: WonderMaze
-slug: 002-wondermaze
-original_name: WonderMaze
-competition_id: adda
+id: adda-ctf-2022-main-mobile-001
+name: CoffeeCounter
+slug: 001-coffeecounter
+original_name: CoffeeCounter
+competition_id: adda-ctf
 edition_year: 2022
 division_id: null
 round_id: main
@@ -21,7 +21,7 @@ provenance:
   source_type: git
   repository: https://github.com/sajjadium/ctf-archives
   commit: 5bc289a4df1304c05effa7dfe63635511b2f5afb
-  original_path: ctfs/ADDA/2022/mobile/WonderMaze
+  original_path: ctfs/ADDA/2022/mobile/CoffeeCounter
 preservation:
   path: original/
   original_structure: true

@@ -1,14 +1,14 @@
 schema_version: '1.0'
-id: adda-2022-main-web-001
-name: BTC_address
-slug: 001-btc-address
-original_name: BTC_address
-competition_id: adda
+id: adda-ctf-2022-main-mobile-002
+name: WonderMaze
+slug: 002-wondermaze
+original_name: WonderMaze
+competition_id: adda-ctf
 edition_year: 2022
 division_id: null
 round_id: main
-category: web
-original_category: web
+category: mobile
+original_category: mobile
 description: null
 difficulty:
   value: null
@@ -21,7 +21,7 @@ provenance:
   source_type: git
   repository: https://github.com/sajjadium/ctf-archives
   commit: 5bc289a4df1304c05effa7dfe63635511b2f5afb
-  original_path: ctfs/ADDA/2022/web/BTC_address
+  original_path: ctfs/ADDA/2022/mobile/WonderMaze
 preservation:
   path: original/
   original_structure: true

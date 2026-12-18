@@ -1,14 +1,14 @@
 schema_version: '1.0'
-id: adda-2022-main-rev-003
-name: passWORDLE
-slug: 003-passwordle
-original_name: passWORDLE
-competition_id: adda
+id: adda-ctf-2022-main-crypto-001
+name: RainbowNoise
+slug: 001-rainbownoise
+original_name: RainbowNoise
+competition_id: adda-ctf
 edition_year: 2022
 division_id: null
 round_id: main
-category: rev
-original_category: rev
+category: crypto
+original_category: crypto
 description: null
 difficulty:
   value: null
@@ -21,7 +21,7 @@ provenance:
   source_type: git
   repository: https://github.com/sajjadium/ctf-archives
   commit: 5bc289a4df1304c05effa7dfe63635511b2f5afb
-  original_path: ctfs/ADDA/2022/rev/passWORDLE
+  original_path: ctfs/ADDA/2022/crypto/RainbowNoise
 preservation:
   path: original/
   original_structure: true
