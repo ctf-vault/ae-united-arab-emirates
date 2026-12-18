@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: final
+competition_id: school-of-cyber-defence-ctf
+edition_year: 2026
+division_id: null
+name: Stage 3 - Offline final
+original_name: Stage 3
+sequence: 3
+type: final
+delivery: onsite
+description: Five finalist teams presented live at GISEC Global, Dubai Exhibition Centre.
+dates:
+  start: '2026-09-18'
+  end: '2026-09-18'
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: 'Tech Firm: School of Cyber Defence CTF 2026'
+  url: https://techfirm.ae/ctf/2026
+  type: official_website
+  accessed: '2026-12-11'
+verification: verified
+notes: Five finalist teams.

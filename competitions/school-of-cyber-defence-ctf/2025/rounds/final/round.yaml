@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: final
+competition_id: school-of-cyber-defence-ctf
+edition_year: 2025
+division_id: null
+name: Final
+original_name: Final stage
+sequence: 2
+type: final
+delivery: onsite
+description: Final stage with 10 incident-response teams at GISEC Global 2025.
+dates:
+  start: '2025-05-08'
+  end: '2025-05-08'
+statistics:
+  challenge_count: null
+  participant_count: 50
+references:
+- title: 'GISEC: The First-Ever School of Cyber Defense (CTF) Competition Successfully Concluded at GISEC GLOBAL 2025'
+  url: https://gisec.ae/the-firstever-school-of-cyber-defense-ctf-competition-successfully-concluded-at-gisec-global-2025
+  type: organizer_announcement
+  accessed: '2026-12-11'
+verification: verified
+notes: The top 50 scorers advanced to the final and formed 10 teams.

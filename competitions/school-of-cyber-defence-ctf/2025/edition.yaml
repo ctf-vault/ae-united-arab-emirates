@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: school-of-cyber-defence-ctf-2025
+competition_id: school-of-cyber-defence-ctf
+year: 2025
+name: School of Cyber Defence CTF 2025
+status: completed
+verification: verified
+dates:
+  start: '2025-05-06'
+  end: '2025-05-08'
+statistics:
+  participant_count: 130
+  challenge_count: null
+references:
+- title: 'GISEC: The First-Ever School of Cyber Defense (CTF) Competition Successfully Concluded at GISEC GLOBAL 2025'
+  url: https://gisec.ae/the-firstever-school-of-cyber-defense-ctf-competition-successfully-concluded-at-gisec-global-2025
+  type: organizer_announcement
+  accessed: '2026-12-11'
+- title: 'Tech Firm: School of Cyber Defence CTF'
+  url: https://techfirm.ae/ctf
+  type: official_website
+  accessed: '2026-12-11'
+challenge_materials_imported: false
+notes: Over 300 applications; 130 participants selected; the top 50 formed 10 incident-response teams for the final on 8 May 2025.

@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: qualification
+competition_id: school-of-cyber-defence-ctf
+edition_year: 2026
+division_id: null
+name: Stage 1 - Online qualification
+original_name: Stage 1
+sequence: 1
+type: qualification
+delivery: online
+description: 'Five themed online blocks: network defence, threat management, system security and incident response.'
+dates:
+  start: null
+  end: '2026-09-06'
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: 'Tech Firm: School of Cyber Defence CTF 2026'
+  url: https://techfirm.ae/ctf/2026
+  type: official_website
+  accessed: '2026-12-11'
+verification: verified
+notes: null
