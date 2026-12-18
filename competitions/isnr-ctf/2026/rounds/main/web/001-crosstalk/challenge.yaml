@@ -1,0 +1,50 @@
+schema_version: '1.0'
+id: isnr-ctf-2026-main-web-001
+name: crosstalk
+slug: 001-crosstalk
+original_name: crosstalk
+competition_id: isnr-ctf
+edition_year: 2026
+division_id: null
+round_id: main
+category: web
+original_category: Web
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: halkuwaiti-isnr-2026-writeups
+  source_type: git
+  repository: https://github.com/halkuwaiti/ctf-writeups
+  commit: baf8e8931184ec5b0fa30336f143984bcc164def
+  original_path: isnr-2026/04-crosstalk
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: 'Source README states: ''Publishing is cleared with the organisers.'' No formal license is provided.'
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: halkuwaiti ISNR CTF 2026 writeup
+  url: https://github.com/halkuwaiti/ctf-writeups/tree/baf8e8931184ec5b0fa30336f143984bcc164def/isnr-2026/04-crosstalk
+  type: writeup
+  accessed: '2026-12-12'
+verification: unverified
+notes: ISNR CTF 2026 challenge reconstructed by a participant. The source repository publishes the writeup and solver scripts but no challenge distribution files, so original/ intentionally contains no source artifacts. The repository states that publication was cleared with the organizers, but it carries no license. The participant reports first place in the national final.

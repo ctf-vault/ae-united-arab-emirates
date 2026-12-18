@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: isnr-ctf
+name: ISNR CTF
+country: AE
+organizer:
+  name: ADNEC Group
+  website: https://www.adnec.ae/
+website: https://www.isnrabudhabi.com/
+description: ISNR CTF is a capture-the-flag competition held at the International Exhibition for National Security and Resilience (ISNR) in Abu Dhabi, with CTF.ae and the UAE Cyber Security Council as technical partners.
+metadata:
+  established_year: 2024
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: corroborated
+references:
+- title: ISNR official website
+  url: https://www.isnrabudhabi.com/
+  type: official_website
+  accessed: '2026-12-11'
+- title: 'CTF.ae: ISNR CTF 2024'
+  url: https://gitex.ctf.ae/services/ctf/isnr-ctf-2024/
+  type: other
+  accessed: '2026-12-11'
+- title: 'CTF.ae: ISNR CTF 2026'
+  url: https://gitex.ctf.ae/services/ctf/isnr-ctf-2026/
+  type: other
+  accessed: '2026-12-11'
+notes: Organizer attribution to ADNEC Group is based on ISNR being an ADNEC Group event; the ISNR website returned HTTP 403 during research. Edition dates and statistics are from CTF.ae.

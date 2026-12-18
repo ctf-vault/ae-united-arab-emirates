@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: main
+competition_id: isnr-ctf
+edition_year: 2026
+division_id: null
+name: Main
+original_name: ISNR CTF 2026
+sequence: 1
+type: other
+delivery: onsite
+description: Six-hour on-site CTF at ADNEC, Abu Dhabi.
+dates:
+  start: '2026-05-20'
+  end: '2026-05-20'
+statistics:
+  challenge_count: 30
+  participant_count: 150
+references:
+- title: 'CTF.ae: ISNR CTF 2026'
+  url: https://gitex.ctf.ae/services/ctf/isnr-ctf-2026/
+  type: other
+  accessed: '2026-12-11'
+verification: corroborated
+notes: null

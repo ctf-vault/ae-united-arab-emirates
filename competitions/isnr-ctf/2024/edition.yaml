@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: isnr-ctf-2024
+competition_id: isnr-ctf
+year: 2024
+name: ISNR CTF 2024
+status: completed
+verification: corroborated
+dates:
+  start: '2024-05-23'
+  end: '2024-05-23'
+statistics:
+  participant_count: 40
+  challenge_count: 30
+references:
+- title: ISNR official website
+  url: https://www.isnrabudhabi.com/
+  type: official_website
+  accessed: '2026-12-11'
+- title: 'CTF.ae: ISNR CTF 2024'
+  url: https://gitex.ctf.ae/services/ctf/isnr-ctf-2024/
+  type: other
+  accessed: '2026-12-11'
+challenge_materials_imported: false
+notes: null
