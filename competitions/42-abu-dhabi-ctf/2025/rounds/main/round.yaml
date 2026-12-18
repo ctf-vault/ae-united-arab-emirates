@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: main
+competition_id: 42-abu-dhabi-ctf
+edition_year: 2025
+division_id: null
+name: Main
+original_name: null
+sequence: 1
+type: other
+delivery: onsite
+description: Attack-defence CTF for 42 Abu Dhabi students.
+dates:
+  start: '2025-05-01'
+  end: '2025-05-01'
+statistics:
+  challenge_count: 12
+  participant_count: 76
+references:
+- title: 'CTF.ae: 42 Abu Dhabi CTF 2025'
+  url: https://gitex.ctf.ae/services/ctf/42-abu-dhabi-ctf-2025/
+  type: official_website
+  accessed: '2026-12-13'
+verification: verified
+notes: Single-stage event; CTF.ae reports an 8-hour duration.

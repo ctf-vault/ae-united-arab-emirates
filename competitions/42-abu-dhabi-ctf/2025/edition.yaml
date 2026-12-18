@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: 42-abu-dhabi-ctf-2025
+competition_id: 42-abu-dhabi-ctf
+year: 2025
+name: 42 Abu Dhabi CTF 2025
+status: completed
+verification: verified
+dates:
+  start: '2025-05-01'
+  end: '2025-05-01'
+statistics:
+  participant_count: 76
+  challenge_count: 12
+references:
+- title: 'CTF.ae: 42 Abu Dhabi CTF 2025'
+  url: https://gitex.ctf.ae/services/ctf/42-abu-dhabi-ctf-2025/
+  type: official_website
+  accessed: '2026-12-13'
+challenge_materials_imported: false
+notes: CTF.ae reports 76 players, 12 challenges and an 8-hour duration. No challenge distribution files were located.
