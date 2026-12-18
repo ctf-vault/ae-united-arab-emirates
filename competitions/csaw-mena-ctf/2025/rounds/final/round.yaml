@@ -1,0 +1,40 @@
+schema_version: '1.0'
+id: final
+competition_id: csaw-mena-ctf
+edition_year: 2025
+division_id: null
+name: Final
+original_name: null
+sequence: 2
+type: final
+delivery: onsite
+description: 36-hour regional final at NYU Abu Dhabi.
+dates:
+  start: '2025-11-06'
+  end: '2025-11-08'
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: 'CSAW MENA: Center for Cyber Security, NYU Abu Dhabi'
+  url: https://sites.nyuad.nyu.edu/ccs-ad/
+  type: official_website
+  accessed: '2026-12-12'
+- title: 'NYU Abu Dhabi: CSAW''26'
+  url: https://nyuad.nyu.edu/en/events/2026/november/csaw-2026.html
+  type: official_website
+  accessed: '2026-12-12'
+- title: 'NYU Abu Dhabi: CSAW''25'
+  url: https://nyuad.nyu.edu/en/events/2025/november/csaw-2025.html
+  type: official_website
+  accessed: '2026-12-12'
+- title: CSAW Capture the Flag 2025 timeline
+  url: https://www.csaw.io/competition/capture-the-flag-25
+  type: official_website
+  accessed: '2026-12-12'
+- title: CSAW Capture the Flag
+  url: https://www.csaw.io/competition/capture-the-flag
+  type: official_website
+  accessed: '2026-12-12'
+verification: verified
+notes: null
