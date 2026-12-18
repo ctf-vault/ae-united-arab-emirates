@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: final
+competition_id: ajman-university-ctf
+edition_year: 2023
+division_id: null
+name: Final
+original_name: null
+sequence: 2
+type: final
+delivery: unknown
+description: Second of two stages.
+dates:
+  start: null
+  end: null
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: 'Khaleej Times: UAE Cyber Security Council and Ajman University CTF'
+  url: https://www.khaleejtimes.com/kt-network/cyber-security-council-in-collaboration-with-ajman-university-organises-capture-the-flag-competi
+  type: third_party_archive
+  accessed: '2026-12-12'
+- title: Ajman University
+  url: https://www.ajman.ac.ae/
+  type: official_website
+  accessed: '2026-12-12'
+verification: corroborated
+notes: null

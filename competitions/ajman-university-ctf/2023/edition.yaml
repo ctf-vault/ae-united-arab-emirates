@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: ajman-university-ctf-2023
+competition_id: ajman-university-ctf
+year: 2023
+name: Ajman University CTF 2023
+status: completed
+verification: corroborated
+dates:
+  start: null
+  end: null
+statistics:
+  participant_count: 157
+  challenge_count: 22
+references:
+- title: 'Khaleej Times: UAE Cyber Security Council and Ajman University CTF'
+  url: https://www.khaleejtimes.com/kt-network/cyber-security-council-in-collaboration-with-ajman-university-organises-capture-the-flag-competi
+  type: third_party_archive
+  accessed: '2026-12-12'
+- title: Ajman University
+  url: https://www.ajman.ac.ae/
+  type: official_website
+  accessed: '2026-12-12'
+challenge_materials_imported: false
+notes: 157 students in 67 teams; 22 challenges across seven threat categories and two stages.
