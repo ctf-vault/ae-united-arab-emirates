@@ -1,0 +1,26 @@
+schema_version: '1.0'
+id: idex-ctf
+name: IDEX CTF
+country: AE
+organizer:
+  name: ADNEC Group
+  website: https://www.adnec.ae/
+website: null
+description: IDEX CTF is a capture-the-flag competition held alongside the International Defence Exhibition & Conference (IDEX) in Abu Dhabi.
+metadata:
+  established_year: 2025
+  recurring: null
+  formats:
+  - jeopardy
+status: unknown
+verification: corroborated
+references:
+- title: 'CTF.ae: IDEX CTF 2025'
+  url: https://gitex.ctf.ae/services/ctf/idex-ctf-2025/
+  type: other
+  accessed: '2026-12-11'
+- title: ADNEC Group
+  url: https://www.adnec.ae/
+  type: official_website
+  accessed: '2026-12-11'
+notes: Organizer attribution to ADNEC Group is based on IDEX being an ADNEC Group event. Only one edition was found. The source does not state whether participation was online or on-site.

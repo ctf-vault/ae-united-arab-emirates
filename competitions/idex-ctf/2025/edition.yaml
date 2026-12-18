@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: idex-ctf-2025
+competition_id: idex-ctf
+year: 2025
+name: IDEX CTF 2025
+status: completed
+verification: corroborated
+dates:
+  start: '2025-02-20'
+  end: '2025-02-20'
+statistics:
+  participant_count: 793
+  challenge_count: 18
+references:
+- title: 'CTF.ae: IDEX CTF 2025'
+  url: https://gitex.ctf.ae/services/ctf/idex-ctf-2025/
+  type: other
+  accessed: '2026-12-11'
+- title: ADNEC Group
+  url: https://www.adnec.ae/
+  type: official_website
+  accessed: '2026-12-11'
+challenge_materials_imported: false
+notes: 24-hour competition per CTF.ae.
