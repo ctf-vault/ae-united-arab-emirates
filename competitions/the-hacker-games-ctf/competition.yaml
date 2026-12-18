@@ -1,0 +1,26 @@
+schema_version: '1.0'
+id: the-hacker-games-ctf
+name: The Hacker Games
+country: AE
+organizer:
+  name: Exploit3rs, Anxinsec Technology and Abu Dhabi University
+  website: https://www.exploit3rs.ae/
+website: https://www.exploit3rs.ae/events/adu-ctf-apr-2025
+description: The Hacker Games is an in-person team jeopardy capture-the-flag competition at Abu Dhabi University's Al Ain campus, organized by Exploit3rs, Anxinsec Technology and Abu Dhabi University.
+metadata:
+  established_year: null
+  recurring: null
+  formats:
+  - jeopardy
+status: unknown
+verification: verified
+references:
+- title: 'Exploit3rs: The Hacker Games - Abu Dhabi University 2025'
+  url: https://www.exploit3rs.ae/events/adu-ctf-apr-2025
+  type: official_website
+  accessed: '2026-12-12'
+- title: 'Exploit3rs: UAE student CTF calendar'
+  url: https://www.exploit3rs.ae/blog/ctf-competitions-for-students-in-the-uae-the-yearly-calendar-and-how-to-join
+  type: other
+  accessed: '2026-12-12'
+notes: More than 250 university students from across the UAE took part in the 2025 edition, competing in teams of three across eleven challenges in five story-led categories.

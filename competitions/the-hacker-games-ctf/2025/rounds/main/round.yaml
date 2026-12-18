@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: main
+competition_id: the-hacker-games-ctf
+edition_year: 2025
+division_id: null
+name: Main
+original_name: null
+sequence: 1
+type: other
+delivery: onsite
+description: Single-day in-person jeopardy CTF at Abu Dhabi University, Al Ain campus.
+dates:
+  start: '2025-04-22'
+  end: '2025-04-22'
+statistics:
+  challenge_count: 11
+  participant_count: 250
+references:
+- title: 'Exploit3rs: The Hacker Games - Abu Dhabi University 2025'
+  url: https://www.exploit3rs.ae/events/adu-ctf-apr-2025
+  type: official_website
+  accessed: '2026-12-12'
+- title: 'Exploit3rs: UAE student CTF calendar'
+  url: https://www.exploit3rs.ae/blog/ctf-competitions-for-students-in-the-uae-the-yearly-calendar-and-how-to-join
+  type: other
+  accessed: '2026-12-12'
+verification: verified
+notes: null
