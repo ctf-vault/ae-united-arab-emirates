@@ -1,0 +1,32 @@
+schema_version: '1.0'
+id: main
+competition_id: intersec-hack-arena-ctf
+edition_year: 2024
+division_id: null
+name: Hack Arena
+original_name: null
+sequence: 1
+type: other
+delivery: onsite
+description: Three-day Hack Arena programme with daily challenges and workshops.
+dates:
+  start: '2024-01-16'
+  end: '2024-01-16'
+statistics:
+  challenge_count: 22
+  participant_count: 60
+references:
+- title: 'Intersec Dubai: in{cyber} Hack Arena'
+  url: https://intersec.ae.messefrankfurt.com/dubai/en/show-features/the-cybersecurity/incyber-hack-arena.html
+  type: official_website
+  accessed: '2026-12-12'
+- title: 'CTF.ae: Intersec Dubai CTF 2024'
+  url: https://gitex.ctf.ae/services/ctf/intersec-dubai-ctf-2024/
+  type: other
+  accessed: '2026-12-12'
+- title: 'Dubai World Trade Centre: Intersec 2024'
+  url: https://www.dwtc.com/en/events/intersec-exhibition-2024/
+  type: other
+  accessed: '2026-12-12'
+verification: verified
+notes: null
