@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: main
+competition_id: dubai-cyber-challenge-ctf
+edition_year: 2025
+division_id: null
+name: Main
+original_name: 2025 Dubai Cyber Challenge
+sequence: 1
+type: other
+delivery: unknown
+description: Two-day government CTF with 30+ challenges and up to 100 players.
+dates:
+  start: null
+  end: null
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: 'DESC/GISEC: Dubai Cyber Challenge'
+  url: https://gisec.ae/dubai-cyber-challenge
+  type: official_website
+  accessed: '2026-12-11'
+verification: corroborated
+notes: The DESC page describes 30+ challenges and up to 100 players; exact counts and dates were not published.

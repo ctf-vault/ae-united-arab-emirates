@@ -1,0 +1,20 @@
+schema_version: '1.0'
+id: dubai-cyber-challenge-ctf-2025
+competition_id: dubai-cyber-challenge-ctf
+year: 2025
+name: Dubai Cyber Challenge 2025
+status: completed
+verification: corroborated
+dates:
+  start: null
+  end: null
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: 'DESC/GISEC: Dubai Cyber Challenge'
+  url: https://gisec.ae/dubai-cyber-challenge
+  type: official_website
+  accessed: '2026-12-11'
+challenge_materials_imported: false
+notes: DESC describes a two-day 2025 edition with 30+ challenges, up to 100 players and a 10-hour continuous challenge. Exact dates were not published on the page.

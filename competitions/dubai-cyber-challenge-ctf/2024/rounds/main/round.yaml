@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: main
+competition_id: dubai-cyber-challenge-ctf
+edition_year: 2024
+division_id: null
+name: Main
+original_name: The Dubai Cyber Challenge 2024
+sequence: 1
+type: other
+delivery: unknown
+description: 14-hour government-focused CTF.
+dates:
+  start: '2024-04-23'
+  end: '2024-04-23'
+statistics:
+  challenge_count: 35
+  participant_count: 70
+references:
+- title: 'CTF.ae: The Dubai Cyber Challenge 2024'
+  url: https://gitex.ctf.ae/services/ctf/the-dubai-cyber-challenge-2024/
+  type: other
+  accessed: '2026-12-11'
+verification: verified
+notes: null
