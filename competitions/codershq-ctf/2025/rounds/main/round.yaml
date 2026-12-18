@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: main
+competition_id: codershq-ctf
+edition_year: 2025
+division_id: null
+name: Main
+original_name: null
+sequence: 1
+type: other
+delivery: onsite
+description: Single-stage community jeopardy CTF.
+dates:
+  start: '2025-02-23'
+  end: '2025-02-23'
+statistics:
+  challenge_count: 16
+  participant_count: 365
+references:
+- title: 'CTF.ae: CodersHQ CTF 2025'
+  url: https://gitex.ctf.ae/services/ctf/codershq-ctf-2025/
+  type: other
+  accessed: '2026-12-12'
+- title: CodersHQ, UAE Artificial Intelligence Office
+  url: https://ai.gov.ae/codershq/
+  type: official_website
+  accessed: '2026-12-12'
+verification: corroborated
+notes: null

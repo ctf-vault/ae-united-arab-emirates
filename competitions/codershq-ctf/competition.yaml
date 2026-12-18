@@ -1,0 +1,26 @@
+schema_version: '1.0'
+id: codershq-ctf
+name: CodersHQ CTF
+country: AE
+organizer:
+  name: CodersHQ, National Program for Coders (UAE Artificial Intelligence Office), on the CTF.ae platform
+  website: https://ai.gov.ae/codershq/
+website: https://ai.gov.ae/codershq/
+description: CodersHQ CTF is a community jeopardy capture-the-flag competition organized by CodersHQ, the UAE's national coding community, at Emirates Towers in Dubai.
+metadata:
+  established_year: null
+  recurring: null
+  formats:
+  - jeopardy
+status: unknown
+verification: corroborated
+references:
+- title: 'CTF.ae: CodersHQ CTF 2025'
+  url: https://gitex.ctf.ae/services/ctf/codershq-ctf-2025/
+  type: other
+  accessed: '2026-12-12'
+- title: CodersHQ, UAE Artificial Intelligence Office
+  url: https://ai.gov.ae/codershq/
+  type: official_website
+  accessed: '2026-12-12'
+notes: The 2025 edition is documented in the CTF.ae public catalog as a six-hour community event with 365 players and 16 challenges. CodersHQ channels promoted registration through codershq.ctf.ae.
