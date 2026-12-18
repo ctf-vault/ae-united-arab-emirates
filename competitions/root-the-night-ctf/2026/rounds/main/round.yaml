@@ -1,0 +1,32 @@
+schema_version: '1.0'
+id: main
+competition_id: root-the-night-ctf
+edition_year: 2026
+division_id: null
+name: Main
+original_name: null
+sequence: 1
+type: other
+delivery: onsite
+description: Two-hour on-site boot2root team CTF at in5 Tech, Dubai.
+dates:
+  start: '2026-12-18'
+  end: '2026-12-18'
+statistics:
+  challenge_count: 5
+  participant_count: null
+references:
+- title: 'CTFtime: Root the Night - OffSec Dubai Chapter CTF 2026'
+  url: https://ctftime.org/event/3523/
+  type: third_party_archive
+  accessed: '2026-12-12'
+- title: 'Root the Night: OffSec Dubai Chapter CTF 2026'
+  url: https://oxidized-root-d90.notion.site/e11e47fd717b823582f58162db6a0878?pvs=105
+  type: official_website
+  accessed: '2026-12-12'
+- title: 'OffSec: UAE Chapter'
+  url: https://www.offsec.com/community/chapters/uae/
+  type: official_website
+  accessed: '2026-12-12'
+verification: verified
+notes: null

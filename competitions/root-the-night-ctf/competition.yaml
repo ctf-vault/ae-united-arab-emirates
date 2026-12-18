@@ -1,0 +1,31 @@
+schema_version: '1.0'
+id: root-the-night-ctf
+name: Root the Night
+country: AE
+organizer:
+  name: OffSec UAE Chapter
+  website: https://www.offsec.com/community/chapters/uae/
+website: https://ctftime.org/event/3523/
+description: Root the Night is an on-site boot2root team capture-the-flag competition hosted by the OffSec UAE Chapter during its community night in Dubai.
+metadata:
+  established_year: null
+  recurring: null
+  formats:
+  - boot2root
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: 'CTFtime: Root the Night - OffSec Dubai Chapter CTF 2026'
+  url: https://ctftime.org/event/3523/
+  type: third_party_archive
+  accessed: '2026-12-12'
+- title: 'Root the Night: OffSec Dubai Chapter CTF 2026'
+  url: https://oxidized-root-d90.notion.site/e11e47fd717b823582f58162db6a0878?pvs=105
+  type: official_website
+  accessed: '2026-12-12'
+- title: 'OffSec: UAE Chapter'
+  url: https://www.offsec.com/community/chapters/uae/
+  type: official_website
+  accessed: '2026-12-12'
+notes: The 2026 edition is a two-hour event at in5 Tech, Dubai on 18 December 2026, with teams of up to three solving five boot2root machines. AI tool use is prohibited.
